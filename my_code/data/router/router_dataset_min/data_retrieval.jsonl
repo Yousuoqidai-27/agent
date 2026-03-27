@@ -1,0 +1,1819 @@
+{"text": "帮我查一下华为最新发布的Pura系列手机的具体参数和起售价。", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra现在官方报价是多少,支持哪些无线快充协议?", "route": "RETRIEVAL"}
+{"text": "最近OPPO Find X7有什么用户反馈的常见bug或者系统问题吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的屏幕分辨率和刷新率具体是多少?", "route": "RETRIEVAL"}
+{"text": "vivo X100s Pro在低温环境下电池续航表现怎么样,有评测数据吗?", "route": "RETRIEVAL"}
+{"text": "一加12的处理器是骁龙8 Gen3还是别的型号,搭配什么内存版本?", "route": "RETRIEVAL"}
+{"text": "三星S24Ultra在国内的保修政策和水货有什么区别?", "route": "RETRIEVAL"}
+{"text": "联想拯救者Y9000P现在的库存情况如何,有没有现货可以买?", "route": "RETRIEVAL"}
+{"text": "魅族21 Pro支持卫星通信功能吗,具体是什么类型的卫星网络?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 50 Ultra的影像传感器型号和光圈大小是多少?", "route": "RETRIEVAL"}
+{"text": "Redmi K70至尊版的GPU散热技术采用了什么材料?", "route": "RETRIEVAL"}
+{"text": "iQOO 12的手柄配件什么时候上市,兼容哪些游戏手柄协议?", "route": "RETRIEVAL"}
+{"text": "努比亚Z60 Ultra的潜望式长焦镜头放大倍率是多少?", "route": "RETRIEVAL"}
+{"text": "真我GT5 Pro的电池容量和充电功率具体规格是多少?", "route": "RETRIEVAL"}
+{"text": "目前市面上哪款手机的屏下摄像头技术最成熟,画质影响最小?", "route": "RETRIEVAL"}
+{"text": "查找一下vivo S19系列的主摄传感器型号和防抖效果介绍。", "route": "RETRIEVAL"}
+{"text": "华为Mate 60 RS非凡大师的机身材质具体是什么,耐磨性如何?", "route": "RETRIEVAL"}
+{"text": "有没有最新的报告分析国产旗舰手机在高端市场的占有率变化?", "route": "RETRIEVAL"}
+{"text": "小米Civi 4 Pro的前置双摄参数和夜景拍摄能力怎么样?", "route": "RETRIEVAL"}
+{"text": "询问一下一加Ace 3V的防水等级是多少,支持生活防水吗?", "route": "RETRIEVAL"}
+{"text": "请告诉我华为 HarmonyOS NEXT 最新的 Beta 版本更新日志里提到了哪些新特性。", "route": "RETRIEVAL"}
+{"text": "最近 Google Play 商店对安卓应用的安全性审核规则有什么重大调整吗?", "route": "RETRIEVAL"}
+{"text": "查找一下今年国际消费电子展 CES 上发布的最新折叠屏手机有哪些型号。", "route": "RETRIEVAL"}
+{"text": "iPhone 16 Pro Max 的钛金属边框具体是哪个等级的材质,抗摔性测试数据在哪里公布?", "route": "RETRIEVAL"}
+{"text": "能否查询到 Android 15 开发者预览版中关于后台进程管理的具体限制政策?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S24 Ultra 的 AI 功能在离线状态下是否仍然支持实时翻译?", "route": "RETRIEVAL"}
+{"text": "我需要了解荣耀 Magic OS 8.0 在隐私安全方面推出了哪些新的保护机制。", "route": "RETRIEVAL"}
+{"text": "目前市面上支持 eSIM 功能的国产手机都有哪些,列表是怎样的?", "route": "RETRIEVAL"}
+{"text": "高通骁龙 X Elite 处理器的 NPU 算力是多少 TOPS,和 M3 芯片相比如何?", "route": "RETRIEVAL"}
+{"text": "请帮我检索一下 vivo X Fold3 系列发布时的官方续航测试标准是什么。", "route": "RETRIEVAL"}
+{"text": "小米澎湃系统 HyperOS 的跨设备互联协议具体支持哪些文件传输格式?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra 的双潜望长焦镜头具体的焦距覆盖范围是多少毫米?", "route": "RETRIEVAL"}
+{"text": "最近有没有关于手机电池充电速度过慢的安全召回新闻或公告?", "route": "RETRIEVAL"}
+{"text": "一加 Ace 3 Pro 的内存拓展技术具体能虚拟增加多少 GB 的运行内存?", "route": "RETRIEVAL"}
+{"text": "查找一下魅族 21 Note 支持的无线快充功率上限以及兼容性说明。", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 50 Ultra 的影像算法是否启用了自研的画质增强引擎?", "route": "RETRIEVAL"}
+{"text": "红魔 9 Pro 的液冷散热系统具体采用了什么样的均热板面积参数?", "route": "RETRIEVAL"}
+{"text": "询问一下索尼 Xperia 1 VI 在相机模式下的自定义配置文件有哪些新功能。", "route": "RETRIEVAL"}
+{"text": "谷歌 Pixel 8a 的图像处理芯片 Tensor G3 在夜间人像模式的优化细节是什么?", "route": "RETRIEVAL"}
+{"text": "有没有最新的行业报告分析今年 Q3 全球智能手机出货量中 5G 机型的占比情况?", "route": "RETRIEVAL"}
+{"text": "帮我找一下今天北京天气预报,明天适合户外运动吗?", "route": "RETRIEVAL"}
+{"text": "我想查一下华为鸿蒙系统最新的更新内容里有没有关于隐私保护的新功能。", "route": "RETRIEVAL"}
+{"text": "最近小米手机用户反馈最多的死机或卡顿问题具体是哪些型号?", "route": "RETRIEVAL"}
+{"text": "请检索一下苹果 iPhone 16 系列在国内发售的具体日期和预售规则。", "route": "RETRIEVAL"}
+{"text": "目前市面上支持卫星通话功能的手机型号都有哪些?", "route": "RETRIEVAL"}
+{"text": "帮忙查一下三星 Galaxy Z Fold5 的屏幕折叠次数官方测试标准是多少?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra 的潜望镜头具体的光圈数值和防抖类型是什么?", "route": "RETRIEVAL"}
+{"text": "有没有关于近期智能手机电池自燃事件的新闻报道或安全警告?", "route": "RETRIEVAL"}
+{"text": "请告诉我一加 12 在低温环境下充电速度的具体表现数据。", "route": "RETRIEVAL"}
+{"text": "查找一下荣耀 Magic6 Pro 的护眼模式调节范围和频闪策略详情。", "route": "RETRIEVAL"}
+{"text": "Redmi K70 至尊版的散热系统采用了什么材料的均热板?", "route": "RETRIEVAL"}
+{"text": "帮我查一下安卓 14 系统中是否已经默认开启应用自动更新关闭选项?", "route": "RETRIEVAL"}
+{"text": "魅族 21 Note 的机身重量和厚度具体参数是多少?", "route": "RETRIEVAL"}
+{"text": "最近 OPPO Find X7 Pro 在户外强光下的屏幕可视性评测结果如何?", "route": "RETRIEVAL"}
+{"text": "查询一下 Google Pixel 9 系列的防水等级是否符合 IP68 标准?", "route": "RETRIEVAL"}
+{"text": "有没有最新的技术文章分析高通骁龙 8 Gen 3 与联发科天玑 9300 的 GPU 性能对比?", "route": "RETRIEVAL"}
+{"text": "请帮我检索 vivo S19 Pro 的前置摄像头传感器型号和夜拍能力介绍。", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 支持的无线充电功率上限以及兼容设备列表是怎样的?", "route": "RETRIEVAL"}
+{"text": "查找一下努比亚 Z60 Ultra 的屏占比数据和下巴宽度具体毫米数。", "route": "RETRIEVAL"}
+{"text": "最近有没有关于手机厂商停止提供系统大版本更新的公告列表?", "route": "RETRIEVAL"}
+{"text": "华为 Mate 60 Pro 支持的双卫星通话功能具体能连接哪几种卫星?", "route": "RETRIEVAL"}
+{"text": "最近有没有关于iOS 18 Beta版在旧款机型上运行卡顿的官方说明或已知问题列表?", "route": "RETRIEVAL"}
+{"text": "查询一下 vivo X Fold3 的防水等级测试标准是遵循 IP68 还是其他标准,具体细节是什么?", "route": "RETRIEVAL"}
+{"text": "小米澎湃 OS 2.0 中关于车机互联的最新兼容车型清单和连接协议有哪些变化?", "route": "RETRIEVAL"}
+{"text": "三星 One UI 6.1 更新后,针对相册隐私锁功能的访问权限限制有哪些新规则?", "route": "RETRIEVAL"}
+{"text": "帮我检索一下 Google Pixel 9 Pro XL 的天线设计是否影响了信号稳定性,是否有相关测试报告?", "route": "RETRIEVAL"}
+{"text": "目前市面上支持 UWB 超宽带技术的手机型号有哪些,它们的定位精度能达到什么水平?", "route": "RETRIEVAL"}
+{"text": "查找荣耀 MagicOS 9.0 中关于 AI 消除功能的处理速度和识别准确率的相关数据。", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra 配备的哈苏影像系统,其色彩科学算法是如何与相机硬件配合工作的?", "route": "RETRIEVAL"}
+{"text": "有没有最新的技术文档解释高通骁龙 8s Gen 3 在处理器的能效比方面相比 8 Gen 2 的具体提升幅度?", "route": "RETRIEVAL"}
+{"text": "询问一下一加 Ace 5 系列在发布时官方宣称的游戏帧率稳定性的测试条件和方法。", "route": "RETRIEVAL"}
+{"text": "查询魅族 21 Note 的屏幕亮度调节范围以及 HDR10+ 认证的具体参数指标。", "route": "RETRIEVAL"}
+{"text": "最近有没有关于安卓系统应用后台活动管理策略调整的新闻,特别是针对国内第三方应用的?", "route": "RETRIEVAL"}
+{"text": "红魔 9S Pro 的内置风扇散热系统在极端游戏场景下的噪音分贝数是多少?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的 4K OLED 屏幕色域覆盖范围和出厂校色标准是什么?", "route": "RETRIEVAL"}
+{"text": "帮忙查一下中兴 Axon 60 的 NFC 功能是否支持电子卡包中的交通卡和门禁卡模拟详情。", "route": "RETRIEVAL"}
+{"text": "查找一下努比亚 Z60 Ultra 的潜望式长焦镜头在微距模式下的最近对焦距离具体数值。", "route": "RETRIEVAL"}
+{"text": "有没有最新的行业分析报告指出今年下半年折叠屏手机的市场渗透率预测数据?", "route": "RETRIEVAL"}
+{"text": "帮我检索一下苹果 Apple Watch 与 iPhone 配对时的蓝牙版本要求和最低 iOS 版本限制。", "route": "RETRIEVAL"}
+{"text": "最近有没有关于智能手机电池快充技术引发安全隐患的权威机构检测通报或召回公告?", "route": "RETRIEVAL"}
+{"text": "查询一下华为 HarmonyOS NEXT 正式版首批适配的 App 列表具体有哪些。", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S24 Ultra 的钛金属边框硬度在官方测试中达到了什么标准?", "route": "RETRIEVAL"}
+{"text": "最近有没有关于手机厂商联合发布新型快充协议的行业新闻或白皮书?", "route": "RETRIEVAL"}
+{"text": "请检索一加 Ace 3 Pro 在散热系统中使用的 VC 均热板具体面积数据是多少平方厘米。", "route": "RETRIEVAL"}
+{"text": "查找荣耀 Magic 6 系列支持的双频 GPS 定位精度在户外复杂环境下的实测误差范围。", "route": "RETRIEVAL"}
+{"text": "小米 14 Ultra 的徕卡 Summilux 镜头组具体的光圈数值和最近对焦距离参数分别是什么?", "route": "RETRIEVAL"}
+{"text": "有没有最新的评测报告分析 vivo X Fold3 Pro 折痕在不同光照角度下的可见度对比?", "route": "RETRIEVAL"}
+{"text": "查询苹果 iOS 18 针对 Siri 本地处理功能的隐私保护机制具体包含哪些新限制。", "route": "RETRIEVAL"}
+{"text": "魅族 21 PRO 的天通卫星通话功能在弱网环境下是否支持短消息发送,官方说明是如何规定的?", "route": "RETRIEVAL"}
+{"text": "查找一下 Google Pixel 9 系列的 Tensor G4 芯片在 AI 图形渲染方面的具体算力提升百分比。", "route": "RETRIEVAL"}
+{"text": "最近有没有关于安卓系统禁止后台应用自启动的新政策文件,特别是对国产定制 ROM 的影响?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra 配备的双潜望长焦模组,其不同焦距段的变焦平滑度优化策略是怎样的?", "route": "RETRIEVAL"}
+{"text": "请检索努比亚 Z60 Ultra 的屏下摄像头技术在暗光拍摄时的成像瑕疵修复算法细节。", "route": "RETRIEVAL"}
+{"text": "红米 K70 至尊版在低温环境下电池放电效率下降的具体比例数据有官方测试报告吗?", "route": "RETRIEVAL"}
+{"text": "查询 vivo S19 Pro 的柔光灯在视频录制模式下能否独立控制亮度和色温,支持哪些调节档位?", "route": "RETRIEVAL"}
+{"text": "有没有最新的技术文章解读高通骁龙 8 Gen 4 采用全大核架构对单线程性能的具体提升幅度?", "route": "RETRIEVAL"}
+{"text": "查找一下中兴 Axon 60 的 IP69 级防尘防水测试在高压热水冲刷下的具体持续时间和通过标准。", "route": "RETRIEVAL"}
+{"text": "最近索尼 Xperia 1 VI 发布的固件更新中,针对电影制作模式的色彩科学做了哪些具体调整?", "route": "RETRIEVAL"}
+{"text": "帮我查一下荣耀 MagicOS 9.0 中‘智慧感知’功能在解锁屏幕时的光线传感器响应延迟数据。", "route": "RETRIEVAL"}
+{"text": "查询一下目前市面上支持 eSIM 一号双终端功能的手机型号清单及运营商覆盖情况。", "route": "RETRIEVAL"}
+{"text": "我想查一下华为 Mate 70 Pro+ 的昆仑玻璃二代在跌落测试中的具体抗摔高度数据。", "route": "RETRIEVAL"}
+{"text": "最近有没有官方公告说明苹果 iOS 18.2 对旧款 iPhone 电池健康度的影响范围?", "route": "RETRIEVAL"}
+{"text": "帮我检索一下 vivo X200 Pro 影像芯片 V4 的具体算力参数和能效比数据。", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy Z Fold6 的屏幕铰链结构在百万次弯折测试中是否有官方公布的耐久度指标?", "route": "RETRIEVAL"}
+{"text": "查找一下小米 15 Ultra 的徕卡 Summicron 镜头组在不同焦段下的光圈数值和最小对焦距离。", "route": "RETRIEVAL"}
+{"text": "荣耀 MagicOS 9.0 中关于 AI 隐私隔离沙箱的具体技术文档在哪里可以找到?", "route": "RETRIEVAL"}
+{"text": "查询一加 Ace 5 搭载的骁龙 8s Gen 4 处理器在安兔兔跑分中的 CPU 部分具体得分是多少。", "route": "RETRIEVAL"}
+{"text": "最近有没有行业报告分析折叠屏手机在大角度展开状态下的屏幕应力分布情况?", "route": "RETRIEVAL"}
+{"text": "帮我找一下索尼 Xperia 1 VI 的电影制作模式下支持录制的最高帧率和编码格式详情。", "route": "RETRIEVAL"}
+{"text": "魅族 21 PRO 的天通卫星通话功能在极端低温环境下的信号连接成功率数据有公开报道吗?", "route": "RETRIEVAL"}
+{"text": "查找一下 Google Pixel 9 Pro 的 Tensor G4 芯片在侧边指纹识别解锁速度上的实测平均耗时。", "route": "RETRIEVAL"}
+{"text": "红魔 9S Pro+ 的主动散热风扇在连续高负载运行时的最大转速和风压参数是多少?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 系列配备的双潜望长焦模组,其光学防抖效果在官方评测中的补偿步数标准是什么?", "route": "RETRIEVAL"}
+{"text": "有没有最新的技术白皮书解释高通骁龙 8 Elite 架构中 NPU 单元的数量和算力峰值?", "route": "RETRIEVAL"}
+{"text": "查询一下中兴 Axon 60 Ultra 的屏下摄像头技术在夜间模式下的透光率优化方案细节。", "route": "RETRIEVAL"}
+{"text": "查找一下努比亚 Z70 Ultra 的超广角镜头畸变校正算法在处理建筑线条时的具体表现数据。", "route": "RETRIEVAL"}
+{"text": "最近有没有权威机构发布关于智能手机无线充电效率与发热的关联分析报告?", "route": "RETRIEVAL"}
+{"text": "帮我检索一下华为 HarmonyOS NEXT 在纯血鸿蒙生态下,首批适配的金融类 App 列表及更新进度。", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S24 FE 的钛金属边框处理工艺是否采用了与 Ultra 系列相同的喷砂打磨标准?", "route": "RETRIEVAL"}
+{"text": "查找一下目前市面上支持 eSIM 且同时保留实体 SIM 槽的手机型号清单及其支持的运营商协议版本。", "route": "RETRIEVAL"}
+{"text": "如何查看我的手机号曾经授权过哪些第三方社交账号?", "route": "RETRIEVAL"}
+{"text": "华为手机系统里哪里能找到绑定过的所有第三方服务列表?", "route": "RETRIEVAL"}
+{"text": "我想查一下小米账号关联了多少个外部登录的应用程序。", "route": "RETRIEVAL"}
+{"text": "荣耀 MagicOS 中查询手机号绑定的 OAuth 应用的方法是什么?", "route": "RETRIEVAL"}
+{"text": "iPhone 设置里怎么找到微信、抖音等 App 的第三方登录授权状态?", "route": "RETRIEVAL"}
+{"text": "oppo coloros 系统下有没有入口可以导出手机号绑定的第三方应用清单?", "route": "RETRIEVAL"}
+{"text": "vivo 手机的隐私中心里能否查到手机号被哪些游戏或工具类 App 绑定?", "route": "RETRIEVAL"}
+{"text": "请告诉我一加手机如何通过系统设置查询手机号已授权的第三方开发者权限。", "route": "RETRIEVAL"}
+{"text": "魅族 Flyme 系统支持批量查看手机号绑定的第三方互联网服务吗?具体步骤在哪?", "route": "RETRIEVAL"}
+{"text": "想知道三星 OneUI 系统中哪里能列出手机号关联的所有外部账户。", "route": "RETRIEVAL"}
+{"text": "小米澎湃 OS 是否有功能可以直接展示手机号授权的第三方应用历史?", "route": "RETRIEVAL"}
+{"text": "查找一下 vivo OriginOS 4.0 关于解除手机号与第三方应用绑定的官方指引。", "route": "RETRIEVAL"}
+{"text": "华为鸿蒙 NEXT 版本中,查询手机号绑定应用的菜单路径是否发生了变化?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 系列的新系统更新后,在哪里查看手机号绑定的电商类应用?", "route": "RETRIEVAL"}
+{"text": "询问一下荣耀平板上能否通过手机号查询到绑定的在线教育平台信息。", "route": "RETRIEVAL"}
+{"text": "苹果 iOS 18 设置中的‘密码’选项下,如何筛选出与手机号相关的第三方登录记录?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 的系统说明书里关于查询第三方应用绑定手机的章节具体内容是什么?", "route": "RETRIEVAL"}
+{"text": "红魔游戏手机的主界面是否有快捷入口可以查看手机号绑定的游戏账号?", "route": "RETRIEVAL"}
+{"text": "查询一下目前市面上有哪些手机厂商提供了详细的第三方应用绑定导出功能。", "route": "RETRIEVAL"}
+{"text": "在百度健康 APP 里,如何确认我的手机号绑定了哪些医疗预约渠道?", "route": "RETRIEVAL"}
+{"text": "帮我检索一下各大主流银行 APP 在手机端解除手机号绑定的官方操作流程汇总。", "route": "RETRIEVAL"}
+{"text": "苹果最新发布的 iOS 18.3 beta 3 在相机 HDR 渲染上有什么已知 bug?", "route": "RETRIEVAL"}
+{"text": "三星 OneUI 7.0 官方文档中关于折叠屏模式下的应用兼容性列表在哪里?", "route": "RETRIEVAL"}
+{"text": "帮我查一下华为 HarmonyOS NEXT 原生版对旧款 NFC 门禁卡模拟的支持率数据。", "route": "RETRIEVAL"}
+{"text": "小米澎湃 OS 2.0 的 AI 消除功能在处理复杂背景时的官方精度指标是多少?", "route": "RETRIEVAL"}
+{"text": "OPPO ColorOS 15 系统中,‘隐私空间’与‘安全文件夹’的具体技术区别是什么?", "route": "RETRIEVAL"}
+{"text": "vivo OriginOS 5.0 的原子笔记在离线状态下支持的最大本地加密存储量有更新吗?", "route": "RETRIEVAL"}
+{"text": "查找一加 Ace 6 搭载的天玑 9400+ 处理器在极限温度测试下的降频曲线图。", "route": "RETRIEVAL"}
+{"text": "荣耀 MagicOS 9.1 是否引入了新的多设备协同断点续传机制?具体规则是怎样的?", "route": "RETRIEVAL"}
+{"text": "魅族 22 Pro 的天通卫星消息发送延迟在官方实验室测试中的平均值是多少?", "route": "RETRIEVAL"}
+{"text": "Redmi K80 Ultra 的液冷散热系统在连续游戏场景下的核心表面最高温有公开数据吗?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10 传闻中的 Tensor G5 芯片在 NPU 算力上相比 G4 提升了多少百分比?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 5 VI 在拍摄 RAW 格式视频时,官方支持的动态范围档位有哪些?", "route": "RETRIEVAL"}
+{"text": "查找一下中兴 Axon 70 系列屏下摄像头区域在强白光环境下的透光率优化方案细节。", "route": "RETRIEVAL"}
+{"text": "努比亚 Z80 的隐藏式前置摄像头在自拍模式下是否会触发系统防抖算法?", "route": "RETRIEVAL"}
+{"text": "联想拯救者 Y90 平板的 Legion Zone 按键配置在最新固件中支持哪些第三方游戏宏?", "route": "RETRIEVAL"}
+{"text": "realme GT7 Pro 的超广角的畸变校正算法在广角端的具体补偿比例是多少?", "route": "RETRIEVAL"}
+{"text": "iQOO Neo10 Pro 的自研电竞芯片 Q3 在插帧画质提升上的官方演示数据是什么?", "route": "RETRIEVAL"}
+{"text": "查找一下荣耀 X60 的超长续航电池在低温环境下的放电效率衰减曲线报告。", "route": "RETRIEVAL"}
+{"text": "华为 Mate 80 系列的星闪连接技术在工业级设备配对场景下的最大节点数限制是多少?", "route": "RETRIEVAL"}
+{"text": "OnePlus Open 3 的内屏折痕修复工艺在出厂测试中的平整度标准数值是多少?", "route": "RETRIEVAL"}
+{"text": "我想了解小米手机系统里,如何查看哪些应用获取了我的通讯录权限?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS最新的隐私报告功能在哪里能开启,具体路径是什么?", "route": "RETRIEVAL"}
+{"text": "iPhone的屏幕使用时间统计里,怎么筛选出特定时间段的使用记录?", "route": "RETRIEVAL"}
+{"text": "OPPO ColorOS 14 中关于‘应用双开’功能的具体使用限制和注意事项有哪些?", "route": "RETRIEVAL"}
+{"text": "vivo OriginOS 5.0 的智谱AI助手在离线模式下支持哪些指令?", "route": "RETRIEVAL"}
+{"text": "一加手机系统在清理后台进程时,如何防止误杀正在下载的大文件?", "route": "RETRIEVAL"}
+{"text": "华为鸿蒙 NEXT 版本中,跨设备流转功能的最低网络延迟要求是多少?", "route": "RETRIEVAL"}
+{"text": "三星 OneUI 6.1 更新后,Bixby Routines 新增的场景触发条件有哪些?", "route": "RETRIEVAL"}
+{"text": "魅族 Flyme Auto 车机系统与手机互联时,蓝牙连接断开的常见原因及排查步骤。", "route": "RETRIEVAL"}
+{"text": "红米 K80 Pro 的游戏模式设置里,帧率稳定技术的官方解释文档在哪里找?", "route": "RETRIEVAL"}
+{"text": "查找一下目前安卓系统对 NFC 门禁卡模拟的频率限制标准是什么?", "route": "RETRIEVAL"}
+{"text": "谷歌 Pixel 9 Pro 的通话录音功能在哪些国家或地区因法律原因被禁用?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 5 V 的长焦镜头在夜间拍摄时的噪点控制效果有对比评测数据吗?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 系列手机的卫星通信模块在弱信号环境下的成功率数据是多少?", "route": "RETRIEVAL"}
+{"text": "努比亚 Z70 Ultra 的主摄传感器尺寸是多少,是否支持光学防抖?", "route": "RETRIEVAL"}
+{"text": "联想拯救者 Y90 平板的扩展坞接口类型有哪些,是否支持视频输出?", "route": "RETRIEVAL"}
+{"text": "realme GT6 Max 的快充技术在全温域下的充电功率变化曲线图哪里可以下载?", "route": "RETRIEVAL"}
+{"text": "iQOO 13 搭载的自研电竞芯片 Q2 在插帧模式下对游戏耗电量的影响分析。", "route": "RETRIEVAL"}
+{"text": "荣耀 X60 的电池健康度显示逻辑是否支持自定义阈值提醒?具体设置在哪?", "route": "RETRIEVAL"}
+{"text": "华为 Mate 70 系列的星闪近场传输在通过墙后的有效距离衰减情况说明。", "route": "RETRIEVAL"}
+{"text": "我想查一下最新版的 iOS 18.3 beta 3 在相机 HDR 渲染方面存在哪些已知的技术缺陷或 Bug。", "route": "RETRIEVAL"}
+{"text": "三星 OneUI 7.0 的官方发布文档里,关于折叠屏形态下应用兼容性的详细列表存放在哪里?", "route": "RETRIEVAL"}
+{"text": "帮我检索华为 HarmonyOS NEXT 原生版对于旧款 NFC 门禁卡模拟的具体支持率统计数据。", "route": "RETRIEVAL"}
+{"text": "小米澎湃 OS 2.0 的 AI 消除功能在处理复杂背景时的官方精度指标数值是多少?", "route": "RETRIEVAL"}
+{"text": "OPPO ColorOS 15 系统中‘隐私空间’和‘安全文件夹’这两个功能在技术实现上具体有什么区别?", "route": "RETRIEVAL"}
+{"text": "vivo OriginOS 5.0 的原子笔记在离线模式下,目前允许的最大本地加密存储容量是否有更新?", "route": "RETRIEVAL"}
+{"text": "查找一加 Ace 6 搭载的天玑 9400+ 处理器在极限温度压力测试下的降频曲线图表。", "route": "RETRIEVAL"}
+{"text": "荣耀 MagicOS 9.1 系统是否引入了新的多设备协同断点续传机制?如果有,具体的运行规则是什么?", "route": "RETRIEVAL"}
+{"text": "魅族 22 Pro 的天通卫星消息发送延迟在官方实验室测试环境中的平均数值是多少?", "route": "RETRIEVAL"}
+{"text": "Redmi K80 Ultra 的液冷散热系统在连续高负载游戏场景下,核心表面的最高温度公开数据是多少?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10 传闻中 Tensor G5 芯片的 NPU 算力相比前代 G4 提升了多少百分比?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 5 VI 在拍摄 RAW 格式视频时,官方文档列出的动态范围可选档位有哪些?", "route": "RETRIEVAL"}
+{"text": "查找中兴 Axon 70 系列屏下摄像头区域在强白光照射环境下的透光率优化方案细节。", "route": "RETRIEVAL"}
+{"text": "努比亚 Z80 的隐藏式前置摄像头在自拍模式下,是否会触发系统的防抖算法进行处理?", "route": "RETRIEVAL"}
+{"text": "联想拯救者 Y90 平板的 Legion Zone 按键配置在最新固件版本中支持哪些第三方游戏的宏命令?", "route": "RETRIEVAL"}
+{"text": "realme GT7 Pro 的超广角镜头畸变校正算法在广角端的具體补偿比例数值是多少?", "route": "RETRIEVAL"}
+{"text": "iQOO Neo10 Pro 的自研电竞芯片 Q3 在插帧画质提升方面的官方演示数据具体内容是什么?", "route": "RETRIEVAL"}
+{"text": "查找荣耀 X60 超长续航电池在低温环境下放电效率衰减的详细曲线报告。", "route": "RETRIEVAL"}
+{"text": "华为 Mate 80 系列的星闪连接技术在工业级设备配对场景中,对最大节点数的限制是多少?", "route": "RETRIEVAL"}
+{"text": "OnePlus Open 3 的内屏折痕修复工艺在出厂测试中的平整度标准数值具体是多少?", "route": "RETRIEVAL"}
+{"text": "请问鸿蒙NEXT正式版发布的具体日期定了吗?", "route": "RETRIEVAL"}
+{"text": "哪里可以找到小米澎湃OS 2.0关于跨屏协作功能的技术白皮书?", "route": "RETRIEVAL"}
+{"text": "iPhone iOS 18.4 开发者预览版新增了哪些针对Siri的API支持?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.0中,多设备互联时的蓝牙广播延迟官方数据是多少?", "route": "RETRIEVAL"}
+{"text": "OPPO ColorOS 15系统更新后,AI消除功能的识别准确率测试报告在哪里下载?", "route": "RETRIEVAL"}
+{"text": "vivo OriginOS 5 的原子隐私系统目前支持的生物特征录入数量上限是多少?", "route": "RETRIEVAL"}
+{"text": "一加手机Ace 6 Pro在开启超级省电模式下的理论续航时长官方说明是什么?", "route": "RETRIEVAL"}
+{"text": "三星OneUI 7.0的折叠屏应用适配列表是否包含了所有主流社交软件?具体名单在哪看?", "route": "RETRIEVAL"}
+{"text": "魅族Flyme Auto 车机系统在连接不同型号手机时,屏幕投射的最低分辨率要求是多少?", "route": "RETRIEVAL"}
+{"text": "红米K80系列的散热材料在官方参数页里标注的是VC均热板面积还是石墨烯层数?", "route": "RETRIEVAL"}
+{"text": "安卓系统最新的NFC安全标准ISO/IEC 14443 Type A/B协议细节在哪个文档里有?", "route": "RETRIEVAL"}
+{"text": "谷歌Pixel系列手机的通话录音功能在非英语区的具体合规性声明文件地址是?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 5 VI的相机APP在录制4K 120fps视频时的最大码率限制是多少?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 70的卫星通话模块在海拔3000米以上的信号连接成功率数据有公开吗?", "route": "RETRIEVAL"}
+{"text": "努比亚Z80的主摄像头传感器型号及动态范围数值(DR)官方规格书怎么查?", "route": "RETRIEVAL"}
+{"text": "联想拯救者Y90平板的扩展坞接口供电功率上限是多少瓦?", "route": "RETRIEVAL"}
+{"text": "realme GT7 Max的快充协议在不同电压档位下的转换效率曲线图哪里获取?", "route": "RETRIEVAL"}
+{"text": "iQOO 13的自研芯片Q2在游戏插帧时引入的输入延迟增加量官方数据是多少毫秒?", "route": "RETRIEVAL"}
+{"text": "荣耀X60电池在零下20度环境下的容量保持率测试报告是否有公开版本?", "route": "RETRIEVAL"}
+{"text": "华为Mate 80的星闪技术在通过金属屏蔽物后的通信距离衰减模型参数是多少?", "route": "RETRIEVAL"}
+{"text": "我想了解华为 HarmonyOS NEXT 系统对于旧款 NFC 卡模拟的具体支持率数据。", "route": "RETRIEVAL"}
+{"text": "OPPO ColorOS 15 里的隐私空间和安全文件夹在技术实现上有什么具体区别?", "route": "RETRIEVAL"}
+{"text": "vivo OriginOS 5.0 原子笔记离线模式下允许的最大本地加密存储容量有更新吗?", "route": "RETRIEVAL"}
+{"text": "查找一加 Ace 6 天玑 9400+ 处理器在极限温度压力测试下的降频曲线图表。", "route": "RETRIEVAL"}
+{"text": "荣耀 MagicOS 9.1 是否引入了新的多设备协同断点续传机制,运行规则是什么?", "route": "RETRIEVAL"}
+{"text": "魅族 22 Pro 的天通卫星消息发送延迟在官方实验室环境中的平均数值是多少?", "route": "RETRIEVAL"}
+{"text": "Redmi K80 Ultra 液冷散热系统在连续高负载游戏下,核心表面的最高温度公开数据。", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10 Tensor G5 NPU 算力相比前代 G4 提升了多少百分比?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 5 VI 拍摄 RAW 格式视频时,官方文档列出的动态范围可选档位。", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 70 系列屏下摄像头在强白光照射下的透光率优化方案细节。", "route": "RETRIEVAL"}
+{"text": "努比亚 Z80 隐藏式前置摄像头自拍模式下是否会触发系统防抖算法?", "route": "RETRIEVAL"}
+{"text": "联想拯救者 Y90 平板 Legion Zone 按键配置在最新固件中支持哪些第三方游戏宏命令?", "route": "RETRIEVAL"}
+{"text": "realme GT7 Pro 超广角镜头畸变校正算法在广角端的具體补偿比例数值。", "route": "RETRIEVAL"}
+{"text": "iQOO Neo10 Pro 自研电竞芯片 Q3 插帧画质提升方面的官方演示数据内容。", "route": "RETRIEVAL"}
+{"text": "华为 Mate 80 系列星闪连接技术在工业级配对场景中对最大节点数的限制。", "route": "RETRIEVAL"}
+{"text": "OnePlus Open 3 内屏折痕修复工艺在出厂测试中的平整度标准数值。", "route": "RETRIEVAL"}
+{"text": "鸿蒙NEXT正式版发布的具体日期有没有官方定论?", "route": "RETRIEVAL"}
+{"text": "哪里能找到小米澎湃OS 2.0跨屏协作功能的技术白皮书下载地址?", "route": "RETRIEVAL"}
+{"text": "请问如何在小米手机里关闭自动更新通知?", "route": "RETRIEVAL"}
+{"text": "我想查一下华为 Mate60 Pro 的卫星通话具体需要开通什么业务。", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic7 系列的屏下指纹解锁在戴手套时灵敏度如何设置?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 开启护眼模式后,屏幕色温的具体调节范围是多少?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Ultra 的潜望长焦镜头在微距拍摄时的最近对焦距离参数是什么?", "route": "RETRIEVAL"}
+{"text": "一加 Ace 5 Pro 系统自带的智能侧边栏功能支持哪些快捷操作列表?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S25 的 Bixby 语音助手目前支持哪些非英语方言识别?", "route": "RETRIEVAL"}
+{"text": "魅族 21 Pro 的 Flyme AIOS 中,一键文档扫描功能的导出格式有哪些?", "route": "RETRIEVAL"}
+{"text": "红米 K90 系列手机的红外遥控功能是否支持控制老式空调品牌?具体协议是啥?", "route": "RETRIEVAL"}
+{"text": "谷歌 Pixel 9 Pro 的即时翻译功能在没有网络的情况下能离线使用吗?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的电影大师模式下,自定义 LUT 文件的加载路径在哪里?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 的隐私空间密码忘记后,官方提供的重置流程文档在哪?", "route": "RETRIEVAL"}
+{"text": "努比亚 Z90 Max 的游戏模式帧率插值技术对画面延迟的影响数据是多少?", "route": "RETRIEVAL"}
+{"text": "联想拯救者 Y90 平板的 Legion Space 游戏助手里,性能调度策略有哪些选项?", "route": "RETRIEVAL"}
+{"text": "realme GT8 的闪充技术在低温环境下(0 度以下)的安全阈值标准是什么?", "route": "RETRIEVAL"}
+{"text": "iQOO 14 的超频版自研芯片 V3+ 在游戏渲染中的显存占用优化机制是怎样的?", "route": "RETRIEVAL"}
+{"text": "华为 HarmonyOS 4.2 中,多屏协同的剪贴板共享功能支持的跨设备文件类型限制。", "route": "RETRIEVAL"}
+{"text": "小米澎湃 OS 2.0 的万物互联连接中,Matter 协议的设备接入步骤说明在哪看?", "route": "RETRIEVAL"}
+{"text": "荣耀 MagicOS 8.0 的 AI 魔法消除功能在处理复杂背景时的算法原理简介。", "route": "RETRIEVAL"}
+{"text": "vivo OriginOS 4 的原子组件支持哪些第三方应用的实时数据展示配置?", "route": "RETRIEVAL"}
+{"text": "有没有关于最新手机电池容量保持率测试的行业标准文档可以查阅?", "route": "RETRIEVAL"}
+{"text": "我想确认一下小米澎湃OS系统在低温环境下对充电保护的具体阈值设定。", "route": "RETRIEVAL"}
+{"text": "华为Mate 80系列的星闪技术在通过金属屏蔽物后的通信距离衰减模型参数是多少?", "route": "RETRIEVAL"}
+{"text": "能否提供一份HarmonyOS NEXT系统对于旧款NFC卡模拟的支持率详细数据报告?", "route": "RETRIEVAL"}
+{"text": "OPPO ColorOS 15里的隐私空间和安全文件夹在底层技术实现上有什么具体区别?", "route": "RETRIEVAL"}
+{"text": "vivo OriginOS 5.0原子笔记离线模式下允许的最大本地加密存储容量最近有更新吗?", "route": "RETRIEVAL"}
+{"text": "需要查找一加Ace 6搭载的天玑9400+处理器在极限温度压力测试下的降频曲线图表。", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.1是否引入了新的多设备协同断点续传机制,具体的运行规则是什么?", "route": "RETRIEVAL"}
+{"text": "魅族22 Pro的天通卫星消息发送延迟在官方实验室环境中的平均数值大概是多少?", "route": "RETRIEVAL"}
+{"text": "Redmi K80 Ultra液冷散热系统在连续高负载游戏下,核心表面的最高温度有没有公开数据?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10的Tensor G5 NPU算力相比前代G4提升了多少百分比?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 5 VI拍摄RAW格式视频时,官方文档列出的动态范围可选档位有哪些?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 70系列屏下摄像头在强白光照射下的透光率优化方案细节能在哪里找到?", "route": "RETRIEVAL"}
+{"text": "努比亚Z80隐藏式前置摄像头自拍模式下是否会触发系统防抖算法,这是官方的说法吗?", "route": "RETRIEVAL"}
+{"text": "realme GT7 Pro超广角镜头畸变校正算法在广角端的具体补偿比例数值是多少?", "route": "RETRIEVAL"}
+{"text": "iQOO Neo10 Pro自研电竞芯片Q3插帧画质提升方面的官方演示数据内容主要包含什么?", "route": "RETRIEVAL"}
+{"text": "华为Mate 80系列星闪连接技术在工业级配对场景中对最大节点数的限制是多少?", "route": "RETRIEVAL"}
+{"text": "OnePlus Open 3内屏折痕修复工艺在出厂测试中的平整度标准数值是多少?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic6 Pro 的卫星通信在紧急求救模式下具体能发送哪些类型的数据包?", "route": "RETRIEVAL"}
+{"text": "我想了解华为 Mate70 系列的天通卫星通话业务是否需要额外订阅,官方收费标准是多少。", "route": "RETRIEVAL"}
+{"text": "OPPO Find X9 Ultra 的卫星消息功能是否支持双向通信,还是仅能接收指令?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Pro 开启北斗卫星短信服务后,信号弱时自动切换回普通网络的阈值设定在哪里查?", "route": "RETRIEVAL"}
+{"text": "小米 15 Pro 的澎湃OS系统关于卫星网络断连时的数据缓存策略说明文档在哪?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S26 Edge 的星闪连接技术在地铁隧道场景下的延迟测试数据有公开报告吗?", "route": "RETRIEVAL"}
+{"text": "一加 13 的隐私相册加密算法目前支持的最大文件数量限制是多少,有没有更新记录?", "route": "RETRIEVAL"}
+{"text": "魅族 22 的 AI 大模型在离线状态下支持的自然语言理解范围有哪些具体的能力清单?", "route": "RETRIEVAL"}
+{"text": "红米 K80 Max 的游戏超频模式在连续运行两小时后,处理器温度保护机制的触发点是多少度?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 11 的实时翻译功能在非英语小语种上的覆盖列表和准确率统计数据来源哪里?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VII 的电影大师模式中,自定义 LUT 文件的导入后预览时间延迟优化方案细节。", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 70 的护眼屏技术在不同亮度等级下对人眼蓝光辐射的具体降低百分比数据。", "route": "RETRIEVAL"}
+{"text": "努比亚 Z90 的侧边指纹识别在湿手操作时的误触率控制标准是否有官方测试报告?", "route": "RETRIEVAL"}
+{"text": "realme GT9 Pro 的快充协议兼容列表中,是否包含第三方 PD 快充头的具体功率协商上限。", "route": "RETRIEVAL"}
+{"text": "iQOO 15 的自研电竞芯片 Q4 在渲染高帧率画面时的功耗表现对比图在哪里下载?", "route": "RETRIEVAL"}
+{"text": "华为 HarmonyOS NEXT 中,多设备协同功能的断网续传机制对大文件传输的支持大小限制。", "route": "RETRIEVAL"}
+{"text": "小米澎湃 OS 2.0 的车机互联模式下,手机导航投屏到车机的最低网速要求是多少?", "route": "RETRIEVAL"}
+{"text": "荣耀 MagicOS 9.0 的 AI 语音助手在处理方言指令时的识别准确率提升幅度具体数据。", "route": "RETRIEVAL"}
+{"text": "vivo OriginOS 5 的原子化小组件在低电量模式下的刷新频率调整规则是什么?", "route": "RETRIEVAL"}
+{"text": "最新一期的《智能手机电池循环寿命行业标准》中关于高温环境下的容量衰减计算公式在哪找?", "route": "RETRIEVAL"}
+{"text": "帮我查一下三星 Galaxy Z Fold5 的主屏幕最高支持多少赫兹的刷新率?", "route": "RETRIEVAL"}
+{"text": "荣耀 MagicOS 8.0 里那个 AI 消除功能,处理复杂背景时具体用了什么算法原理?", "route": "RETRIEVAL"}
+{"text": "vivo OriginOS 4 的原子组件能配置哪些第三方 App 的实时数据展示?请列出清单。", "route": "RETRIEVAL"}
+{"text": "有没有关于手机电池容量保持率测试的最新行业标准文档可以参考?", "route": "RETRIEVAL"}
+{"text": "想确认小米澎湃 OS 在低温环境下充电保护的具体温度阈值设定是多少。", "route": "RETRIEVAL"}
+{"text": "华为 Mate 80 系列的星闪技术在穿过金属屏蔽物后,通信距离衰减模型的参数是多少?", "route": "RETRIEVAL"}
+{"text": "能否提供一份 HarmonyOS NEXT 对旧款 NFC 卡模拟的支持率详细数据报告?", "route": "RETRIEVAL"}
+{"text": "OPPO ColorOS 15 里的隐私空间和安全文件夹,底层技术实现上具体有什么区别?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10 的 Tensor G5 NPU 算力相比前代 G4 提升了百分之多少?", "route": "RETRIEVAL"}
+{"text": "我想查找一下市面上最新的几款旗舰手机在夜景模式下的噪点控制对比评测数据。", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.0中关于隐私空间加密的具体算法标准文档在哪里可以查阅?", "route": "RETRIEVAL"}
+{"text": "有没有官方发布的关于iPhone 16 Pro Max屏幕在长时间显示静态画面后出现残影的测试报告?", "route": "RETRIEVAL"}
+{"text": "请帮我检索小米14 Ultra徕卡影像系统中可变光圈切换时机的官方技术参数说明。", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S25系列的Ultra版电池在低温环境下的放电效率衰减曲线数据有公开记录吗?", "route": "RETRIEVAL"}
+{"text": "vivo X200系列在天通卫星通话业务中,支持的最大并发连接数限制是多少?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Pro的潜望长焦镜头在最近一次固件更新后,光学防抖的补偿范围是否有调整?", "route": "RETRIEVAL"}
+{"text": "能否提供一加13 Pro搭载的自研芯片在超分渲染任务中的功耗与帧率平衡策略的详细解析?", "route": "RETRIEVAL"}
+{"text": "魅族22系列的AI大模型在离线模式下,具体支持哪些语言的自然语义理解能力清单?", "route": "RETRIEVAL"}
+{"text": "我想知道华为Mate 70 RS的星闪连接技术在工业级设备配对场景下,最大支持的节点数量限制是多少。", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10的Tensor G5处理器在进行实时视频翻译时的延迟优化方案细节在哪能找到?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的电影大师模式里,自定义LUT文件导入后的预览处理时间优化机制是什么?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 70系列的屏下摄像头技术,在强逆光环境下透光率的提升百分比数据出自哪里?", "route": "RETRIEVAL"}
+{"text": "努比亚Z80隐藏式前置摄像头的自拍模式是否触发了系统级的防抖算法,这个说法来源可靠吗?", "route": "RETRIEVAL"}
+{"text": "realme GT9 Pro的快充协议列表中,对于第三方PD充电头的功率协商上限是否有官方明确说明?", "route": "RETRIEVAL"}
+{"text": "iQOO 15的电竞芯片Q4在运行高负载游戏时,其动态温控策略的温度阈值设定是多少?", "route": "RETRIEVAL"}
+{"text": "HarmonyOS NEXT系统中,多端协同功能在断网状态下对超大文件的续传大小限制具体数值是多少?", "route": "RETRIEVAL"}
+{"text": "红米K80 Max的游戏超频模式连续运行两小时后,CPU温度保护机制触发的高温阈值数据在哪里公布过?", "route": "RETRIEVAL"}
+{"text": "最新一期的智能手机电池循环寿命行业标准中,针对高温环境的容量衰减计算公式出处是哪里?", "route": "RETRIEVAL"}
+{"text": "帮我查一下三星Galaxy Z Fold6的主屏幕在折叠状态下最高支持的刷新率Hz数值是多少。", "route": "RETRIEVAL"}
+{"text": "华为手机保修期怎么查?", "route": "RETRIEVAL"}
+{"text": "有没有办法确认我这台华为手机的剩余保修时间?", "route": "RETRIEVAL"}
+{"text": "在哪里能查到华为产品的官方保修状态详情?", "route": "RETRIEVAL"}
+{"text": "我想核实一下华为手机的保修结束日期,该去哪里查询?", "route": "RETRIEVAL"}
+{"text": "华为官网哪里可以查看设备的具体保修期限信息?", "route": "RETRIEVAL"}
+{"text": "如何获取华为手机当前的质保服务状态?", "route": "RETRIEVAL"}
+{"text": "请问华为手机的保修期查询入口在设置里的哪个位置?", "route": "RETRIEVAL"}
+{"text": "能不能告诉我查看华为终端保修有效期的具体步骤?", "route": "RETRIEVAL"}
+{"text": "华为用户中心提供保修状态查询功能吗?流程是怎样的?", "route": "RETRIEVAL"}
+{"text": "我需要知道华为手机过了多久还在保修期内,有在线查询工具吗?", "route": "RETRIEVAL"}
+{"text": "华为的售后系统里,如何检索到我设备的保修覆盖范围和时间?", "route": "RETRIEVAL"}
+{"text": "哪里可以找到关于华为手机保修政策及状态查询的官方指南?", "route": "RETRIEVAL"}
+{"text": "请指引我如何在华为官网上核对手机保修的有效状态。", "route": "RETRIEVAL"}
+{"text": "想知道华为手机是不是在保,应该访问什么页面查询?", "route": "RETRIEVAL"}
+{"text": "华为客服渠道中是否有专门用于查询保修状态的入口说明?", "route": "RETRIEVAL"}
+{"text": "如果我想确认华为手机的保修截止日期,该去哪个官方文档找?", "route": "RETRIEVAL"}
+{"text": "华为支持通过哪些方式让我查看到手机的详细保修信息?", "route": "RETRIEVAL"}
+{"text": "在哪里能查到华为手机购买后的保修服务起止时间?", "route": "RETRIEVAL"}
+{"text": "能否提供华为手机保修状态在线查询的链接或方法?", "route": "RETRIEVAL"}
+{"text": "华为终端设备的保修期状态查询,通常需要使用什么工具或服务?", "route": "RETRIEVAL"}
+{"text": "如何在小米手机设置里打开护眼模式?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS系统中,开启自动调节屏幕色温的具体操作路径是什么?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8系列有没有原生的夜间模式,怎么进入?", "route": "RETRIEVAL"}
+{"text": "vivo S20手机的蓝光过滤功能在哪里可以找到并开启?", "route": "RETRIEVAL"}
+{"text": "iPhone 16的深色模式在电池管理界面怎么设置?", "route": "RETRIEVAL"}
+{"text": "华为Mate70的防疲劳显示功能支持自定义色温吗,如何配置?", "route": "RETRIEVAL"}
+{"text": "一加Ace5 Pro的电竞屏护眼策略有哪些,具体步骤是怎样的?", "route": "RETRIEVAL"}
+{"text": "红米K80 Ultra上的类自然光显示效果怎么手动开启?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy Z Flip6的夜览模式在不同应用下是否独立控制,哪里设置?", "route": "RETRIEVAL"}
+{"text": "魅族21的柔光护眼模式参数如何调整,有官方教程吗?", "route": "RETRIEVAL"}
+{"text": "小米澎湃OS 2.0中,护眼模式的定时任务功能怎么用?", "route": "RETRIEVAL"}
+{"text": "Realme GT6 Neo的AI护眼算法在暗光环境下会自动生效吗?", "route": "RETRIEVAL"}
+{"text": "查找一下华为手机在鸿蒙系统下关于‘阅读模式’的详细使用说明。", "route": "RETRIEVAL"}
+{"text": "iQOO Neo9S Pro+的屏幕调光频率是多少,如何确认?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 V的电影滤色镜功能在哪里能查到官方支持列表?", "route": "RETRIEVAL"}
+{"text": "中兴Axon60 Ultra的屏幕刷新率自适应机制原理和关闭方法是什么?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9的Night Sight夜景拍摄模式下,曝光补偿的上限是多少?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge 60 Pro的手势唤醒相机功能在哪些国家/地区可用?", "route": "RETRIEVAL"}
+{"text": "最新发布的手机App启动时间测试数据哪里可以下载?", "route": "RETRIEVAL"}
+{"text": "我想查一下各家手机品牌关于红外遥控功能的兼容性清单。", "route": "RETRIEVAL"}
+{"text": "荣耀手机怎么关闭系统自带的推荐广告?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Pro 上哪里能关掉桌面弹窗广告?", "route": "RETRIEVAL"}
+{"text": "vivo Y200i 的系统推送广告如何彻底屏蔽?", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra 的负一屏广告入口在设置里的具体位置是什么?", "route": "RETRIEVAL"}
+{"text": "一加Ace 3V 的浏览器和主题商店广告怎么取消?", "route": "RETRIEVAL"}
+{"text": "有没有办法查询华为 Mate 60 系列鸿蒙系统的广告开关路径?", "route": "RETRIEVAL"}
+{"text": "realme GT6 Max 的系统服务里,个性化推荐广告在哪里关闭?", "route": "RETRIEVAL"}
+{"text": "三星 S24 Ultra 的 Bixby 或应用推荐广告如何禁用?", "route": "RETRIEVAL"}
+{"text": "魅族 21 Note 的 Flyme 系统广告清理指南在哪里找?", "route": "RETRIEVAL"}
+{"text": "iQOO Z9 Turbo+ 的通知栏广告过滤功能怎么用?", "route": "RETRIEVAL"}
+{"text": "红米 K70 Ultra 的全局广告限制开关在哪个菜单下?", "route": "RETRIEVAL"}
+{"text": "iPhone 15 Plus 的 App Store 个人化广告设置在哪里调整?", "route": "RETRIEVAL"}
+{"text": "谷歌 Pixel 8 Pro 的系统级广告拦截设置步骤是什么?", "route": "RETRIEVAL"}
+{"text": "诺基亚 G60 的运营商预装广告如何移除?", "route": "RETRIEVAL"}
+{"text": "查找一下 vivo iQOO Neo9 的系统优化中关于广告拦截的具体说明。", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 V 的视频播放器自带推荐广告怎么去掉?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 50 Ultra 的软件中心推荐内容如何关闭?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge S40 的系统内置应用推广链接怎么屏蔽?", "route": "RETRIEVAL"}
+{"text": "好奇问问各家品牌最新系统版本中广告隐私设置的更新内容。", "route": "RETRIEVAL"}
+{"text": "有没有官方文档列出所有安卓主流品牌的广告关闭操作手册?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra 的潜望式长焦镜头具体参数是多少?", "route": "RETRIEVAL"}
+{"text": "小米 14 Pro 支持最高多少瓦的无线充电速度,官方数据在哪里查?", "route": "RETRIEVAL"}
+{"text": "想知道华为 Mate 60 RS 保时捷设计版的卫星通话功能具体覆盖哪些国家。", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra 的两颗哈苏联名镜头分别是多少像素和焦距?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic 6 Pro 的鹰眼抓拍模式在设置里叫什么名字,怎么开启?", "route": "RETRIEVAL"}
+{"text": "一加 12 的杜比视界 HDR 视频播放分辨率上限是多少,有官方文档说明吗?", "route": "RETRIEVAL"}
+{"text": "查找一下三星 S24 Ultra 的 S Pen 笔尖压感级别具体参数。", "route": "RETRIEVAL"}
+{"text": "iPhone 15 Pro Max 的视频录制帧率在电影模式下最高能达到多少?", "route": "RETRIEVAL"}
+{"text": "魅族 21 Pro 的无网通信功能在什么场景下可用,官方公告怎么说的?", "route": "RETRIEVAL"}
+{"text": "红米 K70 Pro 的散热材料使用了什么规格,官方技术白皮书有提及吗?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的实体快门键在相机应用里支持哪些自定义操作?", "route": "RETRIEVAL"}
+{"text": "realme GT5 Pro 的 IMX906 传感器具体支持的 ISO 范围是多少?", "route": "RETRIEVAL"}
+{"text": "谷歌 Pixel 9 Pro 的 AI 实时翻译功能目前支持哪些语言列表?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 系列屏幕护眼方案中提到的‘类纸显示’模式亮度下限是多少?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge 40 Neo 的侧边指纹解锁灵敏度调节选项在哪里能查到设置路径?", "route": "RETRIEVAL"}
+{"text": "iQOO 12 的自研电竞芯片 Q1 在游戏插帧的具体帧率区间是多少?", "route": "RETRIEVAL"}
+{"text": "vivo X Fold3 的折叠屏铰链寿命测试标准数据,官方有没有发布报告?", "route": "RETRIEVAL"}
+{"text": "小米 Civi 4 Pro 的人像美颜算法是否支持第三方滤镜,哪里可以查看兼容列表?", "route": "RETRIEVAL"}
+{"text": "查找华为鸿蒙系统 NEXT 版本中关于应用权限管理的最新变化说明。", "route": "RETRIEVAL"}
+{"text": "一加 Ace 3V 的电池健康度查看方式是否需要开启开发者选项,官方教程在哪?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra的潜望长焦具体是多少倍,官方参数在哪查?", "route": "RETRIEVAL"}
+{"text": "荣耀magic6 pro的屏幕峰值亮度官方数据是多少?", "route": "RETRIEVAL"}
+{"text": "oppo find x7 ultra的主摄传感器型号是什么?", "route": "RETRIEVAL"}
+{"text": "小米14 ultra支持的最高有线充电功率具体数值是多少?", "route": "RETRIEVAL"}
+{"text": "华为mate60 pro的卫星通话功能支持哪些运营商?", "route": "RETRIEVAL"}
+{"text": "三星s24ultra的galaxy ai实时同传功能现在支持多少种语言?", "route": "RETRIEVAL"}
+{"text": "一加12的哈苏影像系统里有哪些独家色彩滤镜?", "route": "RETRIEVAL"}
+{"text": "魅族21pro的无网通信技术在什么距离内有效?", "route": "RETRIEVAL"}
+{"text": "realme gt5 pro的散热堆叠面积是多少平方厘米?", "route": "RETRIEVAL"}
+{"text": "谷歌pixel8 pro的电池容量具体是多少毫安时?", "route": "RETRIEVAL"}
+{"text": "中兴axon60u的护眼模式是否支持色温自定义调节?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉edge40的侧边指纹识别属于超声波还是光学类型?", "route": "RETRIEVAL"}
+{"text": "iQOO12的v3芯片在游戏插帧技术上最高能到多少帧?", "route": "RETRIEVAL"}
+{"text": "vivo x fold3的铰链开合寿命测试标准是多少万次?", "route": "RETRIEVAL"}
+{"text": "小米civi4pro的自拍镜头前置像素和光圈大小分别是多少?", "route": "RETRIEVAL"}
+{"text": "鸿蒙next版本中应用权限管理新增了哪些控制选项?", "route": "RETRIEVAL"}
+{"text": "索尼xperia1vi的实体快门键在专业模式下可以录制视频吗?", "route": "RETRIEVAL"}
+{"text": "redmi k70至尊版的处理器满血频率是多少赫兹?", "route": "RETRIEVAL"}
+{"text": "iphone15plus的灵动岛区域在锁屏界面会显示哪些通知?", "route": "RETRIEVAL"}
+{"text": "诺基亚g60的电池续航时间在重度使用下官方宣称能维持多久?", "route": "RETRIEVAL"}
+{"text": "请问华为手机的EMUI系统如何禁止应用自动在后台更新?", "route": "RETRIEVAL"}
+{"text": "我想查一下小米14的影像芯片具体型号,以及它支持的最大光学变焦倍数是多少。", "route": "RETRIEVAL"}
+{"text": "vivo X100 Pro的天玑9300处理器在Geekbench跑分中的单核和多核成绩官方数据是多少?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic5 Pro的AI隔空手势操作具体包含哪些功能,需要在哪里开启权限?", "route": "RETRIEVAL"}
+{"text": "OPPO Find N3折叠屏的内屏分辨率和刷新率调节选项有几种,官方参数表怎么找?", "route": "RETRIEVAL"}
+{"text": "一加Ace 3V的电池快充协议是私有协议还是通用协议,最大充电功率具体数值多少?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S24 Ultra的Ultra Wide相机镜头广角角度是多少度,有没有畸变矫正说明?", "route": "RETRIEVAL"}
+{"text": "魅族21 PRO的无界壁纸引擎支持哪些自定义尺寸的图片,导入路径在哪里?", "route": "RETRIEVAL"}
+{"text": "realme GT Neo6的屏幕峰值亮度在不同光照条件下是如何自动调节的,说明书有写吗?", "route": "RETRIEVAL"}
+{"text": "谷歌Pixel 8 Pro的Live Translate语音翻译延迟时间官方宣称是多少毫秒?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 50 Ultra的后盖材质是什么,防刮擦测试标准依据的是什么?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉edge 50 Pro的侧边电源键是否集成了指纹识别,具体是电容式还是超声波式?", "route": "RETRIEVAL"}
+{"text": "iQOO 12的自研电竞芯片Q2在渲染插帧时支持的游戏列表有哪些,官方公告哪里看?", "route": "RETRIEVAL"}
+{"text": "vivo X Fold3的内外双屏切换是否有延迟优化方案,技术文档里有提到具体机制吗?", "route": "RETRIEVAL"}
+{"text": "小米Civi 4 Pro的前置双摄在夜景模式下的光圈大小分别是多少,能否手动调节?", "route": "RETRIEVAL"}
+{"text": "鸿蒙NEXT版本中关于跨设备剪贴板同步的具体操作流程和限制条件是什么?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的电影拍摄模式中支持的Log格式有哪些,色深深度是多少bit?", "route": "RETRIEVAL"}
+{"text": "红米K70至尊版的钛金属边框抗腐蚀测试是通过什么标准进行的,有无官方报告?", "route": "RETRIEVAL"}
+{"text": "iPhone 15 Plus的MagSafe磁吸配件兼容性列表在哪里可以查看,支持的设备类型有哪些?", "route": "RETRIEVAL"}
+{"text": "诺基亚G60的回收材料使用比例具体是多少,环保认证标识在哪里可以找到?", "route": "RETRIEVAL"}
+{"text": "想确认一下一加12的屏幕分辨率具体数值,还有像素密度PPI是多少,能帮我查下官方参数吗?", "route": "RETRIEVAL"}
+{"text": "请问vivo X100 Ultra的潜望长焦镜头支持多少倍光学变焦,这个数据在产品详情页哪里能找到?", "route": "RETRIEVAL"}
+{"text": "荣耀magic6 pro这块屏幕的最大亮度能达到多少尼特,官方有没有公布具体的峰值数据?", "route": "RETRIEVAL"}
+{"text": "oppo find x7 ultra的主摄像头用的传感器型号是什么,能不能告诉我具体的芯片名称?", "route": "RETRIEVAL"}
+{"text": "小米14 ultra支持的有线充电功率最高是多少瓦,需要去官网查一下确切数值。", "route": "RETRIEVAL"}
+{"text": "华为mate60 pro卫星通话功能具体兼容哪些国内的运营商,这个信息比较重要,麻烦查下。", "route": "RETRIEVAL"}
+{"text": "三星s24ultra的galaxy ai实时同传现在开放支持的语言种类有多少种,是刚更新的数据吗?", "route": "RETRIEVAL"}
+{"text": "一加12搭载的哈苏影像系统里,有哪些是专门定制的独家色彩滤镜,需要详细列表。", "route": "RETRIEVAL"}
+{"text": "魅族21pro宣传的无网通信技术,实际有效的通信距离范围大概是多少米?", "route": "RETRIEVAL"}
+{"text": "realme gt5 pro手机内部散热堆叠的具体面积有多大,单位是平方厘米,有准确数据吗?", "route": "RETRIEVAL"}
+{"text": "谷歌pixel8 pro的电池容量具体是几毫安时,别给我个大概值,要精确数字。", "route": "RETRIEVAL"}
+{"text": "中兴axon60u的护眼模式里,用户能不能自己调节色温,还是只能选固定档位?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉edge40侧边那个指纹识别模块,技术原理是超声波的还是光学的?", "route": "RETRIEVAL"}
+{"text": "iQOO12内置的v3芯片在游戏插帧场景下,最高能支持渲染到多少帧数?", "route": "RETRIEVAL"}
+{"text": "vivo x fold3折叠屏的铰链结构,官方宣称的开合寿命测试标准达到多少次?", "route": "RETRIEVAL"}
+{"text": "小米civi4pro的自拍镜头,前置摄像头的像素数量和光圈大小具体参数各是多少?", "route": "RETRIEVAL"}
+{"text": "鸿蒙next版本在应用权限管理上,新增了哪些具体的控制选项或限制规则?", "route": "RETRIEVAL"}
+{"text": "索尼xperia1vi的实体快门键,在专业视频录制模式下是否能直接触发录像功能?", "route": "RETRIEVAL"}
+{"text": "redmi k70至尊版的处理器满血版频率是多少赫兹,官方发布的规格书里怎么写的?", "route": "RETRIEVAL"}
+{"text": "iphone15plus灵动岛在锁屏界面状态下,会显示哪些类型的应用通知内容?", "route": "RETRIEVAL"}
+{"text": "鸿蒙NEXT系统里,应用迁移的具体步骤是什么,有没有官方教程?", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra的徕卡光学镜头组具体包含几颗镜片,参数表在哪能查?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra的双潜望长焦结构支持多少倍无损变焦,官方技术文档有说明吗?", "route": "RETRIEVAL"}
+{"text": "vivo X Fold3 Pro的铰链采用了哪种新材料,官方宣称的抗弯折次数是多少?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的鹰眼抓拍模式在弱光环境下最大支持多少帧每秒,说明书里写了没?", "route": "RETRIEVAL"}
+{"text": "三星S24系列的Galaxy AI实时同传功能目前支持哪些小语种,更新日志里有详细列表吗?", "route": "RETRIEVAL"}
+{"text": "一加12搭载的哈苏大师色彩模式,具体包含了哪几种预设风格,可以在哪里查看官方介绍?", "route": "RETRIEVAL"}
+{"text": "魅族21 Pro的无界壁纸引擎在本地上传图片时,对图片格式和大小有什么具体限制?", "route": "RETRIEVAL"}
+{"text": "realme GT Neo6的屏幕峰值亮度在户外强光下能否达到2000nit,产品详情页有明确标注吗?", "route": "RETRIEVAL"}
+{"text": "谷歌Pixel 8 Pro的录音转文字功能,支持的离线语言包有哪些,下载路径在哪里?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 50的卫星通信模块,在国内具体支持哪家运营商的直连服务,政策文件怎么查?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉edge 50的侧面指纹识别模块,其感应面积具体尺寸是多少毫米,技术规格书有写吗?", "route": "RETRIEVAL"}
+{"text": "iQOO 12的自研电竞芯片Q3,在渲染插帧时是否支持VR游戏,官方适配列表去哪看?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的实体快门键,在电影专业模式下是否支持自定义快捷键映射,设置菜单在哪?", "route": "RETRIEVAL"}
+{"text": "红米K70至尊版的钛金属边框,其抗腐蚀等级通过了什么国际标准测试,报告编号是多少?", "route": "RETRIEVAL"}
+{"text": "iPhone 15 Plus的MagSafe磁吸阵列,其兼容的第三方配件品牌列表官方有公布过吗?", "route": "RETRIEVAL"}
+{"text": "诺基亚G60的机身回收材料占比,具体使用了多少比例的海洋塑料,环保认证证书在哪下载?", "route": "RETRIEVAL"}
+{"text": "华为Mate60 Pro的北斗卫星消息功能,在发送图文消息时,单次传输的最大字数限制是多少?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra的蔡司T*镀膜工艺,在防眩光和透光率方面的具体数据表现如何,实验室报告有吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6的AI语音助手在离线状态下,支持执行哪些特定的指令操作,用户手册有列出清单吗?", "route": "RETRIEVAL"}
+{"text": "我想查一下华为Mate60 Pro的电池容量具体是多少毫安时,官网参数页有写吗?", "route": "RETRIEVAL"}
+{"text": "能否帮我检索一加12的屏幕刷新率最高支持多少赫兹,以及像素密度PPI的具体数值?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra的潜望式长焦镜头光学变焦倍率是多少,产品详情页能找到准确数据吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro这块屏幕的峰值亮度官方公布的尼特数是多少?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra的主摄传感器型号叫什么名字,能不能在规格书里查到?", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra支持的有线充电最大功率瓦数是多少,需要确认官方确切数值。", "route": "RETRIEVAL"}
+{"text": "华为Mate60 Pro的卫星通话功能兼容哪些国内运营商,这个兼容性列表在哪里可以查到?", "route": "RETRIEVAL"}
+{"text": "三星S24 Ultra的Galaxy AI实时同传功能目前开放支持多少种语言,是最新的更新数据吗?", "route": "RETRIEVAL"}
+{"text": "一加12搭载的哈苏影像系统包含哪些独家定制色彩滤镜,请提供详细列表。", "route": "RETRIEVAL"}
+{"text": "魅族21 Pro宣传的无网通信技术,实际有效通信距离范围大概是多少米?", "route": "RETRIEVAL"}
+{"text": "realme GT5 Pro手机内部散热堆叠面积有多大,单位是平方厘米,有精确数据吗?", "route": "RETRIEVAL"}
+{"text": "谷歌Pixel8 Pro的电池容量具体是几毫安时,我要精确数字,不要估算值。", "route": "RETRIEVAL"}
+{"text": "中兴Axon60u的护眼模式是否允许用户自定义调节色温,还是仅提供固定档位?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge40侧边指纹识别模块的技术原理是超声波还是光学方案?", "route": "RETRIEVAL"}
+{"text": "iQOO12内置的V3芯片在游戏插帧场景下最高支持渲染到多少帧?", "route": "RETRIEVAL"}
+{"text": "vivo X Fold3折叠屏的铰链结构官方宣称的开合寿命测试标准达到了多少次?", "route": "RETRIEVAL"}
+{"text": "小米Civi4Pro的自拍镜头前置摄像头的像素数量和光圈大小各是多少?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia1 VI的实体快门键在专业视频录制模式下能否直接触发录像功能?", "route": "RETRIEVAL"}
+{"text": "Redmi K70至尊版处理器满血版的频率是多少赫兹,官方规格书里是怎么写的?", "route": "RETRIEVAL"}
+{"text": "苹果最新发布的iOS 18系统里,锁屏界面新增了哪些小组件类型?", "route": "RETRIEVAL"}
+{"text": "我想了解一下华为鸿蒙NEXT操作系统对第三方应用的兼容性列表在哪里可以下载。", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra的徕卡Summilux镜头具体的光圈值是多少,参数页有详细标注吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra的主摄传感器尺寸具体是多少英寸,官网的技术规格书里有写吗?", "route": "RETRIEVAL"}
+{"text": "vivo X Fold3 Pro折叠屏手机在展开状态下屏幕的具体分辨率是多少,用户手册能查到吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的鹰眼相机模式在拍摄高速运动物体时,快门速度最快能达到多少?", "route": "RETRIEVAL"}
+{"text": "三星S24 Ultra的Galaxy AI实时翻译功能目前是否支持阿拉伯语,更新日志里有说明吗?", "route": "RETRIEVAL"}
+{"text": "一加12的哈苏专业模式里,RAW格式文件是否支持保留白平衡数据,官方文档怎么说的?", "route": "RETRIEVAL"}
+{"text": "魅族21 Pro的Flyme Auto车机互联功能,最低支持的安卓手机版本是什么?", "route": "RETRIEVAL"}
+{"text": "realme GT Neo6的屏幕最高刷新率是120Hz还是144Hz,产品详情页参数表确认一下。", "route": "RETRIEVAL"}
+{"text": "谷歌Pixel 8 Pro的隐私指示灯功能在开启后,能否查看具体被哪些应用调用过摄像头,设置菜单在哪?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 50的卫星通信功能在国内具体覆盖哪些省份,有没有详细的网络覆盖地图可以下载?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉edge 50的指纹识别模块采用的是屏下光学方案还是超声波方案,技术白皮书有写吗?", "route": "RETRIEVAL"}
+{"text": "iQOO 12的自研电竞芯片Q3在游戏超分技术中,最高能将低分辨率画面提升到多少像素?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的侧边指纹解锁功能是否支持佩戴手套操作,说明书里的注意事项有提到吗?", "route": "RETRIEVAL"}
+{"text": "红米K70至尊版的钛金属边框具体厚度是多少毫米,工业设计报告里能查到这个数据吗?", "route": "RETRIEVAL"}
+{"text": "iPhone 15 Plus的MagSafe充电线圈直径具体是多少毫米,苹果官方的维修手册里有标注吗?", "route": "RETRIEVAL"}
+{"text": "诺基亚G60机身使用的再生塑料具体来源于什么类型的废弃物,环保认证证书的具体编号是多少?", "route": "RETRIEVAL"}
+{"text": "华为Mate60 Pro的北斗卫星消息功能发送图片时,单张图片最大支持多少兆字节?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra的蔡司T*镀膜工艺在防刮擦测试中达到了莫氏硬度几级,实验室测试报告有公开吗?", "route": "RETRIEVAL"}
+{"text": "请问荣耀Magic6的AI语音助手在离线状态下,具体支持执行哪些特定的指令操作?用户手册里有列出完整清单吗?", "route": "RETRIEVAL"}
+{"text": "我想确认一下华为Mate60 Pro的电池容量具体数值是多少毫安时,官网的产品参数页上是否有明确标注?", "route": "RETRIEVAL"}
+{"text": "能不能帮我查一下一加12的屏幕刷新率最高支持多少赫兹,以及它的像素密度PPI具体是多少?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra采用的潜望式长焦镜头,其光学变焦倍率具体是多少?在产品详情页能找到准确数据吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro这块屏幕的官方公布的峰值亮度尼特数到底是多少?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra的主摄传感器具体型号叫什么?能否在官方规格书里查到详细信息?", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra支持的有线充电最大功率瓦数是多少?我需要确认一下官方的确切数值。", "route": "RETRIEVAL"}
+{"text": "华为Mate60 Pro的卫星通话功能兼容哪些国内运营商?这个兼容性列表在哪里可以查询到?", "route": "RETRIEVAL"}
+{"text": "一加12搭载的哈苏影像系统包含哪些独家定制的色彩滤镜?请提供一份详细列表。", "route": "RETRIEVAL"}
+{"text": "realme GT5 Pro手机内部的散热堆叠面积有多大?单位是平方厘米,有精确数据吗?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge40侧边指纹识别模块的技术原理究竟属于超声波方案还是光学方案?", "route": "RETRIEVAL"}
+{"text": "vivo X Fold3折叠屏手机的铰链结构,官方宣称的开合寿命测试标准达到了多少次?", "route": "RETRIEVAL"}
+{"text": "苹果最新发布的iOS 18系统里,锁屏界面具体新增了哪些类型的小组件?", "route": "RETRIEVAL"}
+{"text": "帮我查一下华为Mate60 Pro的北斗卫星消息功能在发送图片时,单张图片的最大文件大小限制是多少兆字节?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra采用的蔡司T*镀膜工艺,在官方实验室的防刮擦测试中具体达到了莫氏硬度的几级?有公开报告吗?", "route": "RETRIEVAL"}
+{"text": "我想确认荣耀Magic6的AI语音助手在完全离线状态下,具体支持执行哪些特定的指令操作?用户手册里有完整的清单列表吗?", "route": "RETRIEVAL"}
+{"text": "能不能帮我搜索一下一加12的屏幕最高刷新率是多少赫兹,以及它的像素密度PPI的具体数值是多少?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra的潜望式长焦镜头光学变焦倍率确切是多少?在产品详情页的参数表里能找到准确数据吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro这块屏幕的官方参数里,公布的峰值亮度尼特数具体数值到底是多少?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra的主摄传感器具体型号名称叫什么?能否在官方的技术规格书里查到详细信息?", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra支持的有线充电最大功率瓦数是多少?我需要去官网确认一下确切数值。", "route": "RETRIEVAL"}
+{"text": "华为Mate60 Pro的卫星通话功能具体兼容哪些国内运营商?这个兼容性列表的查询地址在哪里?", "route": "RETRIEVAL"}
+{"text": "请提供一份详细列表,说明一加12搭载的哈苏影像系统包含哪些独家定制的色彩滤镜。", "route": "RETRIEVAL"}
+{"text": "realme GT5 Pro手机内部的散热堆叠面积具体有多大?单位要求是平方厘米,有没有精确的数据文档?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60u的护眼模式是否允许用户自定义调节色温,还是说只提供固定的几个档位设置?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge40侧边指纹识别模块的技术原理究竟是超声波方案还是光学方案?需要查技术白皮书确认。", "route": "RETRIEVAL"}
+{"text": "iQOO12内置的自研电竞芯片V3在游戏插帧场景下,最高支持将渲染帧数提升到多少?", "route": "RETRIEVAL"}
+{"text": "vivo X Fold3折叠屏的铰链结构,官方宣称的开合寿命测试标准具体达到了多少次循环?", "route": "RETRIEVAL"}
+{"text": "小米Civi4Pro的自拍镜头前置摄像头的像素数量是多少,光圈大小又是多少?参数页上有详细标注吗?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia1 VI的实体快门键,在专业视频录制模式下是否能直接触发录像功能?说明书里怎么写的?", "route": "RETRIEVAL"}
+{"text": "Redmi K70至尊版处理器的满血版频率具体是多少赫兹?官方规格书里的记载是如何表述的?", "route": "RETRIEVAL"}
+{"text": "苹果iOS 18系统在锁屏界面新增的小组件类型具体有哪些?更新日志或发布会资料里有列出吗?", "route": "RETRIEVAL"}
+{"text": "我想找一下华为鸿蒙NEXT操作系统对第三方应用的兼容性列表在哪里可以下载,有官方入口吗?", "route": "RETRIEVAL"}
+{"text": "小米14 Pro的徕卡光学镜头具体采用了哪种镀膜技术,官方技术文档里有详细说明吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7的卫星通信功能在户外无信号时,发送文字消息的具体延迟时间大概是多少秒?有实测数据报告吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro搭载的鹰眼相机抓拍速度能达到多少张每秒?参数表里有没有标注这个帧率数值?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Ultra的潜望式长焦镜头支持多少倍的混合变焦?产品详情页的参数对比表中能否查到?", "route": "RETRIEVAL"}
+{"text": "一加Ace 3V的屏幕峰值亮度在强光模式下具体是多少尼特?需要确认官网规格书里的确切数字。", "route": "RETRIEVAL"}
+{"text": "华为Mate XT三折叠屏手机展开后的内屏分辨率具体是多少?发布会PPT或官方介绍视频里有提到吗?", "route": "RETRIEVAL"}
+{"text": "苹果iPhone 16系列的ProMotion自适应刷新率在后台运行时最低能降到几赫兹?系统设置说明里有写吗?", "route": "RETRIEVAL"}
+{"text": "红米Note 13 Pro+的机身厚度具体毫米数是多少?工业设计白皮书里是否公开了精确尺寸?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的音频解码器支持的无损格式有哪些?用户手册的音频章节里列出了完整列表吗?", "route": "RETRIEVAL"}
+{"text": "realme GT Neo6的电池快充协议是否兼容PD 3.0标准?充电器规格说明书上有标注兼容列表吗?", "route": "RETRIEVAL"}
+{"text": "魅族21 Pro的超声波指纹解锁在湿手状态下识别成功率大概是多少?实验室测试报告里有公开数据吗?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60 Ultra的5G基带具体型号是什么?技术规格书里的芯片列表能查到吗?", "route": "RETRIEVAL"}
+{"text": "iQOO 12的自研电竞芯片在渲染路径追踪场景下,最高能提升多少帧率?游戏中心官方评测里有数据吗?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge S30的侧面电源键集成了指纹识别,其识别面积具体是多大平方厘米?拆机报告里有测量数据吗?", "route": "RETRIEVAL"}
+{"text": "vivo X Fold3 Pro的铰链使用了什么类型的合金材料?官方发布的材料科学分析报告里有提及吗?", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra的莱卡Summilux镜头光圈值最大是多少f/1.6还是f/1.8?摄影杂志的专业评测文章里有确认过吗?", "route": "RETRIEVAL"}
+{"text": "华为Pocket 2的大折叠屏在手机合盖状态下的最小曲率半径是多少毫米?工业设计图集里有标注吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic Vs2的轻薄机身设计中,电池能量密度具体达到了多少Wh/kg?环保与能源部门有发布相关数据吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Reno12的AI消除功能在去除复杂背景时,识别准确率大概能达到百分之多少?算法测评白皮书里有结论吗?", "route": "RETRIEVAL"}
+{"text": "苹果iOS 18系统中,Siri的新增语音包数量有多少个?App Store的更新日志或新闻稿里有统计吗?", "route": "RETRIEVAL"}
+{"text": "请问三星 Galaxy S24 Ultra 的存储卡最大支持容量具体是多少?有没有官方文档说明?", "route": "RETRIEVAL"}
+{"text": "我想查一下华为 Mate60 Pro 在发射卫星消息时,如果包含高清图片,单条消息的最大文件体积限制是多少 MB?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra 屏幕采用的蔡司镀膜技术在防刮测试中,莫氏硬度等级具体达到了多少?有公开的实验室报告吗?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic6 的 AI 语音助手在完全断网的情况下,到底能执行哪些具体指令?用户手册里有列出完整清单吗?", "route": "RETRIEVAL"}
+{"text": "麻烦搜一下一加 12 屏幕的最高刷新率数值和 PPI 像素密度具体是多少赫兹和点数?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra 潜望长焦镜头的光学变焦倍数确切数字是多少?产品详情页的参数表里能找到准确数据吗?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic6 Pro 这块屏幕的峰值亮度官方公布的尼特数具体是多少?参数表里确认一下。", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra 的主摄传感器具体型号名称叫什么?能否在官方技术规格书中查到详细信息?", "route": "RETRIEVAL"}
+{"text": "小米 14 Ultra 支持的有线充电最大功率瓦数是多少?我需要去官网核实确切数值。", "route": "RETRIEVAL"}
+{"text": "华为 Mate60 Pro 的卫星通话功能兼容哪些国内运营商?兼容性列表的查询网址在哪里?", "route": "RETRIEVAL"}
+{"text": "请提供一份详细列表,说明一加 12 搭载的哈苏影像系统包含哪些独家定制的色彩滤镜选项。", "route": "RETRIEVAL"}
+{"text": "realme GT5 Pro 手机内部散热堆叠的具体面积有多大?单位要求是平方厘米,有没有精确的数据文档?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60u 的护眼模式是否允许用户自定义调节色温,还是仅提供固定的几个档位?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge40 侧边指纹识别模块的技术原理是超声波方案还是光学方案?需要查技术白皮书确认。", "route": "RETRIEVAL"}
+{"text": "vivo X Fold3 折叠屏铰链结构的开合寿命测试标准,官方宣称达到了多少次循环?", "route": "RETRIEVAL"}
+{"text": "小米 Civi4Pro 的自拍镜头前置摄像头像素数量是多少,光圈大小又是多少?参数页上有标注吗?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia1 VI 的实体快门键在专业视频录制模式下是否能直接触发录像?说明书里怎么写的?", "route": "RETRIEVAL"}
+{"text": "帮我查一下今天上证指数收盘的具体点数是多少?", "route": "RETRIEVAL"}
+{"text": "纳斯达克综合指数最近一个月的最高点和最低点分别出现在哪一天?", "route": "RETRIEVAL"}
+{"text": "能不能告诉我比特币目前的价格走势,以及它过去24小时的涨跌幅?", "route": "RETRIEVAL"}
+{"text": "我想查询一下创业板指本周的累计跌幅数据,官方金融网站有发布吗?", "route": "RETRIEVAL"}
+{"text": "请问恒生指数当前是否处于历史高位区间?需要参考最新的行情报告。", "route": "RETRIEVAL"}
+{"text": "帮我搜一下黄金现货价格在伦敦金市今天的最新报价是多少美元每盎司。", "route": "RETRIEVAL"}
+{"text": "科创50ETF今日的资金净流入量具体数值是多少?券商研报里有统计吗?", "route": "RETRIEVAL"}
+{"text": "美联储最近的利率决议结果是什么?对美股市场产生了哪些即时影响?", "route": "RETRIEVAL"}
+{"text": "请查找一下A股市场中新能源板块今天的领涨个股是哪几只及其涨幅百分比。", "route": "RETRIEVAL"}
+{"text": "我想了解道琼斯工业平均指数在过去一周内的波动率具体是多少?", "route": "RETRIEVAL"}
+{"text": "能否提供一下沪深300股指期货今日的持仓量变化数据?期货交易所官网有公示。", "route": "RETRIEVAL"}
+{"text": "日元兑美元汇率目前的中间价是多少?央行公告或外汇市场数据能查到吗?", "route": "RETRIEVAL"}
+{"text": "我想知道小米集团股票在港交所的实时换手率是多少,有交易明细吗?", "route": "RETRIEVAL"}
+{"text": "请查询一下国际原油价格(WTI)当前的报价,以及它受地缘政治影响的最新动态分析。", "route": "RETRIEVAL"}
+{"text": "创业板指数的市盈率(PE)分位数现在处于什么水平?Wind终端的数据是怎么显示的?", "route": "RETRIEVAL"}
+{"text": "帮忙找找特斯拉股票的回购计划细节和已执行金额,SEC文件里有记录吗?", "route": "RETRIEVAL"}
+{"text": "我想确认一下标普500指数中科技类权重股今天的整体表现,大盘指数编制规则里有说明吗?", "route": "RETRIEVAL"}
+{"text": "请问铜价期货市场今日的收盘价是多少?大宗商品资讯平台有实时更新吗?", "route": "RETRIEVAL"}
+{"text": "查找一下中证1000指数的成分股数量变动情况,指数公司发布的公告是什么时候的?", "route": "RETRIEVAL"}
+{"text": "我需要知道英伟达股价在最近财报发布后的单日最大跌幅是多少,财经新闻有报道吗?", "route": "RETRIEVAL"}
+{"text": "帮我检索一下瑞银集团关于明年全球股市预测的报告摘要,哪里可以下载完整版?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 的无线反向充电功率具体是多少瓦?官方有没有详细说明?", "route": "RETRIEVAL"}
+{"text": "我想确认一下华为 Mate60 Pro 的卫星通话功能在极端低温环境下是否有特殊限制,技术白皮书里有提到吗?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra 的潜望镜头支持多少倍混合变焦?产品参数页的具体数值是什么?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic6 系列的 AI 助手是否支持离线识别物体?用户手册里有没有列出支持的离线指令列表?", "route": "RETRIEVAL"}
+{"text": "小米 14 Ultra 的徕卡影像系统有哪些独家定制的色彩模式?官方文档中详细列出了哪些选项?", "route": "RETRIEVAL"}
+{"text": "一加 12 的屏幕刷新率在省电模式下会自动切换到低频吗?设置指南中有说明最低频率是多少吗?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S24 Ultra 的 S Pen 笔尖材质是什么?有没有官方发布的维护指南提到更换笔尖的规格?", "route": "RETRIEVAL"}
+{"text": "苹果 iPhone 15 Pro Max 的 ProMotion 自适应刷新率在不同亮度下的调整范围是多少?开发者文档里有数据吗?", "route": "RETRIEVAL"}
+{"text": "realme GT5 Pro 的散热系统采用了什么类型的均热板?技术参数表中的具体尺寸和材料是什么?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60u 的护眼模式是否支持自定义调节蓝光过滤强度?说明书中提到可调节的范围是多少吗?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge40 的侧边指纹解锁速度平均需要多少毫秒?性能测试报告中有记录平均值吗?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia1 VI 的视频录制模式中,是否支持外接麦克风进行音频输入?附件清单里包含哪些音频接口标准?", "route": "RETRIEVAL"}
+{"text": "Find X7 的无线反向充电能否同时给两个设备供电?使用场景中是否有明确的功率分配说明?", "route": "RETRIEVAL"}
+{"text": "想知道今天上证指数收盘的具体点位,以及它相对于昨日收盘价的变化百分比。最新的行情网站能查到吗?", "route": "RETRIEVAL"}
+{"text": "纳斯达克综合指数在过去一周内的最高点和最低点分别出现在哪一天?财经新闻有总结这些数据吗?", "route": "RETRIEVAL"}
+{"text": "比特币最近 24 小时的价格波动幅度是多少?主要交易平台的数据是否能提供详细走势?", "route": "RETRIEVAL"}
+{"text": "创业板指本周的累计跌幅数据是多少?官方金融网站是否有发布周度分析报告?", "route": "RETRIEVAL"}
+{"text": "恒生指数当前是否处于历史高位区间?需要参考最新的行情报告或分析文章来确认。", "route": "RETRIEVAL"}
+{"text": "伦敦金市今天的现货黄金价格是多少美元每盎司?大宗商品资讯平台能提供实时更新数据吗?", "route": "RETRIEVAL"}
+{"text": "科创 50ETF 今日的资金净流入量具体数值是多少?券商研报或交易所公告中有统计吗?", "route": "RETRIEVAL"}
+{"text": "美联储最近的利率决议结果是什么?对美股市场产生了哪些即时影响?相关会议纪要在哪里可以找到?", "route": "RETRIEVAL"}
+{"text": "请帮我查询一下小米14的屏幕峰值亮度具体是多少尼特,官方参数表里是怎么写的?", "route": "RETRIEVAL"}
+{"text": "我想了解一下华为Mate60 Pro在极端低温环境下卫星通话功能是否有限制,技术白皮书中有相关说明吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7支持的最大无线反向充电功率是多少瓦?产品详情页有没有标注具体数值?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra的潜望式长焦镜头支持的混合变焦倍数上限是多少?规格说明书里是怎么定义的?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6系列的人工智能助手能否在没有网络的情况下识别物体?用户手册中列出了哪些离线指令?", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra的徕卡影像系统有哪些独有的色彩风格选项?官方文档中详细列举了哪几种模式?", "route": "RETRIEVAL"}
+{"text": "一加12在开启省电模式后,屏幕刷新率会自动降低到多少赫兹?设置指南里有说明最低频率限制吗?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S24 Ultra的S Pen手写笔采用的是何种材质制作?维修指南中是否提到了笔尖的更换标准?", "route": "RETRIEVAL"}
+{"text": "iPhone 15 Pro Max的ProMotion自适应刷新率在屏幕高亮度和低亮度下分别会调整到什么范围?开发者文档中有数据支撑吗?", "route": "RETRIEVAL"}
+{"text": "realme GT5 Pro内部使用了什么类型的均热板散热方案?技术参数表中关于尺寸和材料的描述是什么?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60u的护眼模式允许用户自定义调节蓝光过滤的强度吗?说明书里提到的调节区间是多少?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge40侧边指纹解锁的平均响应时间是多少毫秒?专业评测报告中是否有记录这个平均值?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI在视频录制时能否连接外接麦克风?附件清单中列出了哪些音频接口协议标准?", "route": "RETRIEVAL"}
+{"text": "Find X7进行无线反向充电时,是否具备同时为两个设备供电的能力?使用场景说明中有功率分配的细则吗?", "route": "RETRIEVAL"}
+{"text": "请问今天上证指数收盘时的具体点数是多少?相对于昨天的收盘价变化了多少百分比?最新行情网站能查到吗?", "route": "RETRIEVAL"}
+{"text": "纳斯达克综合指数在过去七天内达到的最高点和最低点分别是在哪一天出现的?财经新闻有总结过这些数据吗?", "route": "RETRIEVAL"}
+{"text": "比特币在最近24小时内的价格波动幅度有多大?主要交易平台上能否获取详细的走势数据?", "route": "RETRIEVAL"}
+{"text": "创业板指本周累计下跌了多少?官方金融机构发布的周度分析报告中有没有包含这项数据?", "route": "RETRIEVAL"}
+{"text": "目前恒生指数是否处于历史高位区域?是否需要参考最新的行情分析报告或专家文章来确认这一点?", "route": "RETRIEVAL"}
+{"text": "伦敦金市今日现货黄金的最新报价是多少美元每盎司?大宗商品资讯平台能提供实时的更新数据吗?", "route": "RETRIEVAL"}
+{"text": "帮我找一下昨天发布的国产手机中,哪几款在2000到3000元价位段性价比最高?", "route": "RETRIEVAL"}
+{"text": "我想查一下华为最新的折叠屏手机支持几代卫星通信功能,官方发布会里是怎么介绍的?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Pro的长焦镜头具体是多少毫米等效焦距?相机参数详情页有标注吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic7系列的AI隐私保护功能支持哪些具体的数据本地化处理场景?产品白皮书里列出来了吗?", "route": "RETRIEVAL"}
+{"text": "小米15 Ultra搭载的天玑9400处理器在安兔兔跑分大概能跑到多少?网上有哪些实测数据?", "route": "RETRIEVAL"}
+{"text": "一加13T的电池容量是多少毫安时?充电功率能达到多少瓦?官网规格表上有写吗?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S25 Ultra的屏幕峰值亮度在户外强光下能达到多少尼特?技术手册里有说明吗?", "route": "RETRIEVAL"}
+{"text": "iPhone 16 Pro的A18芯片在运行大型游戏时的发热控制表现如何?科技媒体的评测报告里提到了吗?", "route": "RETRIEVAL"}
+{"text": "realme GT7 Pro采用了什么材质的背板?抗摔性能测试的具体数据在哪里可以找到?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60的NFC支付功能支持国内哪些主要城市的公交卡类型?使用说明书里有详细列表吗?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge 60的快充协议兼容哪些第三方充电器品牌?兼容性测试报告里有记录吗?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的视频防抖功能在录制4K 60fps时是否开启?专业摄像模式下有哪些设置选项?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8的潜望式长焦镜头在微距拍摄模式下的最近对焦距离是多少厘米?摄影指南里有说明吗?", "route": "RETRIEVAL"}
+{"text": "今天北京地区的空气质量指数(AQI)是多少?气象局的实时监测数据能查到吗?", "route": "RETRIEVAL"}
+{"text": "上证指数最近在哪个点位形成了支撑位?股吧或者财经论坛的最新分析文章里提到过吗?", "route": "RETRIEVAL"}
+{"text": "特斯拉Model Y上周在中国的交付量是多少辆?乘联会的月度产销数据里有统计吗?", "route": "RETRIEVAL"}
+{"text": "黄金期货今晚的交易时段是什么时间?大宗商品交易平台的最新公告上有显示吗?", "route": "RETRIEVAL"}
+{"text": "英伟达最新的显卡驱动版本是什么?官方驱动下载页面显示的当前推荐版号是多少?", "route": "RETRIEVAL"}
+{"text": "Windows 11 24H2版本的更新内容有哪些?微软官方博客最近发布的详细清单里有吗?", "route": "RETRIEVAL"}
+{"text": "帮我查一下明天上海有没有台风预警,气象台官网的最新预报是怎么说的?", "route": "RETRIEVAL"}
+{"text": "骁龙8 Gen4处理器的能效比相比前代具体提升了百分之多少?官方技术白皮书里有详细数据吗?", "route": "RETRIEVAL"}
+{"text": "小米15 Pro的卫星通信功能支持哪些具体的波段和协议标准?用户手册中关于设置步骤是怎么写的?", "route": "RETRIEVAL"}
+{"text": "华为Mate70系列的鸿蒙OS 5.0系统在低电量模式下能保留多少百分比的后台应用活跃度?系统优化指南中有说明吗?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Ultra的蔡司APO长焦镜头在微距拍摄时的最大放大倍率是多少?光学规格表里标注的具体数值是什么?", "route": "RETRIEVAL"}
+{"text": "iPhone 16的ProRes视频录制格式是否支持外置SSD硬盘直接存储?开发者文档中关于连接兼容性的描述有哪些?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic7 Pro的护眼模式采用了哪种调光策略,PWM频率最高能达到多少赫兹?产品检测报告里有记录吗?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S25的AI实时翻译功能支持离线状态下的语种数量有哪些?语音助手设置页面列出了具体清单吗?", "route": "RETRIEVAL"}
+{"text": "一加13的液冷散热系统中,均热板的导热面积具体是多大平方厘米?工程参数说明书中是否有精确尺寸?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X9的潜望式长焦镜头在夜间模式下的进光量提升幅度如何?影像实验室的测试报告里有对比数据吗?", "route": "RETRIEVAL"}
+{"text": "realme GT8 Max的屏幕峰值亮度在户外阳光下能否稳定维持在1500尼特以上?官网详情页的光学参数部分有说明吗?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60的5G信号在地铁隧道内的网速衰减情况如何?网络兼容性测试报告里有没有相关统计?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge 60的侧边指纹解锁在手指潮湿的情况下识别成功率是多少?安全认证机构出具的测试数据里有记录吗?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的电影制作模式中,色彩空间是否支持Rec.2020标准?专业摄像设置菜单里有这个选项吗?", "route": "RETRIEVAL"}
+{"text": "今天广州的最高气温预计达到多少度?气象台发布的未来三天逐小时预报数据在哪里可以查看?", "route": "RETRIEVAL"}
+{"text": "纳斯达克科技股指数在过去一个月内跌幅超过5%的股票有哪些?财经新闻网站的行业分析文章里有名单吗?", "route": "RETRIEVAL"}
+{"text": "比特币ETF获批后,过去一周的平均交易量达到了多少亿美元?主流加密货币交易所的周报里有汇总数据吗?", "route": "RETRIEVAL"}
+{"text": "英伟达Blackwell架构的B200显卡支持的显存带宽具体是多少TB/s?官方发布会PPT里的技术参数页有写吗?", "route": "RETRIEVAL"}
+{"text": "Windows 11 24H2更新后,默认浏览器强制变更为Edge的策略适用于所有企业版账号吗?微软企业门户的公告中有解释吗?", "route": "RETRIEVAL"}
+{"text": "明天深圳的空气质量预报指数(AQI)预测值是多少?环保部门发布的实时监测与预警平台上有显示吗?", "route": "RETRIEVAL"}
+{"text": "特斯拉FSD v12在城市道路中的通行效率相比v11提升了多少百分比?车主社区的技术分享帖里有实测对比数据吗?", "route": "RETRIEVAL"}
+{"text": "我想了解下周北京举办的漫展有哪些,具体时间和地点是哪里?", "route": "RETRIEVAL"}
+{"text": "最近Netflix上线了什么新的韩剧?评价怎么样?", "route": "RETRIEVAL"}
+{"text": "请问明天杭州的天气情况如何,需不需要带伞?", "route": "RETRIEVAL"}
+{"text": "帮我查一下最新的iPhone 16系列有哪些颜色可选,官网现货足不足?", "route": "RETRIEVAL"}
+{"text": "今天A股哪个板块涨幅最大?财经新闻上是怎么报道的?", "route": "RETRIEVAL"}
+{"text": "索尼PS5 Pro的发布日期确认了吗?预购渠道有哪些?", "route": "RETRIEVAL"}
+{"text": "查找一下故宫博物院最近的开馆时间,以及是否需要提前预约?", "route": "RETRIEVAL"}
+{"text": "最近有哪些关于人工智能医疗应用的权威研究报告可以下载?", "route": "RETRIEVAL"}
+{"text": "帮我看看特斯拉上海工厂上周的生产效率数据是多少?", "route": "RETRIEVAL"}
+{"text": "华为Mate XT非凡大师的官方解锁码获取流程是什么?支持哪些运营商?", "route": "RETRIEVAL"}
+{"text": "最近《黑神话:悟空》在Steam上的好评率现在是多少?", "route": "RETRIEVAL"}
+{"text": "查询一下下周五广州是否有暴雨预警,气象局最新的公告内容是什么?", "route": "RETRIEVAL"}
+{"text": "苹果WWDC24发布会的时间安排是怎样的?有哪些主题演讲值得关注?", "route": "RETRIEVAL"}
+{"text": "帮我找一下小米SU7 Max版的续航里程实测数据,媒体评测里提到的数值是多少?", "route": "RETRIEVAL"}
+{"text": "最新的Windows 11 25H2版本什么时候开始推送给用户?更新日志里有新功能列表吗?", "route": "RETRIEVAL"}
+{"text": "近期国际上有哪些热门的科幻电影上映了?评分和剧情简介在哪里能查到?", "route": "RETRIEVAL"}
+{"text": "帮我查查明天上海的地铁运营时间有没有调整,特别是节假日的末班车时间。", "route": "RETRIEVAL"}
+{"text": "英伟达RTX 5090显卡的官方零售价定下来了吗?国内首销平台有哪些?", "route": "RETRIEVAL"}
+{"text": "最近有哪些适合亲子游的热门景点?家长论坛里的推荐榜单上有提到吗?", "route": "RETRIEVAL"}
+{"text": "帮我搜索一下 vivo X200 Ultra 的夜景模式拍摄技巧教程,官方公众号有发过吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra的哈苏自然色彩引擎具体支持哪几种滤镜风格,官方摄影指南里有详细说明吗?", "route": "RETRIEVAL"}
+{"text": "骁龙8 Gen4处理器的GPU架构相比Gen3在光线追踪性能上提升了多少倍?高通发布的白皮书数据是多少?", "route": "RETRIEVAL"}
+{"text": "小米15 Pro搭载的徕卡光学镜头在弱光环境下能支持的最大感光度参数是什么?影像技术手册中有记录吗?", "route": "RETRIEVAL"}
+{"text": "华为Mate70系列的新鸿蒙系统是否引入了AI隐私保护沙箱功能?开发者文档中关于权限管理的章节怎么描述的?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Ultra的蔡司T*镀膜技术主要解决了哪些眩光问题?产品官网的光学参数详情页有对比图吗?", "route": "RETRIEVAL"}
+{"text": "iPhone 16 Pro Max是否原生支持USB4 40Gbps协议的数据传输速度?苹果开发者中心的技术规格表里写的是多少?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic7 Pro的屏幕护眼策略中提到的类DC调光和PWM调光是如何切换的?用户权益页面的说明文字是什么?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S25 Ultra的S Pen手写笔延迟最低能达到多少毫秒?官方发布会演示视频中的数据是多少?", "route": "RETRIEVAL"}
+{"text": "一加13配备的冰川散热系统的均热板厚度具体是几毫米?工程拆解报告里有精确测量值吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X9系列的潜望长焦镜头在100倍变焦下的清晰度保持率如何?影像实验室的测试报告里有峰值MTF数值吗?", "route": "RETRIEVAL"}
+{"text": "realme GT8 Max的EcoBoost电竞引擎在长时间游戏时的温控表现如何?科技媒体的极限测试数据里有温度曲线吗?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60在卫星通话模式下对手机重量的增加比例是多少?工信部入网检测报告里有相关备注吗?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge 60的侧边指纹解锁在佩戴手套时是否还能识别?安全认证机构针对特殊场景的测试报告里提到过吗?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的电影模式录制支持的最大帧率和码率组合有哪些?专业摄像设置菜单的完整列表里有吗?", "route": "RETRIEVAL"}
+{"text": "今天上海的PM2.5浓度实时监测值是多少?环保局空气质量预报平台上的具体读数在哪能看到?", "route": "RETRIEVAL"}
+{"text": "纳斯达克综合指数本周累计下跌了多少个点?财经新闻网站盘后总结文章里有详细统计吗?", "route": "RETRIEVAL"}
+{"text": "以太坊ETF通过审批后,过去三天的资金净流入规模达到了多少亿美元?主流交易所的周报数据里有汇总吗?", "route": "RETRIEVAL"}
+{"text": "英伟达Blackwell B200显卡的功耗墙设定是多少瓦特?官方技术架构图里的电源管理部分有标注吗?", "route": "RETRIEVAL"}
+{"text": "Windows 11 24H2更新中关于内存占用优化的具体措施有哪些?微软官方博客的文章里有没有详细解释?", "route": "RETRIEVAL"}
+{"text": "明天深圳的天气会不会有台风预警信号发布?气象部门最新的预警信息平台上显示了什么内容?", "route": "RETRIEVAL"}
+{"text": "我想知道华为Mate 70系列的具体发布日期定在几号了?官方有没有发布正式公告?", "route": "RETRIEVAL"}
+{"text": "帮我查一下今天杭州的空气质量指数是多少,环保局最新的实时监测数据在哪里看?", "route": "RETRIEVAL"}
+{"text": "最近苹果官网更新的iPhone 16 Pro Max有什么新的颜色选项吗?现货库存情况怎么样?", "route": "RETRIEVAL"}
+{"text": "谁能告诉我下周上海举办的动漫游戏展具体在哪个场馆?购票方式和开放时间有变动吗?", "route": "RETRIEVAL"}
+{"text": "查询一下最新发布的Windows 12预览版有哪些新功能,微软的官方博客是怎么介绍的?", "route": "RETRIEVAL"}
+{"text": "特斯拉Model Y近期有没有推出新的配置版本?国内交付周期大概需要多久?", "route": "RETRIEVAL"}
+{"text": "我想了解三星Galaxy S24 Ultra的电池容量和充电功率参数,官方技术规格书里有详细说明吗?", "route": "RETRIEVAL"}
+{"text": "最近Netflix上线了哪些高分悬疑剧?豆瓣上的评分和观众评价摘要是什么?", "route": "RETRIEVAL"}
+{"text": "帮我查找一下北京地铁19号线首末班车时间调整的最新通知,交通局官网的公告内容是什么?", "route": "RETRIEVAL"}
+{"text": "骁龙8 Gen3处理器的安兔兔跑分平均值是多少?各大科技媒体评测报告里提到的具体数值是多少?", "route": "RETRIEVAL"}
+{"text": "请问明天广州会有台风登陆吗?气象部门发布的最新预警等级和防御指南在哪里能查到?", "route": "RETRIEVAL"}
+{"text": "帮我搜索一下小米SU7 Max版的百公里加速实测数据,车主论坛里大家反馈的平均成绩是多少?", "route": "RETRIEVAL"}
+{"text": "索尼A7R5相机的最新固件版本修复了哪些问题?官方网站的支持页面列出了详细的更新日志吗?", "route": "RETRIEVAL"}
+{"text": "最近国际上有哪些关于量子计算的突破性研究成果?权威科学期刊上的论文摘要怎么说的?", "route": "RETRIEVAL"}
+{"text": "帮我查一下vivo X100 Ultra的潜望长焦镜头等效焦距是多少?影像实验室的参数解析文章里怎么描述的?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Pro支持的最大卫星通信距离是多少公里?产品发布会演示视频中的实测数据是多少?", "route": "RETRIEVAL"}
+{"text": "帮我找一下苹果WWDC大会的直播回放链接,主题演讲中提到了哪些关于AI的最新策略?", "route": "RETRIEVAL"}
+{"text": "最近有哪些适合周末带娃去的室内游乐场?大众点评上的家长推荐榜单前三名是哪里?", "route": "RETRIEVAL"}
+{"text": "帮我查询一下下周一南京的限行尾号规定有没有变化,交警微信公众号的最新通告是什么?", "route": "RETRIEVAL"}
+{"text": "英伟达RTX 50系列的显卡功耗设计标准是多少瓦?硬件拆解视频里分析的数据准确吗?", "route": "RETRIEVAL"}
+{"text": "请帮我查找一下小米14 Ultra的徕卡Summilux镜头在暗光下的最大光圈数值,官方相机参数页面有标注吗?", "route": "RETRIEVAL"}
+{"text": "最新的iOS 18.2系统更新中修复了哪些严重的蓝牙连接漏洞?苹果开发者公告里的安全说明是什么内容?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy Z Fold6的铰链寿命测试数据是多少次折叠?耐用性实验室的评测报告里提到的具体次数是多少?", "route": "RETRIEVAL"}
+{"text": "今天北京的PM2.5实时浓度监测值是多少?生态环境局官方网站上的数据面板显示的是什么数值?", "route": "RETRIEVAL"}
+{"text": "特斯拉FSD V13.2版本的端到端神经网络主要改进了什么功能?马斯克推特或官方博客里对技术细节的描述是怎样的?", "route": "RETRIEVAL"}
+{"text": "华为Mate X6的可折叠屏幕内屏抗折痕性能指标达到了多少微米?官方技术白皮书里关于柔性材料的说明怎么写?", "route": "RETRIEVAL"}
+{"text": "高通骁龙8 Gen 4处理器的NPU算力峰值是多少TOPS?芯片架构发布会PPT中的关键参数数据是多少?", "route": "RETRIEVAL"}
+{"text": "明天上海台风路径预测的最新走势如何?中央气象台官网发布的卫星云图和预警等级信息有哪些?", "route": "RETRIEVAL"}
+{"text": "苹果Vision Pro的最新固件版本号是什么?App Store的应用更新日志里提到了哪些新功能优化?", "route": "RETRIEVAL"}
+{"text": "索尼A7M5相机的最高连拍速度是多少张每秒?专业摄影器材评测网站上的实测数据结果是多少?", "route": "RETRIEVAL"}
+{"text": "蔚来ET9车型搭载的双腔空气悬挂最高能升降多少毫米?汽车之家的配置表详情页里写的参数范围是多少?", "route": "RETRIEVAL"}
+{"text": "最近谷歌Pixel 9系列的新功能里有没有引入AI电话降噪?Google I/O大会的技术演示环节是怎么介绍的?", "route": "RETRIEVAL"}
+{"text": "一加Ace 5 Pro的电池快充协议支持多少瓦特功率?官网产品规格页面的充电技术参数部分怎么描述的?", "route": "RETRIEVAL"}
+{"text": "英伟达GB200超级芯片的集群互联带宽是多少Tbps?数据中心硬件架构文档里的网络接口参数是多少?", "route": "RETRIEVAL"}
+{"text": "今晚杭州空气质量指数AQI预报值是多少?城市环境监测中心站的最新预报数据图表在哪里看?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.0系统中‘任意门’功能的跨设备流转延迟最低能达到多少毫秒?官方技术揭秘文章里提到的优化数据是多少?", "route": "RETRIEVAL"}
+{"text": "iPhone 16e是否支持eSIM双卡双待?运营商兼容列表和苹果官网的网络制式说明页里有详细标注吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find N5的铰链结构采用了多少层微水滴设计?内部拆解视频里工程师展示的机械结构细节有哪些?", "route": "RETRIEVAL"}
+{"text": "小米汽车SU7 Max版的电机转速最高达到多少转每分钟?工信部备案信息和厂家宣传册里的参数一致吗?", "route": "RETRIEVAL"}
+{"text": "vivo X200系列的无影抓拍快门速度最快是多少秒?影像旗舰测评报告里提到的抓拍成功率数据是多少?", "route": "RETRIEVAL"}
+{"text": "查一下下周成都举办的糖酒会具体展馆位置和入场券预约渠道,官网有没有更新防疫要求?", "route": "RETRIEVAL"}
+{"text": "我想了解特斯拉FSD V13.2版本在城市拥堵路段的识别率提升数据,Waymo官方对比报告是怎么说的?", "route": "RETRIEVAL"}
+{"text": "帮忙搜索一下深圳湾公园最近是否有鸟类观测活动,自然协会公众号的最新招募信息在哪里?", "route": "RETRIEVAL"}
+{"text": "苹果M4芯片在视频渲染方面的能效比是多少?专业评测机构Geekbench的跑分报告里有什么详细分析?", "route": "RETRIEVAL"}
+{"text": "查询明天青岛海域的风浪预报等级和潮汐时间,海事局发布的最新海洋气象预警包含哪些区域?", "route": "RETRIEVAL"}
+{"text": "小米15 Ultra的徕卡Summilux镜头在夜景模式下的虚化算法有升级吗?徕卡官方技术博客怎么描述的?", "route": "RETRIEVAL"}
+{"text": "最近Netflix上线了哪几部获得金球奖的剧集?IMDb上的观众评分趋势和短评摘要有哪些?", "route": "RETRIEVAL"}
+{"text": "帮我找一下广州地铁11号线首末班车时刻表的最新版本,交通局公告里是否调整了周末运营时间?", "route": "RETRIEVAL"}
+{"text": "英伟达H200显卡的显存带宽达到多少TB/s?数据中心硬件白皮书中关于NVLink接口的参数描述是什么?", "route": "RETRIEVAL"}
+{"text": "查一下下个月北京国际车展的参展品牌名单,主办方官网有没有发布最新的全日票价政策?", "route": "RETRIEVAL"}
+{"text": "华为Mate XT非凡大师的卫星通话延迟数据是多少毫秒?消费者评测论坛里的实测反馈平均值是多少?", "route": "RETRIEVAL"}
+{"text": "想知道索尼WH-1000XM6耳机的降噪深度在低频段的具体数值,SoundGuys等权威媒体的测试报告怎么写的?", "route": "RETRIEVAL"}
+{"text": "最近有哪些适合亲子游的上海博物馆特展?票务系统显示的余票情况和讲解服务预约方式是怎样的?", "route": "RETRIEVAL"}
+{"text": "帮我查找一下蔚来ET9的底盘悬架最大升降幅度,工信部备案文件中记录的规格参数是多少?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S25 Ultra的AI相册整理功能支持多少种语言?Google I/O大会的技术演示环节提到了哪些细节?", "route": "RETRIEVAL"}
+{"text": "查一下今晚杭州的PM2.5实时浓度监测值,生态环境局官网上显示的数据面板数值是多少?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Pro的潜望长焦镜头等效焦距是多少毫米?影像实验室发布的参数解析文章里怎么描述的?", "route": "RETRIEVAL"}
+{"text": "想了解一下高通骁龙8 Gen 4处理器的NPU算力峰值,芯片架构发布会PPT中的关键参数数据是多少?", "route": "RETRIEVAL"}
+{"text": "帮我搜索一下明天上海台风路径预测的最新走势,中央气象台官网发布的卫星云图和预警等级信息有哪些?", "route": "RETRIEVAL"}
+{"text": "如何查看我手机号下关联的社交账号列表,需要去工信部网站查询吗?", "route": "RETRIEVAL"}
+{"text": "想知道小米手机最新的安全公告里有没有提到关于第三方应用权限的新规定,哪里能找到原文?", "route": "RETRIEVAL"}
+{"text": "帮我查一下最近有哪些主流App被通报要求整改数据隐私问题,官方发布的名单上都有谁?", "route": "RETRIEVAL"}
+{"text": "我的号码被误判为骚扰电话了,运营商的申诉渠道入口在哪里,处理周期大概多久?", "route": "RETRIEVAL"}
+{"text": "查找一下华为鸿蒙系统4.0中‘超级终端’功能支持哪些品牌的家电设备,官网文档列出了详细清单吗?", "route": "RETRIEVAL"}
+{"text": "想确认微信新版本是否增加了防诈骗提示功能,腾讯安全中心最近的升级说明是怎么写的?", "route": "RETRIEVAL"}
+{"text": "帮我搜索一下苹果iCloud服务最新的条款变更内容,特别是关于照片共享权限的部分有什么变化?", "route": "RETRIEVAL"}
+{"text": "查询抖音平台对于未成年人使用直播打赏的最新监管政策,网信办发布的通知原文在哪看?", "route": "RETRIEVAL"}
+{"text": "想了解支付宝健康码(如果有)或支付风控的最新规则,银行和支付机构联合公告怎么说的?", "route": "RETRIEVAL"}
+{"text": "帮我找一下百度地图近期更新的实景导航覆盖城市列表,官网有没有发布最新的支持范围说明?", "route": "RETRIEVAL"}
+{"text": "查询顺丰速运APP最新的运费优惠政策,双十一期间的折扣力度在官网上怎么标注的?", "route": "RETRIEVAL"}
+{"text": "想知道特斯拉自动驾驶软件订阅费的标准价格,中国官网上的定价页面目前显示的是多少?", "route": "RETRIEVAL"}
+{"text": "帮我搜索一下最近国内航班延误险的理赔标准更新情况,保险行业协会的指引文件里怎么规定的?", "route": "RETRIEVAL"}
+{"text": "查询美团外卖平台对商家食品安全违规的最新处罚措施,平台规则页面上有详细列举吗?", "route": "RETRIEVAL"}
+{"text": "我想了解京东PLUS会员权益最近调整了哪些内容,会员中心公告栏里提到了什么新福利?", "route": "RETRIEVAL"}
+{"text": "帮我查找一下高德地图实时路况数据的更新频率,技术博客文章里提到的延迟时间是多少秒?", "route": "RETRIEVAL"}
+{"text": "查询滴滴出行网约车司机准入标准的最新变化,交通部发布的指导意见文件是怎么描述的?", "route": "RETRIEVAL"}
+{"text": "想知道小红书平台上关于‘种草’内容的最新审核规范,社区公约里对营销推广有什么限制?", "route": "RETRIEVAL"}
+{"text": "帮我搜索一下快手平台直播间带货违规行为的扣分细则,平台治理公告里具体列出了哪些情况?", "route": "RETRIEVAL"}
+{"text": "查询拼多多百亿补贴活动的参与门槛和商品保价规则,官方活动页面的说明文字是怎么写的?", "route": "RETRIEVAL"}
+{"text": "鸿蒙NEXT系统目前支持多少款主流应用?官方适配列表里有没有包含常用的银行类App?", "route": "RETRIEVAL"}
+{"text": "请问华为Pura 80的影像传感器尺寸具体是多少英寸?徕卡官网的技术参数页是怎么描述的?", "route": "RETRIEVAL"}
+{"text": "查找一下最新版的Android 15 Beta公开测试计划覆盖哪些机型,Google官方博客有更新吗?", "route": "RETRIEVAL"}
+{"text": "比亚迪新款海豹EV的续航里程在CLTC标准下是多少公里?工信部汽车申报信息里记载的具体数值是多少?", "route": "RETRIEVAL"}
+{"text": "我想了解小米SU7 Max版在百公里加速时的电机峰值功率数据,发布会上公布的性能表格里有详细说明吗?", "route": "RETRIEVAL"}
+{"text": "查询特斯拉Model Y焕新版在中国区的OTA升级记录,最近一次推送修复了哪些具体的系统Bug?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy Z Fold6的外屏续航能力如何?权威测评机构GSMArena对这块屏幕的待机功耗测试结果是什么?", "route": "RETRIEVAL"}
+{"text": "帮我搜索一下上海迪士尼乐园明天的实时排队时间预测,官方APP里的预约等候功能当前状态是怎样的?", "route": "RETRIEVAL"}
+{"text": "想知道近期国内三大运营商对于5G套餐资费调整的最新公告内容,工信部官网发布的文件里有提及吗?", "route": "RETRIEVAL"}
+{"text": "查询蔚来ES8第四代换电站的快充功率上限是多少千瓦,社区内部流传的实测数据与官方文档是否一致?", "route": "RETRIEVAL"}
+{"text": "帮我找一下OPPO Find X8系列支持的最高有线充电瓦数,ColorOS 14系统设置界面的电池详情里显示了什么?", "route": "RETRIEVAL"}
+{"text": "想了解苹果Vision Pro的视场角具体度数,Apple开发者文档中关于光学系统的技术说明是怎么写的?", "route": "RETRIEVAL"}
+{"text": "查一下下周广州举办的广交会二期开展日期和展馆分布图,商务部官网发布的参展商名录更新了吗?", "route": "RETRIEVAL"}
+{"text": "想知道高通骁龙8s Gen3处理器的GPU架构代号是什么,AnandTech的深度评测文章里分析了什么细节?", "route": "RETRIEVAL"}
+{"text": "帮我搜索一下抖音直播间带货违规词库的最新版本,平台安全中心发布的培训资料里有收录哪些敏感词?", "route": "RETRIEVAL"}
+{"text": "查询微信读书VIP会员现在的自动续费价格,苹果App Store和安卓端的订阅费率是否有差异?", "route": "RETRIEVAL"}
+{"text": "想了解美团买药近期针对慢性病患者推出的送药时效承诺,服务条款页面上关于配送时间的限制是怎么规定的?", "route": "RETRIEVAL"}
+{"text": "帮我查找一下高德地图导航软件在夜间模式的亮度调节范围,技术支持论坛里用户反馈的最佳设置值是多少?", "route": "RETRIEVAL"}
+{"text": "查询顺丰同城急送的最新收费标准,特别是跨城订单的计费规则在官网费率表中是如何列出的?", "route": "RETRIEVAL"}
+{"text": "想知道特斯拉FSD完全自动驾驶功能在中国地区目前的开放进度,中国特斯拉官网上的介绍页面写了什么?", "route": "RETRIEVAL"}
+{"text": "怎么在保留个人数据的前提下恢复手机出厂设置,官方有什么教程吗?", "route": "RETRIEVAL"}
+{"text": "我想找回被误删的云端备份记录,需要去哪里查看恢复指南?", "route": "RETRIEVAL"}
+{"text": "最新版的系统更新日志里提到过关于隐私权限的新增限制吗,哪里能看详情?", "route": "RETRIEVAL"}
+{"text": "能不能帮我查一下近期安卓应用被强制索权违规的案例汇总?", "route": "RETRIEVAL"}
+{"text": "运营商对于国际漫游流量的计费标准最近有变动吗,官网公告怎么说?", "route": "RETRIEVAL"}
+{"text": "华为Mate系列新机支持的卫星通信具体有哪些频段,技术白皮书里有标注吗?", "route": "RETRIEVAL"}
+{"text": "支付宝最近的反洗钱风控规则调整了什么内容,用户协议更新版在哪?", "route": "RETRIEVAL"}
+{"text": "抖音电商对于虚假宣传行为的处罚力度最新规定是什么,平台规则页有说明吗?", "route": "RETRIEVAL"}
+{"text": "我想确认特斯拉在中国区交付的最新车型配置表,官网参数页面是否更新了?", "route": "RETRIEVAL"}
+{"text": "美团外卖针对老年用户的无障碍功能支持情况如何,产品介绍文档里怎么写的?", "route": "RETRIEVAL"}
+{"text": "京东物流在节假日期间的时效保障承诺是什么,官方服务条款里有关键说明吗?", "route": "RETRIEVAL"}
+{"text": "高通最新的处理器散热设计优化方案,技术社区的技术文章有详细解析吗?", "route": "RETRIEVAL"}
+{"text": "微信视频号带货佣金结算周期最近有没有变化,创作者中心帮助中心怎么说的?", "route": "RETRIEVAL"}
+{"text": "高德地图的离线地图包最大支持多大容量,下载页面的提示文字是怎么描述的?", "route": "RETRIEVAL"}
+{"text": "小米澎湃OS系统目前开放测试的机型清单,官网开发者页面列出了哪些设备?", "route": "RETRIEVAL"}
+{"text": "比亚迪王朝网车型的智能驾驶辅助功能级别分类,工信部备案信息里怎么标的?", "route": "RETRIEVAL"}
+{"text": "苹果Care+服务条款中关于屏幕损坏的免赔额政策,最新修订版在哪里查询?", "route": "RETRIEVAL"}
+{"text": "快手小店商家违规积分清零规则,平台治理公告对申诉流程有详细说明吗?", "route": "RETRIEVAL"}
+{"text": "顺丰速运对于生鲜冷链运输的温度控制标准,服务详情页的技术规范是怎么写的?", "route": "RETRIEVAL"}
+{"text": "拼多多百亿补贴商品出现价格标错时的赔付机制,官方活动规则里有提及吗?", "route": "RETRIEVAL"}
+{"text": "请问三星Galaxy S25 Ultra的卫星通话功能具体支持哪些国家?官方规格书里列出的兼容地区范围是什么?", "route": "RETRIEVAL"}
+{"text": "我想查询一下鸿蒙星河版目前通过兼容性认证的第三方应用总数是多少,应用市场公告有更新数据吗?", "route": "RETRIEVAL"}
+{"text": "特斯拉新款Model 3在高湿环境下的电池衰减率官方测试标准是怎样的?技术手册里有没有相关图表说明?", "route": "RETRIEVAL"}
+{"text": "帮我查一下苹果iPhone 17系列在欧盟地区的充电接口变更细节,欧盟委员会的最新法规文件是怎么规定的?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X9 Pro的潜望长焦镜头最大光学变焦倍数是多少?发布会PPT里的参数详情页显示的具体数值?", "route": "RETRIEVAL"}
+{"text": "想知道小米汽车SU7 Max版的百公里加速时间是否有过调整,工信部最新申报公示表里的数据是多少?", "route": "RETRIEVAL"}
+{"text": "查询一下华为Pura 80 Ultra的影像传感器夜拍模式的具体增益参数,徕卡相机官网的技术白皮书怎么描述的?", "route": "RETRIEVAL"}
+{"text": "比亚迪秦L DM-i在亏电状态下的油耗表现,厂家发布的NEDC工况测试报告里有详细记录吗?", "route": "RETRIEVAL"}
+{"text": "帮我搜索一下微信读书VIP会员在安卓和iOS端的自动续费价格对比,应用商店订阅页面的费率说明是否一致?", "route": "RETRIEVAL"}
+{"text": "最新版本的Android 15对后台进程限制有哪些新规定?Google开发者文档的隐私与安全章节怎么写的?", "route": "RETRIEVAL"}
+{"text": "查找一下高德地图在早晚高峰时段的导航预计耗时误差范围,技术支持论坛用户反馈的实测数据汇总如何?", "route": "RETRIEVAL"}
+{"text": "蔚来ET9的智能座舱芯片算力具体是多少TOPS,社区内部流出的技术拆解报告里有没有提到具体型号?", "route": "RETRIEVAL"}
+{"text": "我想确认一下美团买药针对急救药的配送时效承诺,服务条款页面上关于紧急订单的处理时限是怎么规定的?", "route": "RETRIEVAL"}
+{"text": "查询顺丰同城急送在恶劣天气条件下的运力保障方案,官网运营规范文档里关于极端天气的应对策略有说明吗?", "route": "RETRIEVAL"}
+{"text": "高通骁龙8 Elite处理器的GPU架构代号是什么,AnandTech的深度评测文章里分析了什么性能细节?", "route": "RETRIEVAL"}
+{"text": "抖音直播间违规带货的封号规则最近一次更新是什么时候,平台安全中心发布的最新培训资料里收录了哪些新增条款?", "route": "RETRIEVAL"}
+{"text": "苹果Vision Pro的空间视频录制帧率上限是多少,Apple开发者文档中关于媒体处理的规格说明是怎么写的?", "route": "RETRIEVAL"}
+{"text": "查一下下周深圳举办的深交会三期展馆分布图,商务部官网发布的参展商名录最新更新版本里包含了哪些信息?", "route": "RETRIEVAL"}
+{"text": "运营商对于国际漫游流量的计费标准最近一个月有变动吗,工信部官网发布的公告文件里是怎么表述的?", "route": "RETRIEVAL"}
+{"text": "华为Mate XT非凡大师支持的北斗卫星消息频段具体有哪些,技术白皮书里有没有明确标注详细的频率范围?", "route": "RETRIEVAL"}
+{"text": "鸿蒙NEXT开发者预览版的具体下载入口在哪里?官网哪个页面能找到最新指引?", "route": "RETRIEVAL"}
+{"text": "最近苹果iOS 18.3的隐私报告更新了什么内容?在哪里可以查看官方发布的详细分析?", "route": "RETRIEVAL"}
+{"text": "我想查一下小米澎湃OS 2.0新增的跨设备协同功能清单,产品发布会回放或技术博客里有详细说明吗?", "route": "RETRIEVAL"}
+{"text": "微信针对小程序直播的违规判罚标准最近调整了吗?微信公众平台的安全规范文档怎么写的?", "route": "RETRIEVAL"}
+{"text": "特斯拉FSD Beta在中国区的测试范围包括哪些城市?官方公告或者用户协议里有没有明确列出?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8系列的影像传感器型号是什么?发布会通稿或者参数对比页显示的具体规格是多少?", "route": "RETRIEVAL"}
+{"text": "京东云电脑在办公场景下的最低网络延迟要求是多少?服务白皮书的技术指标章节有标注吗?", "route": "RETRIEVAL"}
+{"text": "快手平台对于带货主播的实名认证资质审核流程有哪些变化?商家后台帮助中心最近更新了哪些规则?", "route": "RETRIEVAL"}
+{"text": "华为Pura 80 Ultra的超高速摄影模式帧率上限是多少?徕卡合作详情页或者相机设置手册里有说明吗?", "route": "RETRIEVAL"}
+{"text": "美团打车在暴雨天气下的安全护送功能具体包含哪些服务?用户指南里的应急处理章节是怎么描述的?", "route": "RETRIEVAL"}
+{"text": "比亚迪仰望U8的原地掉头功能对路面摩擦系数有什么要求?厂家技术手册里的行驶条件限制部分怎么写?", "route": "RETRIEVAL"}
+{"text": "iPhone 16 Pro Max的电池充电循环寿命官方质保政策是什么?Apple支持页面的保修条款里有关键说明吗?", "route": "RETRIEVAL"}
+{"text": "高德地图车机版最新版本的语音交互支持的方言列表有哪些?应用商店的版本更新日志里列出了什么?", "route": "RETRIEVAL"}
+{"text": "小鹏汽车XNGP系统在城市道路的覆盖率数据在哪里可以查询?投资者关系公告或者技术日演讲中有披露吗?", "route": "RETRIEVAL"}
+{"text": "索尼PlayStation 5 Pro的光线追踪性能提升比例是多少?官方规格说明书里的基准测试数据怎么看?", "route": "RETRIEVAL"}
+{"text": "知乎盐选会员在平板端的订阅价格是否与手机端一致?会员中心的价格变动公告最近一次发布是什么时候?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Ultra的潜望长焦镜头等效焦距是多少?影像中心的技术参数介绍页面上显示的数值是什么?", "route": "RETRIEVAL"}
+{"text": "网易云音乐黑胶VIP会员的歌曲无损音质格式支持情况如何?会员权益详情页的音质说明部分怎么写的?", "route": "RETRIEVAL"}
+{"text": "理想L9 Max版的智驾硬件配置中激光雷达的探测距离是多少?产品配置单或者技术解读文章里有详细参数吗?", "route": "RETRIEVAL"}
+{"text": "百度地图智能语音助手支持的连续对话轮数上限是多少?产品帮助文档的交互体验章节有提到限制吗?", "route": "RETRIEVAL"}
+{"text": "华为Mate70系列的卫星通信功能具体支持哪些国家?官方规格表里列出的地区列表能否提供?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic7 Pro在低温环境下的电池续航表现如何?有没有实验室发布的测试报告数据?", "route": "RETRIEVAL"}
+{"text": "苹果Vision Air的分辨率参数是多少?苹果官网产品页面的技术规格一栏是怎么写的?", "route": "RETRIEVAL"}
+{"text": "小米SU7 Ultra版在赛道模式下的圈速记录刷新情况,厂家是否在官网上更新过相关视频或数据?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8的屏幕护眼认证等级是什么?TÜV莱茵的官方检测报告编号能查到吗?", "route": "RETRIEVAL"}
+{"text": "蔚来ET5T的换电电池包容量具体数值是多少?用户手册里的技术参数章节有详细说明吗?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Pro的潜望镜头传感器尺寸是多少?影像中心的技术白皮书里有没有标注具体毫米数?", "route": "RETRIEVAL"}
+{"text": "特斯拉Model Y长续航版的快充峰值功率是多少?充电超充桩的官方说明文档里有曲线图吗?", "route": "RETRIEVAL"}
+{"text": "一加13R的处理器散热系统采用了什么材料?发布会上的拆解分析视频里提到了哪些细节?", "route": "RETRIEVAL"}
+{"text": "鸿蒙NEXT系统的AI大模型能力具体包括哪些场景?开发者社区的最新公告里有哪些案例展示?", "route": "RETRIEVAL"}
+{"text": "索尼A9IV相机的连拍速度最高是多少张每秒?摄影器材评测网站的专业测试数据汇总里怎么看?", "route": "RETRIEVAL"}
+{"text": "理想Mega车型的座椅按摩功能支持几种模式?车内控制手册的配置说明部分是怎么描述的?", "route": "RETRIEVAL"}
+{"text": "高德地图的AR导航功能在夜间模式下的识别准确率如何?技术支持论坛的用户实测反馈汇总里有数据吗?", "route": "RETRIEVAL"}
+{"text": "比亚迪汉EV的底盘悬挂系统是否配备了空气弹簧?车型配置单的技术参数页有明确标注吗?", "route": "RETRIEVAL"}
+{"text": "快手电商平台的商家保证金最低缴纳金额是多少?后台帮助中心最新规则说明里有调整吗?", "route": "RETRIEVAL"}
+{"text": "苹果Apple Watch Series 10的血氧监测精度误差范围是多少?FDA审批文件或官方健康白皮书怎么说的?", "route": "RETRIEVAL"}
+{"text": "小鹏G9的智驾系统在高速路段的接管频率大概是多少?车主社区的真实驾驶数据报告里有统计吗?", "route": "RETRIEVAL"}
+{"text": "美团外卖的骑手配送超时赔付标准最新调整是什么时候?平台服务协议附件里的赔偿条款怎么规定的?", "route": "RETRIEVAL"}
+{"text": "华为Pura 80的星闪连接技术在距离最远时保持稳定的传输速率是多少?技术规格书的无线连接章节有写吗?", "route": "RETRIEVAL"}
+{"text": "百度地图的车路协同功能覆盖了哪些主要城市?智慧交通项目的官方公示名单里有列出吗?", "route": "RETRIEVAL"}
+{"text": "我想了解华为手机开启超级省电模式的具体步骤,是在设置里还是快捷操作面板中?", "route": "RETRIEVAL"}
+{"text": "请问鸿蒙系统最新版中超级电池模式的启用路径有没有变化?官方帮助文档是怎么说的?", "route": "RETRIEVAL"}
+{"text": "如何激活华为手机的超级省电功能?如果找不到入口该怎么办?需要查一下用户手册。", "route": "RETRIEVAL"}
+{"text": "超级省电模式下华为手机会屏蔽哪些后台应用?这个限制列表能在哪里查看?", "route": "RETRIEVAL"}
+{"text": "我想确认一下,开启超级省电模式后,华为手机的闹钟和电话还能正常接收吗?有相关说明吗?", "route": "RETRIEVAL"}
+{"text": "华为手机的超级省电模式具体能延长多少小时续航?官方测试数据或者评测文章里有提过吗?", "route": "RETRIEVAL"}
+{"text": "在低电量状态下,华为手机自动切换到超级省电模式的触发阈值是多少?设置里有显示吗?", "route": "RETRIEVAL"}
+{"text": "如何手动关闭华为手机已开启的超级省电模式?是长按图标还是进设置里关?", "route": "RETRIEVAL"}
+{"text": "华为平板是否也支持类似手机的超级省电模式?如果有,它的开启方式和手机一样吗?", "route": "RETRIEVAL"}
+{"text": "超级省电模式开启后,华为手机的主题样式会强制变灰吗?有办法保留彩色主题吗?", "route": "RETRIEVAL"}
+{"text": "华为Mate系列手机进入超级省电模式需要充电达到什么条件吗?比如必须大于20%才能开?", "route": "RETRIEVAL"}
+{"text": "我想查找华为超级省电模式下的通知推送策略,哪些消息会被拦截?公告里怎么写的?", "route": "RETRIEVAL"}
+{"text": "华为手机的超级省电模式是否支持自定义允许使用的App列表?在哪里进行设置?", "route": "RETRIEVAL"}
+{"text": "开启超级省电模式后,华为手机的屏幕刷新率会自动锁定为60Hz吗?技术规格书里有说明吗?", "route": "RETRIEVAL"}
+{"text": "华为Pura系列的超级省电模式和普通数字系列的操作入口完全一致吗?有没有特殊差异?", "route": "RETRIEVAL"}
+{"text": "如何在华为手机上通过语音指令直接打开超级省电模式?小艺的支持情况是怎样的?", "route": "RETRIEVAL"}
+{"text": "超级省电模式启动后,华为手机的GPS定位精度会降低吗?对导航功能有什么影响?", "route": "RETRIEVAL"}
+{"text": "我想知道华为超级省电模式是否会影响无线网连接速度?网络性能部分有什么限制?", "route": "RETRIEVAL"}
+{"text": "华为手机的超级省电模式能否与智能场景联动?比如检测到信号弱时自动开启?设置方法在哪?", "route": "RETRIEVAL"}
+{"text": "开启超级省电模式后,华为手机的NFC刷卡功能是否还能正常使用?门禁卡受影响吗?", "route": "RETRIEVAL"}
+{"text": "华为官方论坛里关于超级省电模式的常见问题解答有哪些?特别是关于相册和视频的限制说明。", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.0刚发布,它的电池续航测试数据在哪里可以查到?", "route": "RETRIEVAL"}
+{"text": "想知道小米14 Ultra在开启徕卡光学模式下的耗电量表现,官方有发布相关评测报告吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7的屏幕刷新率调节机制是怎样的?是在设置菜单里还是系统策略自动调整的?", "route": "RETRIEVAL"}
+{"text": "vivo X Fold3 Pro折叠屏在完全展开状态下玩大型游戏的发热情况如何?有没有第三方机构的数据?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S24 Ultra的AI实时通话翻译功能支持哪些具体语言?官方的功能介绍页面是怎么描述的?", "route": "RETRIEVAL"}
+{"text": "iPhone 15 Pro Max在使用外接显示器时的最高分辨率是多少?苹果支持文档里有详细参数表吗?", "route": "RETRIEVAL"}
+{"text": "华为Mate 60 RS的卫星通话在海拔多少米以上才能稳定连接?官方技术白皮书中关于环境要求的章节怎么写的?", "route": "RETRIEVAL"}
+{"text": "一加12的快充协议兼容性如何?是否支持非原装充电器的高功率输出?官网的参数页有说明吗?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicBook Pro 16的散热系统设计细节是什么?发布会上拆解视频里提到了几层散热材料?", "route": "RETRIEVAL"}
+{"text": "魅族21 Pro的AI大模型助手支持哪些离线任务?Flyme 9更新日志里的新功能介绍部分有列出吗?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 50 Ultra的潜望式长焦镜头等效焦距是多少?影像实验室的对比测试数据能查到吗?", "route": "RETRIEVAL"}
+{"text": "iQOO 12的电竞芯片Q1在极限场景下能提升多少帧率?发布会PPT里的性能对比图具体数据是多少?", "route": "RETRIEVAL"}
+{"text": "红米K70 Ultra的屏幕峰值亮度在户外强光下实测能达到多少尼特?专业测评网站的全流程光感测试报告里有记录吗?", "route": "RETRIEVAL"}
+{"text": "真我GT6的红外遥控功能支持哪些家电品牌?遥控器APP的兼容性列表在哪里查看?", "route": "RETRIEVAL"}
+{"text": "努比亚Z60 Ultra的三主摄设计在不同光线下的切换逻辑是什么?相机系统的技术说明文档怎么解释的?", "route": "RETRIEVAL"}
+{"text": "联想拯救者Y9000P的游戏性能释放阈值是多少度?官方能效管理软件的说明书里有详细说明吗?", "route": "RETRIEVAL"}
+{"text": "华硕ROG 8的肩键自定义编程支持哪些游戏类型?开发者社区的技术论坛里有没有具体的配置教程?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 V的专业摄影模式支持RAW格式的最高像素是多少?摄影器材评测网的参数汇总里能查到吗?", "route": "RETRIEVAL"}
+{"text": "LG Wing的翻转屏幕结构在连续使用一年后的耐用性如何?官方保修政策对这种结构有特殊条款吗?", "route": "RETRIEVAL"}
+{"text": "谷歌Pixel 8 Pro的机器学习降噪算法在嘈杂地铁环境下效果如何?Android Open Source Project的相关论文里有实验数据吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro在开启卫星消息功能后,是否支持发送彩信或视频文件?需要查阅最新的官方规格说明。", "route": "RETRIEVAL"}
+{"text": "关于荣耀Magic6 Pro的北斗卫星消息服务,目前开通的具体运营商资费标准是多少?哪里能查到收费细则?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro进行卫星通话时,对信号接收的角度和海拔高度有具体限制吗?技术白皮书里有记载吗?", "route": "RETRIEVAL"}
+{"text": "如果我在荣耀Magic6 Pro上找不到卫星通信的入口,是不是必须要在特定的网络环境下才能显示该功能?操作指引在哪里?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星短信功能是否需要额外下载专用的APP才能使用?还是系统自带?请帮忙查询官方文档。", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro在低电量模式下启动卫星通信功能,会不会自动关闭?有没有相关的电源管理策略说明?", "route": "RETRIEVAL"}
+{"text": "想知道荣耀Magic6 Pro的卫星通信协议是单模还是双模?是否兼容其他品牌的卫星通信网络?需要查证技术参数。", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro发射卫星消息时的最大字数限制是多少?发送失败的原因通常有哪些?帮助中心有解答吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星通信功能在室内环境下是否能激活?是否需要先连接外网?最新的使用指南是怎么说的?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星消息功能是否支持实时位置共享?这个功能的具体实现方式和权限申请流程是什么?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星通信模块在天线设计上有什么特殊之处?发布会上的拆解分析里提到过散热和功耗数据吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro升级鸿蒙系统后,卫星通信功能的界面布局是否有变化?旧版本的教程还适用吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro在极端低温环境下,卫星通信功能的电池消耗速度会加快多少?官方环境适应性测试报告里有数据吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星消息功能是否支持群发?如果对方没有开通该服务,发送方会收到什么提示?规则说明在哪?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星通信功能在飞行模式下能否使用?是否需要手动切换飞行模式以连接卫星?操作手册如何描述?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星短信功能是否计入常规短信套餐?还是单独计费?移动、联通、电信的资费政策各是怎样的?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星通信功能在国际漫游时是否可用?不同国家的卫星网络覆盖情况如何查询?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星消息功能是否需要实名认证才能首次使用?认证流程在哪里入口可以找到?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星通信技术在雨雪天气下的信号衰减程度如何?有没有抗干扰性能的相关测试数据?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星功能更新日志里,最近一次修复了哪些已知问题?用户反馈社区有汇总吗?", "route": "RETRIEVAL"}
+{"text": "iPhone 15 Pro 的钛金属边框具体采用了什么合金成分?苹果官网的材料科学章节有详细配比数据吗?", "route": "RETRIEVAL"}
+{"text": "小米13 Ultra的徕卡Summilux镜头最大光圈在夜间模式开启时会自动收缩吗?官方相机技术白皮书里有说明。", "route": "RETRIEVAL"}
+{"text": "华为MatePad Pro 13.2英寸版的手写笔延迟在最新HarmonyOS版本中优化到了多少毫秒?实验室测试报告能查到吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find N3 Flip的小外屏支持哪些第三方应用的快捷卡片展示?ColorOS系统更新日志里的功能列表有记录吗?", "route": "RETRIEVAL"}
+{"text": "vivo X100s的潜望长焦镜头在微距模式下的最近对焦距离是多少厘米?影像工程师的访谈文章里提到过吗?", "route": "RETRIEVAL"}
+{"text": "一加Ace 3V的处理器在持续高负载运行1小时后,机身背板的平均温升幅度是多少度?安兔兔或极客湾的评测数据有吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic V2折叠后展开时的铰链机械寿命官方宣称达到多少次弯折?可靠性测试报告的摘要部分在哪里下载?", "route": "RETRIEVAL"}
+{"text": "realme GT Neo6 SE的屏幕护眼策略是否支持类DC调光?在低亮度下频闪率的数据来自哪里?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 50 Ultra的UWB超宽带功能支持的测距精度最高能达到多少厘米?开发者文档里有详细参数吗?", "route": "RETRIEVAL"}
+{"text": "iQOO Z9 Turbo的电池充电循环次数在官方保修政策下是算作多少个周期?质保手册的具体条款怎么说?", "route": "RETRIEVAL"}
+{"text": "红米Note 13 Pro+的IP68防水等级是通过什么具体的防尘防水测试标准验证的?认证机构出具的报告编号是多少?", "route": "RETRIEVAL"}
+{"text": "魅族21 Pro的无界AI引擎在离线状态下能识别哪些复杂的自然语言指令?Flyme AI Core的技术架构介绍里有列举吗?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的视频录制最长时长限制是多少分钟?在高分辨率模式下是否有过热自动关机的阈值设定?", "route": "RETRIEVAL"}
+{"text": "LG Qwerty手机的全键盘布局在单手握持时的打字误触率统计是多少?人机工程学设计报告里有没有相关数据?", "route": "RETRIEVAL"}
+{"text": "谷歌Pixel 9的神经处理单元(NPU)算力具体是多少TOPS?Android Developer Blog的性能分析文章里提到了吗?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge 50 Pro的侧边指纹解锁速度在寒冷天气下会下降多少秒?环境适应性测试数据能查到吗?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S24 FE的蓝牙音频编码格式除了AAC和SBC外,是否支持LDAC或aptX HD?规格参数表里有标注吗?", "route": "RETRIEVAL"}
+{"text": "小米Civi 4 Pro的自拍美颜算法是否采用实时AI渲染?系统设置里的相机选项中有该功能的独立开关吗?", "route": "RETRIEVAL"}
+{"text": "华为Pura 70 Ultra的伸缩摄像头结构在低温环境下启动是否需要预热?技术维护指南里有操作建议吗?", "route": "RETRIEVAL"}
+{"text": "华硕ROG Phone 8的游戏触控采样率在超频模式下最高提升到多少Hz?玩家社区的技术论坛有实测数据分享吗?", "route": "RETRIEVAL"}
+{"text": "想看看最近半年手机屏幕烧屏问题的实测数据汇总,哪里能找到?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星消息功能在暴雨天气下信号稳定性如何?有相关测试报告吗?", "route": "RETRIEVAL"}
+{"text": "iPhone 15 Pro Max的钛金属边框抗刮擦能力具体测试结果是什么?第三方评测机构出过报告吗?", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra在夜景拍摄时的长曝光噪点控制表现怎么样?徕卡官方技术文档里有说明吗?", "route": "RETRIEVAL"}
+{"text": "华为Mate 60 RS非凡大师的昆仑玻璃在跌落测试中的完好率是多少?权威机构出具的报告能查到吗?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra的潜望镜头在微距摄影下的对焦速度实测数据是多少?影像工程师的访谈提到过吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra的哈苏色彩引擎在不同光线环境下的色准偏差范围是多少?实验室数据公开了吗?", "route": "RETRIEVAL"}
+{"text": "一加Ace 3的骁龙8 Gen 3处理器在持续运行大型游戏半小时后的帧率波动情况如何?专业评测有记录吗?", "route": "RETRIEVAL"}
+{"text": "realme GT Neo6的屏幕护眼模式在低亮度下的频闪深度测试数据是多少?硬件参数表里有没有标注?", "route": "RETRIEVAL"}
+{"text": "iQOO 12的自研电竞芯片Q1在游戏超分画质提升上的实际效果如何?官方技术白皮书怎么说的?", "route": "RETRIEVAL"}
+{"text": "魅族21 Pro的无界AI助手在离线状态下的语音识别准确率数据是多少?Flyme AI Core文档有披露吗?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的视频防抖功能在剧烈运动场景下的表现评分是多少?用户手册里的技术参数怎么描述的?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy Z Fold 5的铰链机械结构在连续开合一万次后的磨损程度评估报告在哪里?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 8 Pro的AI降噪功能在嘈杂街道环境下的通话清晰度测试结果如何?Android开发者博客提过吗?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge 50 Ultra的侧边指纹解锁在戴手套情况下的响应成功率是多少?环境适应性测试数据有吗?", "route": "RETRIEVAL"}
+{"text": "红米Note 13 Pro+的IP68防水等级在淡水浸泡测试中的持续时间上限是多少?认证机构的详细报告能下载吗?", "route": "RETRIEVAL"}
+{"text": "LG Wing的双屏设计在旋转90度切换时的系统延迟优化到了多少毫秒?人机工程学研究报告里有数据吗?", "route": "RETRIEVAL"}
+{"text": "华硕ROG Phone 8的游戏肩键在高频按压下的寿命测试数据是多少?玩家社区有实测分享吗?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60 Ultra的UWB超宽带技术在室内定位的误差范围最小能达到多少厘米?开发者指南有说明吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic V2折叠屏展开后的折痕在强光下的可见度测试报告是什么?可靠性测试摘要里提到了吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星消息功能在暴雨天气下的信号稳定性测试数据在哪里可以查到?", "route": "RETRIEVAL"}
+{"text": "iPhone 15 Pro Max的钛金属边框抗刮擦能力的第三方评测报告结果是什么?", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra在夜景长曝光模式下的噪点控制表现,徕卡官方技术文档里有详细说明吗?", "route": "RETRIEVAL"}
+{"text": "华为Mate 60 RS非凡大师的昆仑玻璃跌落测试完好率,权威机构出具的报告能下载吗?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra潜望镜头在微距摄影时的对焦速度实测数据,影像工程师访谈中提过吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra哈苏色彩引擎在不同光线环境下的色准偏差范围,实验室数据公开了吗?", "route": "RETRIEVAL"}
+{"text": "一加Ace 3的骁龙8 Gen 3处理器运行大型游戏半小时后的帧率波动,专业评测有记录吗?", "route": "RETRIEVAL"}
+{"text": "realme GT Neo6屏幕护眼模式低亮度频闪深度的测试数据,硬件参数表里标注了吗?", "route": "RETRIEVAL"}
+{"text": "iQOO 12自研电竞芯片Q1在游戏超分画质提升的实际效果,官方技术白皮书怎么说的?", "route": "RETRIEVAL"}
+{"text": "魅族21 Pro无界AI助手离线语音识别准确率数据,Flyme AI Core文档披露了吗?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI视频防抖在剧烈运动场景下的评分,用户手册技术参数怎么描述的?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy Z Fold 5铰链结构连续开合一万次后的磨损评估报告在哪里?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 8 Pro AI降噪功能在嘈杂街道通话清晰度的测试结果,Android开发者博客提过吗?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge 50 Ultra侧边指纹戴手套响应成功率,环境适应性测试数据有吗?", "route": "RETRIEVAL"}
+{"text": "红米Note 13 Pro+ IP68防水等级淡水浸泡测试持续时间上限,认证机构详细报告能下载吗?", "route": "RETRIEVAL"}
+{"text": "LG Wing双屏旋转90度切换的系统延迟优化到了多少毫秒,人机工程学研究报告有数据吗?", "route": "RETRIEVAL"}
+{"text": "华硕ROG Phone 8游戏肩键高频按压寿命测试数据,玩家社区有实测分享吗?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60 Ultra UWB室内定位误差范围最小值,开发者指南有说明吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic V2折叠屏展开后折痕在强光下可见度的测试报告,可靠性测试摘要提到了吗?", "route": "RETRIEVAL"}
+{"text": "最近半年手机屏幕烧屏问题的实测数据汇总,哪里能找到官方或第三方的分析报告?", "route": "RETRIEVAL"}
+{"text": "华为手机怎么开启超级省电模式?具体步骤是什么?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X6 Pro的影像传感器在夜间场景下的信噪比表现如何,有没有官方数据支持?", "route": "RETRIEVAL"}
+{"text": "我想查一下荣耀Magic5系列屏幕的PWM调光频率是多少,护眼效果怎么样?", "route": "RETRIEVAL"}
+{"text": "小米13 Ultra的徕卡Summilux镜头最大光圈是多少,在暗光环境下拍摄效果有评测吗?", "route": "RETRIEVAL"}
+{"text": "vivo X90 Pro+的蔡司T*镀膜在抗眩光测试中的表现数据能查到吗?", "route": "RETRIEVAL"}
+{"text": "一加Ace 2 Pro的散热系统采用的是什么材料,极限性能释放时的温度控制如何?", "route": "RETRIEVAL"}
+{"text": "iQOO Neo8的屏下超声波指纹解锁成功率在潮湿环境下的测试结果在哪里?", "route": "RETRIEVAL"}
+{"text": "魅族20 PRO的Flyme Auto车机互联功能支持的车型有哪些,连接稳定性报告有吗?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 5 V的4K OLED屏幕色域覆盖范围是多少,专业色彩校准数据公开了吗?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S23 Ultra的S Pen延迟时间在书写模式下优化到了多少毫秒?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 8的AI通话降噪算法在地铁噪音环境下的清晰度过关率是多少?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge S30的后置摄像头模组在微距摄影下的最近对焦距离和成像质量如何?", "route": "RETRIEVAL"}
+{"text": "红米K60至尊版的处理器在持续高负载运行一小时后的降频策略是什么?", "route": "RETRIEVAL"}
+{"text": "LG Gram 17的笔记本电脑键盘在长时间打字后的键程反馈是否有详细测试报告?", "route": "RETRIEVAL"}
+{"text": "华硕ROG Zephyrus G14的液金导热技术在高温环境下的稳定性数据在哪里可以获取?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 40 Ultra的屏下摄像头技术在全屏拍照时的清晰度损失比例是多少?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic Vs2折叠屏在手机展开状态下的折痕宽度实测数据是多少微米?", "route": "RETRIEVAL"}
+{"text": "iPhone 15系列的MagSafe磁吸充电效率在不同温度区间的变化曲线图有公开吗?", "route": "RETRIEVAL"}
+{"text": "realme GT5 Pro的超充技术在电池充满至90%后的涓流充电时长是多少?", "route": "RETRIEVAL"}
+{"text": "查找一下最新发布的安卓系统对后台应用冻结机制的具体改进方案和技术文档。", "route": "RETRIEVAL"}
+{"text": "请问荣耀Magic6 Pro的卫星消息功能在暴雨天气下的信号稳定性测试数据在哪里可以查到?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Pro 的蓝厂影像芯片 V3+ 在夜景人像模式下的具体算法参数是什么?", "route": "RETRIEVAL"}
+{"text": "最近发布的安卓 15 系统对电池续航优化方面有哪些新的底层改进,官方技术博客有详解吗?", "route": "RETRIEVAL"}
+{"text": "想知道小米 14 Ultra 的一英寸主摄在极端暗光环境下是否有开启多帧合成策略,详细机制在哪里查?", "route": "RETRIEVAL"}
+{"text": "华为 Mate XT 非凡大师的三折叠铰链结构在连续开合十万次后的可靠性数据出自哪份测试报告?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Pro 的潜望长焦镜头在 6 倍变焦下的解析力表现,实验室测评中有具体数值吗?", "route": "RETRIEVAL"}
+{"text": "一加 Ace 5 的散热均热板面积和液冷管布局细节,在拆解分析文档里有展示吗?", "route": "RETRIEVAL"}
+{"text": "realme GT7 的超级快充在低温环境下充电效率是否会有明显下降,官方安全规范怎么说的?", "route": "RETRIEVAL"}
+{"text": "魅族 22 Pro 搭载的无界操作系统在内存管理上的独特策略是什么,开发者社区有讨论吗?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VII 的 4K 高刷屏幕在户外强光下的可视角度衰减曲线图哪里能找到?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S24 Ultra 的 AI 实时翻译功能支持多少种语言组合,最新的功能列表更新在哪?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9 Pro 的 Tensor G4 芯片在运行生成式 AI 任务时的发热控制数据来自哪里?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge 60 系列的侧边指纹识别模块在戴厚手套情况下的识别通过率统计有吗?", "route": "RETRIEVAL"}
+{"text": "红米 Turbo 4 的处理器超频策略在电竞模式下是如何动态调整的,技术白皮书里写了吗?", "route": "RETRIEVAL"}
+{"text": "LG Wing 的旋转转轴机械寿命测试标准是什么,有没有相关的第三方验证报告?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG Phone 9 的游戏肩键触发延迟时间,在职业选手的实测数据中是多少毫秒?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 70 的卫星通话功能在高山寒冷环境下的启动时间上限是多少,用户手册有提及吗?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic7 的鹰眼相机抓拍连拍速度下张间隔时间,官方技术参数表标注了多少?", "route": "RETRIEVAL"}
+{"text": "iPhone 16 Pro Max 的动态岛交互逻辑在 iOS 18.1 版本中新增了哪些手势操作,苹果支持页面有说明吗?", "route": "RETRIEVAL"}
+{"text": "真我 GT Neo 6 SE 的电池循环次数达到 1000 次后的健康度保持率数据,质检报告显示了什么?", "route": "RETRIEVAL"}
+{"text": "查找一下各大厂商关于手机屏幕防蓝光护眼认证的最新标准体系对比,权威机构有发布吗?", "route": "RETRIEVAL"}
+{"text": "我想了解一下 vivo X100 Ultra 的潜望长焦镜头支持多少倍的光学变焦,官方参数表里怎么写的?", "route": "RETRIEVAL"}
+{"text": "最近有没有发布关于手机影像传感器动态范围的权威评测报告?特别是针对夜景模式的。", "route": "RETRIEVAL"}
+{"text": "帮我查一下荣耀 Magic6 Pro 的鹰眼相机抓拍连拍速度是多少帧每秒,技术参数文档里有吗?", "route": "RETRIEVAL"}
+{"text": "小米 14 Ultra 的一英寸主摄在夜间拍摄时开启的多帧合成算法具体是哪家公司的技术?有公开说明吗?", "route": "RETRIEVAL"}
+{"text": "华为 Mate XT 非凡大师三折叠屏在展开状态下屏幕折痕的平均宽度实测数据是多少?哪里能找到详细测试报告?", "route": "RETRIEVAL"}
+{"text": "一加 Ace 5 采用的液冷散热方案中,均热板的具体面积和铜管布局细节在拆解视频或文档中有展示吗?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S24 Ultra 的 AI 实时翻译功能最新支持的语言列表在哪里可以更新查看?", "route": "RETRIEVAL"}
+{"text": "iPhone 16 Pro Max 在 iOS 18.1 系统更新后,动态岛新增了哪些手势操作指令?苹果官网支持页面有介绍吗?", "route": "RETRIEVAL"}
+{"text": "想知道 realme GT7 在低温环境下使用超级快充,充电效率下降的具体阈值是多少?安全规范文档怎么说?", "route": "RETRIEVAL"}
+{"text": "魅族 22 Pro 搭载的无界操作系统在内存压缩策略上有什么独门技术?开发者社区有深入讨论吗?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VII 的 4K 高刷屏幕在户外强光直射下的可视角度衰减曲线图,哪里能下载到原始数据?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9 Pro 运行 Tensor G4 芯片处理生成式 AI 任务时的发热功耗曲线数据来源可靠吗?有官方测试吗?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge 60 系列的侧边指纹识别模块,戴厚手套情况下的通过率统计报告,用户手册里提了吗?", "route": "RETRIEVAL"}
+{"text": "红米 Turbo 4 的处理器在电竞模式下超频策略是如何动态调整的?技术白皮书里写了具体逻辑吗?", "route": "RETRIEVAL"}
+{"text": "LG Wing 的旋转转轴机械结构通过了几次百万级开合测试?第三方验证报告的结论是什么?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG Phone 9 的游戏肩键在职业选手实测中的触发延迟时间是多少毫秒?赛事记录里有数据吗?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 70 的卫星通话功能在高山寒冷极端环境下的启动耗时上限是多少?产品说明书有标注吗?", "route": "RETRIEVAL"}
+{"text": "真我 GT Neo 6 SE 的电池在循环充放电 1000 次后,健康度保持率大概是多少?质检抽检报告显示了什么?", "route": "RETRIEVAL"}
+{"text": "各大手机厂商关于屏幕防蓝光的护眼认证标准体系对比,目前有哪些权威机构发布了最新白皮书?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Pro 的潜望长焦镜头在 6 倍变焦下的解析力表现如何?实验室测评数据中具体的 MTF 数值有公开吗?", "route": "RETRIEVAL"}
+{"text": "如何在小米手机上彻底关闭自动更新提示的弹窗?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Pro 的 V3+ 影像芯片在夜景模式下具体调用了哪些算法参数,官方技术文档有公开吗?", "route": "RETRIEVAL"}
+{"text": "安卓 15 系统在电池续航优化上有哪些底层的新改进,苹果或谷歌的技术博客里有详细解析吗?", "route": "RETRIEVAL"}
+{"text": "小米 14 Ultra 的一英寸主摄在极暗光环境下是否启用了多帧合成策略,具体的实现机制哪里可以查阅?", "route": "RETRIEVAL"}
+{"text": "华为 Mate XT 非凡大师的三折叠铰链结构经过十万次开合测试后的可靠性数据出自哪份报告?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Pro 的潜望长焦镜头在 6 倍变焦时的解析力表现如何,实验室测评中有具体的数值对比吗?", "route": "RETRIEVAL"}
+{"text": "一加 Ace 5 内部的散热均热板面积和液冷管布局细节,有没有在拆解分析文档中展示出来?", "route": "RETRIEVAL"}
+{"text": "realme GT7 的超级快充技术在低温环境下充电效率下降的情况,官方安全规范是怎么描述的?", "route": "RETRIEVAL"}
+{"text": "魅族 22 Pro 的无界操作系统在内存管理策略上有什么独特之处,开发者社区里有深入讨论吗?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VII 的 4K 高刷屏幕在户外强光下的可视角度衰减曲线图,哪里可以找到原始下载链接?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S24 Ultra 的 AI 实时翻译功能目前支持多少种语言组合,最新的功能列表更新发布在哪里?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9 Pro 的 Tensor G4 芯片在处理生成式 AI 任务时的发热控制数据源自何处?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge 60 系列的侧边指纹识别模块在戴厚手套时的识别通过率统计,是否有相关数据?", "route": "RETRIEVAL"}
+{"text": "红米 Turbo 4 的处理器超频策略在电竞模式下是如何动态调整的,技术白皮书里有没有写清楚?", "route": "RETRIEVAL"}
+{"text": "LG Wing 的旋转转轴机械寿命测试采用了什么标准,有没有第三方验证报告可以查阅?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG Phone 9 的游戏肩键触发延迟时间,在职业选手的实测数据中记录是多少毫秒?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 70 的卫星通话功能在高山寒冷环境下的启动时间上限是多少,用户手册里提过吗?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic7 的鹰眼相机抓拍连拍速度下张间隔时间,官方技术参数表具体标注了多少?", "route": "RETRIEVAL"}
+{"text": "真我 GT Neo 6 SE 的电池循环次数达到 1000 次后的健康度保持率数据,质检报告显示了什么内容?", "route": "RETRIEVAL"}
+{"text": "如何在小米手机上彻底关闭自动更新提示的弹窗?请提供详细步骤。", "route": "RETRIEVAL"}
+{"text": "查询一下各大手机厂商关于屏幕防蓝光护眼认证的最新标准体系对比,权威机构有发布吗?", "route": "RETRIEVAL"}
+{"text": "鸿蒙 NEXT 系统正式开放测试后,原生应用的兼容列表在哪里可以下载?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic6 系列的鹰眼抓拍功能在运动模式下具体支持的最高连拍帧数是多少,官方参数表有说明吗?", "route": "RETRIEVAL"}
+{"text": "小米澎湃 OS 2.0 在跨设备协同方面新增的自动流转协议是什么,技术文档里有详细解析吗?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Ultra 搭载的蔡司 APO 超级长焦镜头在最近的光学测试中,其色散控制效果的具体数据出自哪里?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Pro 的天玑 9400 处理器在安兔兔跑分中的多核表现是否超过了预期,有没有权威媒体的实测报告?", "route": "RETRIEVAL"}
+{"text": "一加 Ace 5 Pro 的电池在低温环境下启动保护机制的触发温度阈值是多少,用户手册里有标注吗?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S25 Ultra 的 AI 生成图片功能目前支持的最大分辨率限制是多少,设置菜单里能查到吗?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10 Pro 的 Tensor G5 芯片在运行本地大模型时的内存占用率峰值大概是多少,开发者日志有记录吗?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge 60 Ultra 的侧屏手势操作自定义功能,是否支持第三方应用适配,官方说明文件有提及吗?", "route": "RETRIEVAL"}
+{"text": "红米 K80 Pro 的龙晶玻璃在跌落测试中的耐摔高度数据是多少,第三方评测机构有过公开报告吗?", "route": "RETRIEVAL"}
+{"text": "LG Wing 的后继机型是否会保留旋转屏设计,LG 官方发布的未来产品路线图里有提到吗?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG Phone 9 Pro 的 AirTrigger 按键在FPS游戏模式下的延迟优化算法原理,官网技术专栏有解释吗?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 70 Ultra 的星闪连接技术在短距传输中的抗干扰能力指标是多少,产品白皮书里写清楚了吗?", "route": "RETRIEVAL"}
+{"text": "真我 GT7 Pro 的潜望长焦微距模式在拍摄距离小于 2cm 时的对焦成功率统计,厂商公告里有数据吗?", "route": "RETRIEVAL"}
+{"text": "魅族 22 Pro 的无界操作系统在后台进程保活策略上采用了什么新技术,社区技术帖有深入讨论吗?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的 4K OLED 屏幕在 HDR 视频播放时的亮度峰值能达到多少尼特,官方规格书有确认吗?", "route": "RETRIEVAL"}
+{"text": "华为 Mate 70 RS 非凡大师的卫星通信功能在暴雨天气下的信号连接稳定性测试结果出自哪份报告?", "route": "RETRIEVAL"}
+{"text": "iPhone 17 传闻中的折叠屏版本,苹果供应链泄露的消息中提到铰链设计的承重标准是多少,可靠来源有报道吗?", "route": "RETRIEVAL"}
+{"text": "iQOO Neo10 Pro 的电竞级超声波指纹解锁在湿手状态下的识别速度提升比例,实验室测评数据有公开吗?", "route": "RETRIEVAL"}
+{"text": "各大主流手机品牌关于屏幕护眼调光频率的最新行业标准对比,国际照明委员会是否有发布新指南?", "route": "RETRIEVAL"}
+{"text": "华为 Mate60 Pro 的电池容量具体是多少毫安时?", "route": "RETRIEVAL"}
+{"text": "我想了解一下 vivo X200 Pro 搭载的 V3+ 芯片在夜景模式下的算法细节,官方文档里怎么说的?", "route": "RETRIEVAL"}
+{"text": "安卓 15 系统在电池续航方面有哪些底层优化措施,谷歌或苹果的技术博客有解析吗?", "route": "RETRIEVAL"}
+{"text": "小米 14 Ultra 的一英寸主摄在极暗光下是否用了多帧合成,具体机制哪里能查到?", "route": "RETRIEVAL"}
+{"text": "华为 Mate XT 非凡大师三折叠铰链经过十万次测试后的可靠性数据出自哪份报告?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Pro 潜望长焦在 6 倍变焦时的解析力表现如何,实验室测评有数值对比吗?", "route": "RETRIEVAL"}
+{"text": "一加 Ace 5 内部的散热均热板面积和液冷管布局细节,拆解分析文档里展示了吗?", "route": "RETRIEVAL"}
+{"text": "realme GT7 超级快充在低温环境下充电效率下降的情况,官方安全规范是怎么描述的?", "route": "RETRIEVAL"}
+{"text": "魅族 22 Pro 无界操作系统在内存管理策略上有什么独特之处,开发者社区讨论深入吗?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VII 的 4K 高刷屏幕在户外强光下的可视角度衰减曲线图,原始下载链接在哪里?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S24 Ultra 的 AI 实时翻译功能目前支持多少种语言组合,最新列表更新发布在哪?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9 Pro 的 Tensor G4 芯片处理生成式 AI 任务时的发热控制数据源自何处?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge 60 系列侧边指纹识别戴厚手套时的识别通过率统计,有相关数据吗?", "route": "RETRIEVAL"}
+{"text": "红米 Turbo 4 处理器超频策略在电竞模式下如何动态调整,技术白皮书写清楚了吗?", "route": "RETRIEVAL"}
+{"text": "LG Wing 旋转转轴机械寿命测试采用了什么标准,有第三方验证报告可以查阅吗?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG Phone 9 的游戏肩键触发延迟时间,职业选手实测数据记录是多少毫秒?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 70 卫星通话功能在高山寒冷环境下的启动时间上限,用户手册提过吗?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic7 鹰眼相机抓拍连拍速度下张间隔时间,官方技术参数表标注了多少?", "route": "RETRIEVAL"}
+{"text": "真我 GT Neo 6 SE 电池循环 1000 次后健康度保持率数据,质检报告显示了什么内容?", "route": "RETRIEVAL"}
+{"text": "如何在小米手机上彻底关闭自动更新提示弹窗?请提供详细步骤。", "route": "RETRIEVAL"}
+{"text": "最近发布的 iOS 18.4 系统更新日志里,关于隐私保护新增了哪些具体条款?", "route": "RETRIEVAL"}
+{"text": "我想查一下华为鸿蒙 NEXT 系统中,针对折叠屏设备特有的悬停模式官方文档是如何定义的。", "route": "RETRIEVAL"}
+{"text": "小米澎湃 OS 2.0 的跨端互联协议在最新版本中是否支持了非小米品牌的智能家居设备接入?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Ultra 的蔡司镜头镀膜技术在最新一代产品上有没有升级,具体参数在哪里可以查到?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Pro 的天玑 9400 处理器在安兔兔跑分中的多核得分超过了预期吗?权威媒体有实测数据吗?", "route": "RETRIEVAL"}
+{"text": "一加 Ace 5 Pro 的电池低温保护机制是在什么温度下触发的,用户手册里有明确标注吗?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S25 Ultra 的 AI 生成图片功能目前限制的最大分辨率是多少,设置菜单能查看到吗?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10 Pro 的 Tensor G5 芯片运行本地大模型时,内存占用的峰值大概是多少,开发者日志有记录吗?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge 60 Ultra 的侧屏手势能否自定义适配第三方应用,官方说明文件里提到过吗?", "route": "RETRIEVAL"}
+{"text": "红米 K80 Pro 的龙晶玻璃跌落测试耐摔高度数据是多少,是否有第三方评测机构的公开报告?", "route": "RETRIEVAL"}
+{"text": "LG Wing 的后续机型是否会继续保留旋转屏设计,LG 官方未来产品路线图里有相关信息吗?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG Phone 9 Pro 的 AirTrigger 按键在 FPS 模式下延迟优化算法的原理是什么,官网技术专栏解释了吗?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 70 Ultra 的星闪连接短距传输抗干扰能力指标具体数值是多少,产品白皮书写清楚了吗?", "route": "RETRIEVAL"}
+{"text": "真我 GT7 Pro 的潜望长焦微距模式在拍摄距离小于 2cm 时的对焦成功率统计数据,厂商公告有公布吗?", "route": "RETRIEVAL"}
+{"text": "魅族 22 Pro 无界操作系统后台进程保活策略采用了什么新技术,社区技术帖有深入讨论吗?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的 4K OLED 屏幕播放 HDR 视频时的亮度峰值能达到多少尼特,官方规格书确认了吗?", "route": "RETRIEVAL"}
+{"text": "华为 Mate 70 RS 非凡大师卫星通信在暴雨天气下的信号连接稳定性测试结果出自哪份报告?", "route": "RETRIEVAL"}
+{"text": "iPhone 17 传闻中的折叠屏版本,苹果供应链泄露的消息里铰链设计的承重标准是多少,可靠来源报道了吗?", "route": "RETRIEVAL"}
+{"text": "iQOO Neo10 Pro 的电竞级超声波指纹解锁在湿手状态下识别速度提升比例,实验室测评数据公开了吗?", "route": "RETRIEVAL"}
+{"text": "各大主流手机品牌屏幕护眼调光频率的最新行业标准对比,国际照明委员会是否有发布新指南?", "route": "RETRIEVAL"}
+{"text": "能否查到 iPhone 16 Pro Max 在夜景模式下开启 HDR 后,传感器进光量提升的具体百分比数据?", "route": "RETRIEVAL"}
+{"text": "想知道华为 Mate 70 系列搭载的麒麟芯片,其 NPU 算力相比上一代提升了多少,官方发布会视频里有标注吗?", "route": "RETRIEVAL"}
+{"text": "小米 15 Ultra 的徕卡 Summilux 镜头在 f/1.4 大光圈下的像差矫正算法原理是什么,技术白皮书有详解吗?", "route": "RETRIEVAL"}
+{"text": "vivo X200 的蓝心大模型在端侧运行时的功耗控制策略,官网开发者中心有发布具体的功耗测试报告吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X9 系列的马里亚纳芯片在视频编码环节支持的最高码率是多少,用户手册的参数表里写清楚了吗?", "route": "RETRIEVAL"}
+{"text": "一加 13 的东方屏在 DC 调光模式下的最低亮度数值是多少,有没有第三方评测机构进行过实测验证?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy Z Fold6 的内屏折痕深度在出厂时是否经过校准,维修手册中规定的允许误差范围是多少?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10 的通话降噪功能在强风环境下是否能自动切换麦克风阵列组合,系统更新日志提到过这个细节吗?", "route": "RETRIEVAL"}
+{"text": "realme GT8 的三段式物理按键支持自定义为快捷启动特定应用,设置菜单里的操作指引在哪一页?", "route": "RETRIEVAL"}
+{"text": "魅族 21 Pro 的无界语音助手在处理方言时的识别准确率数据,是否有公开的实验室测试报告可以参考?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的专业摄影模式中,手动对焦峰值对焦辅助线的颜色是否可以自定义,固件更新说明里怎么写的?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge X50 的游戏超频模式开启后,CPU 频率上限锁定值是多少,相关技术文档在哪里下载?", "route": "RETRIEVAL"}
+{"text": "红米 K80 至尊版的屏幕峰值亮度在局部点亮时能达到多少尼特,官方宣传页的数据来源是哪里?", "route": "RETRIEVAL"}
+{"text": "LG Velvet 后续机型的 5G 毫米波频段支持情况,目前 LG 官方发布的全球网络兼容性列表里有提及吗?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG Phone 9 的散热背夹接口协议是否与旧款兼容,产品规格说明书中的接口定义部分有说明吗?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 的卫星短信功能在无蜂窝网络覆盖区的发送延迟时间统计,运营商合作公告有公布吗?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic V3 的铰链结构在承受 5 万次弯折后的形变率数据,来自哪个权威机构的检测报告?", "route": "RETRIEVAL"}
+{"text": "真我 GT6 的屏幕指纹解锁在低温环境(-10 度)下的响应时间是否会有显著增加,用户反馈收集页面有相关汇总吗?", "route": "RETRIEVAL"}
+{"text": "iQOO 13 的超声波侧边指纹识别在戴厚手套时的激活成功率,官方技术团队发布的 Q&A 文档里回答了吗?", "route": "RETRIEVAL"}
+{"text": "各大品牌最新一代手机在快充安全保护机制上,是否都采用了独立的硬件监控芯片,行业标准文件有规定吗?", "route": "RETRIEVAL"}
+{"text": "请问iPhone 16 Pro在支持USB4传输速率的具体规格是多少,苹果官网的技术参数页面有详细列明吗?", "route": "RETRIEVAL"}
+{"text": "华为鸿蒙5.0系统里关于AI大模型赋能的更新内容,在发布会PPT或者官方新闻稿中具体提到了哪些应用场景?", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra搭载的全焦段徕卡影像系统中,可变光圈叶片结构的耐用性测试数据在哪里可以找到官方报告?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S24系列的Galaxy AI功能目前在中国区的可用范围有哪些,三星中国官网的FAQ列表里有说明吗?", "route": "RETRIEVAL"}
+{"text": "vivo X200系列采用的蓝河操作系统内核优化策略具体是什么,开发者技术博客上有深入解析吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra的双潜望长焦模组在不同距离下的切换逻辑是怎样的,产品技术白皮书有图示解释吗?", "route": "RETRIEVAL"}
+{"text": "一加Ace 5的超跑模式在开启后对GPU频率的强制提升幅度具体数值是多少,官方论坛的公告帖里有标注吗?", "route": "RETRIEVAL"}
+{"text": "魅族22 Pro的无界系统桌面小组件支持的数据源类型有哪些,设置菜单里的帮助文档是如何分类介绍的?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的专业录音功能在风噪抑制算法上的工作原理是什么,相机固件更新说明里有技术原理解读吗?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge S50的RAID存储技术在游戏加载加速方面的实测数据,有没有第三方科技媒体的深度评测发布?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.0的人机交互设计中,手势滑动灵敏度调节的默认阈值是多少,系统设置界面的提示信息如何描述?", "route": "RETRIEVAL"}
+{"text": "红米K80至尊版的金属中框采用的是什么合金材质,安培力散热系统的液冷面积占比在拆解分析中有披露吗?", "route": "RETRIEVAL"}
+{"text": "LG G5后续迭代机型是否还保留可拆卸电池设计,LG官方发布的未来手机产品规划路线图里有相关计划吗?", "route": "RETRIEVAL"}
+{"text": "华硕ROG Phone 9的Armoury Crate软件支持的自定义宏命令最大数量限制是多少,用户手册的附录部分写清楚了吗?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60 Pro的星闪近场通信在多人同时连接场景下的带宽分配机制,技术社区或官网有没有原理介绍?", "route": "RETRIEVAL"}
+{"text": "真我GT Neo7的屏幕指纹识别区域在非接触状态下的误触率数据,实验室测试报告里是否有详细统计?", "route": "RETRIEVAL"}
+{"text": "iQOO Z9 Turbo+的能效比在特定负载下的表现数据,安兔兔或Geekbench等跑分软件的最新榜单有体现吗?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9 Pro的Tensor G4芯片在本地运行Stable Diffusion模型时的推理速度,开发者控制台日志有记录吗?", "route": "RETRIEVAL"}
+{"text": "realme GT6 Max的航天级钛金属边框在跌落测试中的抗冲击系数,官方宣传材料引用的具体测试标准是什么?", "route": "RETRIEVAL"}
+{"text": "各大品牌最新款旗舰机在夜间模式下的白平衡算法差异对比,国际色彩委员会(CIE)的相关技术报告中提到过吗?", "route": "RETRIEVAL"}
+{"text": "iPhone 16 Pro Max 的钛金属边框经过多少次跌落测试才达到目前的抗摔等级,官方公布的测试标准文件叫什么?", "route": "RETRIEVAL"}
+{"text": "华为 Mate 70 系列的卫星通话功能在没有地面信号时,最多能维持多少分钟的连续通话,这个数据在用户手册哪里?", "route": "RETRIEVAL"}
+{"text": "小米 15 Ultra 的可变光圈 f/1.4 到 f/4.0 切换一次需要耗时多久,徕卡技术文档里有具体的机械响应时间说明吗?", "route": "RETRIEVAL"}
+{"text": "vivo X200 搭载的蓝河操作系统在后台应用挂起机制上有什么特殊优化,开发者社区的架构设计博客有详解吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X9 系列的天玑芯片组在 5G 网络下的峰值下载速率是多少,安联通讯认证报告里列明了哪些频段支持?", "route": "RETRIEVAL"}
+{"text": "一加 13 的东方屏在开启 120Hz 自适应刷新率时,屏幕功耗具体增加了多少百分比,有没有第三方机构的实测对比图?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy Z Fold6 的内屏玻璃盖板采用了什么类型的化学强化工艺,维修指南中关于屏幕更换的成本估算表在哪里?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10 的 Tensor G5 芯片在运行大型语言模型时的 NPU 算力占用比例,发布会技术细节演示视频里有标注吗?", "route": "RETRIEVAL"}
+{"text": "realme GT8 的三段式按键支持音量调节还是静音模式,系统设置里的自定义页面是否允许同时绑定多个应用快捷方式?", "route": "RETRIEVAL"}
+{"text": "魅族 21 Pro 的无界语音助手在离线状态下支持的指令数量有多少,本地知识库的更新频率是多久一次?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的电影模式在录制 4K 60fps 时是否会自动启用电子防抖,相机固件的发布说明里对画质影响有警告吗?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge X50 的游戏超频模式是否会强制关闭屏幕触控采样率以降低延迟,相关性能测试报告里有详细说明吗?", "route": "RETRIEVAL"}
+{"text": "红米 K80 至尊版的电池循环寿命在完全充满后能支撑多少次充放电,官方质保条款中对电池损耗的定义是什么?", "route": "RETRIEVAL"}
+{"text": "LG Velvet 的后续机型计划是否包含屏下摄像头技术,LG 全球产品路线图 PPT 中有提及下一代折叠屏的设计方向吗?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG Phone 9 的 AirTrigger 按键在开启压感模式后,最大压力值是多少公斤力,游戏中心设置界面有显示吗?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 的卫星消息发送失败后的重试间隔时间是多久,运营商合作公告的技术对接文档里有规定吗?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic V3 的铰链轴承采用的是什么材质,其抗疲劳强度测试报告是由哪个第三方实验室出具的?", "route": "RETRIEVAL"}
+{"text": "真我 GT6 的屏幕指纹识别在手指湿润状态下的解锁成功率,售后服务中心的常见问题解答里有收录吗?", "route": "RETRIEVAL"}
+{"text": "iQOO 13 的超声波侧边指纹与面部识别在夜间环境下的联合解锁优先级逻辑,系统底层代码注释或技术论坛有讨论吗?", "route": "RETRIEVAL"}
+{"text": "最新一代旗舰手机快充协议中,电压电流波动控制在多少毫伏以内才算安全,国际电工委员会 (IEC) 的标准文件编号是多少?", "route": "RETRIEVAL"}
+{"text": "iPhone 16 Pro 的 USB-C 接口在连接 Mac 进行数据传输时,是否支持雷电 3 协议的握手验证,苹果技术支持页面的故障排查指南有提到吗?", "route": "RETRIEVAL"}
+{"text": "苹果最新的 iPhone 16 Pro Max 在开启最高亮度的情况下,电池续航时间具体能持续多久?", "route": "RETRIEVAL"}
+{"text": "华为 Mate 70 Pro+ 的星闪技术目前支持哪些第三方外设设备?", "route": "RETRIEVAL"}
+{"text": "小米 15 Ultra 的徕卡 Summilux 镜头模组在微距拍摄时的最近对焦距离是多少?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Pro Mini 的蓝河操作系统在低电量模式下会限制哪些后台进程的运行?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 系列的天线设计采用了什么材料来增强信号接收能力?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S25 Ultra 的 AI 消除功能在处理动态模糊物体时,效果如何?有没有官方评测数据?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic 7 RSR 保时捷设计的钛合金边框重量比标准版轻了多少克?", "route": "RETRIEVAL"}
+{"text": "一加 13 的东方屏在户外强光下的可视角度达到了多少度?", "route": "RETRIEVAL"}
+{"text": "魅族 22 的无界语音助手在离线状态下支持的方言种类有哪些?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的电影模式在录制 4K 视频时的码率上限是多少?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge S60 的游戏模式是否支持自定义游戏帧率锁定?", "route": "RETRIEVAL"}
+{"text": "红米 K80 至尊版的散热系统液冷管长度占主板面积的百分比是多少?", "route": "RETRIEVAL"}
+{"text": "LG Wing 2 的旋转屏幕结构是否引入了新的阻尼调节机制?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG Phone 9 的 Armory Crate 软件是否支持与 PC 端的跨平台同步设置?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 的卫星通信功能在全球哪些国家已经开通服务?", "route": "RETRIEVAL"}
+{"text": "真我 GT7 的屏幕指纹识别在佩戴手套状态下的解锁成功率数据在哪里有公布?", "route": "RETRIEVAL"}
+{"text": "iQOO Z10 Turbo 的电池快充技术是否支持双向无线充电?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10 Pro 的本地大模型在运行时需要占用多少内存空间?", "route": "RETRIEVAL"}
+{"text": "realme GT8 Max 的航天级钛金属边框是否通过了 MIL-STD-810H 军用标准测试?", "route": "RETRIEVAL"}
+{"text": "iPhone 16 系列的 USB-C 接口传输速度在不同线缆下是否有具体的协议握手报错记录?", "route": "RETRIEVAL"}
+{"text": "今天上证指数收盘多少点?", "route": "RETRIEVAL"}
+{"text": "帮我查一下特斯拉最新的财报数据发布在哪个官网页面。", "route": "RETRIEVAL"}
+{"text": "最近黄金价格波动大吗,哪里能查到实时金价?", "route": "RETRIEVAL"}
+{"text": "比特币现在的汇率是多少人民币?", "route": "RETRIEVAL"}
+{"text": "请问苹果公司的最新股价是多少?", "route": "RETRIEVAL"}
+{"text": "纳斯达克指数今天的涨跌幅是多少?", "route": "RETRIEVAL"}
+{"text": "我想了解近期新能源板块的龙头股有哪些,相关研报在哪里看?", "route": "RETRIEVAL"}
+{"text": "美联储最近一次议息会议的结果是什么,新闻稿发在哪了?", "route": "RETRIEVAL"}
+{"text": "能不能告诉我今天银行间同业拆借利率的数据?", "route": "RETRIEVAL"}
+{"text": "最近黄金ETF的成交量怎么样,哪里有详细统计?", "route": "RETRIEVAL"}
+{"text": "查询一下万科企业控股目前的股票价格。", "route": "RETRIEVAL"}
+{"text": "英伟达最新的芯片出货量数据在哪个官方报告里?", "route": "RETRIEVAL"}
+{"text": "今天国内期货市场上豆粕的价格走势如何?", "route": "RETRIEVAL"}
+{"text": "有没有关于2024年全球半导体市场预测的权威报告链接?", "route": "RETRIEVAL"}
+{"text": "查找一下人民币汇率对美元的最新中间价。", "route": "RETRIEVAL"}
+{"text": "可口可乐公司上季度的净利润是多少,能在哪里查到?", "route": "RETRIEVAL"}
+{"text": "今天A股市场的涨停板数量有多少?", "route": "RETRIEVAL"}
+{"text": "请帮我找一下国际原油WTI现货价格的今日行情。", "route": "RETRIEVAL"}
+{"text": "腾讯控股最近有没有发布回购计划,公告内容在哪?", "route": "RETRIEVAL"}
+{"text": "想知道明天是否有重要的经济数据发布,日历上有吗?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 的无线反向充电功能具体功率是多少瓦?", "route": "RETRIEVAL"}
+{"text": "我想查一下 iPhone 16 Pro Max 在开启最高亮度时能撑多久,电池续航到底怎么样?", "route": "RETRIEVAL"}
+{"text": "华为 Mate 70 Pro+ 上说的星闪技术,现在有哪些第三方配件可以连得上?", "route": "RETRIEVAL"}
+{"text": "小米 15 Ultra 那个徕卡 Summilux 镜头,拍微距的时候最近能贴多近?对焦距离参数是多少?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Pro Mini 用蓝河系统开省电模式后,后台哪些应用会被限制运行?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 系列为了增强信号,天线部分具体用了什么新材料?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S25 Ultra 的 AI 消除功能处理移动物体效果咋样?有官方给出的评测数据吗?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic 7 RSR 保时捷版用的钛合金边框,比标准版轻了多少克?具体重量差多少?", "route": "RETRIEVAL"}
+{"text": "一加 13 的东方屏在太阳底下看,可视角度能达到多少度?", "route": "RETRIEVAL"}
+{"text": "魅族 22 的无界语音助手离线状态下,支持说哪几种方言?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的电影模式录 4K 视频时,码率最高能给到多少?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge S60 的游戏模式里,能不能自己设定游戏帧率的锁定上限?", "route": "RETRIEVAL"}
+{"text": "红米 K80 至尊版的液冷散热管长度占主板面积的比例大概有多少?", "route": "RETRIEVAL"}
+{"text": "LG Wing 2 旋转屏幕的结构里,有没有引入新的阻尼调节设计?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG Phone 9 的 Armory Crate 软件能不能和 PC 端同步同步设置?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 的卫星电话功能,目前在全球哪些国家已经可以用服务了?", "route": "RETRIEVAL"}
+{"text": "真我 GT7 戴手套时候用屏幕指纹解锁的成功率数据,在哪里公布的?", "route": "RETRIEVAL"}
+{"text": "iQOO Z10 Turbo 的快充技术里,双向无线充电这功能支不支持?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10 Pro 跑本地大模型的时候,内存至少要占用多少空间?", "route": "RETRIEVAL"}
+{"text": "realme GT8 Max 的航天级钛金属边框,过没通过 MIL-STD-810H 军用标准测试?", "route": "RETRIEVAL"}
+{"text": "能不能帮我找找小米14的屏幕峰值亮度具体参数是多少尼特?", "route": "RETRIEVAL"}
+{"text": "我想查一下OPPO Find X7 Pro在户外强光下的最大亮度和实测数值。", "route": "RETRIEVAL"}
+{"text": "华为Mate 60 Pro的屏幕支持的最高亮度是多少,官方数据有吗?", "route": "RETRIEVAL"}
+{"text": "请查询一下iPhone 15 Pro Max的峰值亮度达到了多少尼特。", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra这颗屏幕的峰值亮度在护眼模式下和标准模式下分别是多少?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S24 Ultra在自动亮度调节下的最高亮度限制是多少?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的绿洲护眼屏峰值亮度具体数值是多少,有官方报告吗?", "route": "RETRIEVAL"}
+{"text": "一加12手机的屏幕在阳光直射下能达到的最高亮度是多少尼特?", "route": "RETRIEVAL"}
+{"text": "魅族21 Pro的屏幕峰值亮度是多少,支持HDR10+吗?", "route": "RETRIEVAL"}
+{"text": "我想了解一下红米K70至尊版屏幕的最大瞬时亮度和持续亮度数据。", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的OLED屏幕峰值亮度能达到多少流明或尼特?", "route": "RETRIEVAL"}
+{"text": "realme GT6 的屏幕峰值亮度是多少,有没有第三方评测数据对比?", "route": "RETRIEVAL"}
+{"text": "查找一下Google Pixel 8 Pro的屏幕最高亮度参数,特别是户外可视性方面。", "route": "RETRIEVAL"}
+{"text": "摩托罗拉edge 40 pro的屏幕峰值亮度是多少尼特?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 50 Ultra的屏幕在低电量模式下亮度上限会降低到多少?", "route": "RETRIEVAL"}
+{"text": "LG Wing 2的旋转副屏峰值亮度是多少,主副屏亮度是否一致?", "route": "RETRIEVAL"}
+{"text": "华硕ROG Phone 8的电竞屏峰值亮度是多少,适合户外使用吗?", "route": "RETRIEVAL"}
+{"text": "iQOO 12 Pro的屏幕峰值亮度是多少,有没有开启高刷后的亮度变化数据?", "route": "RETRIEVAL"}
+{"text": "我想查一下真我GT Neo6 SE的屏幕峰值亮度是多少尼特。", "route": "RETRIEVAL"}
+{"text": "小米14 Pro的屏幕峰值亮度在HDR视频播放时能达到多少?", "route": "RETRIEVAL"}
+{"text": "帮我搜一下最新发布的国产旗舰手机里,哪款在2000到4000元价位段性价比最高?", "route": "RETRIEVAL"}
+{"text": "最近有哪些搭载骁龙8 Gen 3处理器的手机发布了?它们的起售价分别是多少?", "route": "RETRIEVAL"}
+{"text": "我想查一下华为Mate系列最新的影像系统具体参数,特别是潜望长焦的焦距是多少。", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra的哈苏色彩引擎和vivo X100系列的蔡司T*镀膜,哪个在夜景拍摄上效果更好?有官方对比数据吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 RSR保时捷版使用的第二代青海湖电池容量具体是多少毫安时?", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra的徕卡光学Summicron镜头,在微距模式下最近的对焦距离具体是多少厘米?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Pro的最小光圈是多少?支持多少倍的光学变焦?", "route": "RETRIEVAL"}
+{"text": "一加13的东方屏在户外强光下的峰值亮度数值是多少尼特?", "route": "RETRIEVAL"}
+{"text": "魅族22系列搭载的无界语音助手,目前离线状态下能识别哪些具体的方言种类?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的电影大师模式录制4K视频时,码率上限具体能达到多少Mbps?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge S60的游戏空间功能里,是否允许用户自定义游戏帧率的锁定阈值?", "route": "RETRIEVAL"}
+{"text": "红米K80至尊版的液冷散热系统中,VC均热板的实际覆盖面积占主板总面积的比例大概有多少?", "route": "RETRIEVAL"}
+{"text": "LG Wing 2的旋转结构设计里,是否有引入新的阻尼调节机制来改变屏幕切换手感?", "route": "RETRIEVAL"}
+{"text": "华硕ROG Phone 9的Armory Crate软件,能否实现与PC端设置文件的实时双向同步?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60的卫星通话功能,目前在中国大陆以外的哪些国家已经开通了网络服务?", "route": "RETRIEVAL"}
+{"text": "真我GT7在佩戴厚手套的情况下,使用超声波屏幕指纹解锁的成功率统计数据在哪里公布的?", "route": "RETRIEVAL"}
+{"text": "iQOO Z10 Turbo的快充技术规格中,双向无线充电功能是否已经在硬件层面得到支持?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10 Pro在本地运行大语言模型时,对内存占用量的最低要求是多少GB?", "route": "RETRIEVAL"}
+{"text": "realme GT8 Max采用的航天级钛金属边框,是否通过了MIL-STD-810H军用标准的跌落测试?", "route": "RETRIEVAL"}
+{"text": "能不能帮我查询一下最新发布的几款国产旗舰手机中,哪款的抗摔能力最强,具体的测试评级数据是什么?", "route": "RETRIEVAL"}
+{"text": "能不能帮我查查最近上映的科幻片里,评分最高的那部讲了什么故事?", "route": "RETRIEVAL"}
+{"text": "我想了解一下本周全球票房排行榜前几名分别是什么电影。", "route": "RETRIEVAL"}
+{"text": "最近有什么值得去电影院看的悬疑类电影吗?请列出三部并简单介绍剧情。", "route": "RETRIEVAL"}
+{"text": "能告诉我今年春节档有哪些热门影片吗?它们的口碑和评分如何?", "route": "RETRIEVAL"}
+{"text": "最近有没有新出的动画电影推荐一下?最好是适合全家一起观看的。", "route": "RETRIEVAL"}
+{"text": "我想查一下近期在豆瓣上评分超过8.0的外国电影有哪些。", "route": "RETRIEVAL"}
+{"text": "最近上映的动作片中,哪一部被观众评价为最精彩?能说说原因吗?", "route": "RETRIEVAL"}
+{"text": "能否提供一份最近一个月内上映的爱情题材电影清单,包括主演和导演信息。", "route": "RETRIEVAL"}
+{"text": "最近有哪些电影获得了奥斯卡提名?它们的故事背景是什么?", "route": "RETRIEVAL"}
+{"text": "我想了解最近流行的纪录片中,哪一部最值得观看?为什么?", "route": "RETRIEVAL"}
+{"text": "最近有没有关于科技或人工智能主题的热门电影推荐?", "route": "RETRIEVAL"}
+{"text": "请问最近有哪些电影改编自真实事件?它们的具体背景是什么?", "route": "RETRIEVAL"}
+{"text": "最近上映的恐怖片中,哪一部被认为是最吓人的?可以介绍一下吗?", "route": "RETRIEVAL"}
+{"text": "我想查一下最近几周在流媒体平台上播放量最高的电视剧有哪些。", "route": "RETRIEVAL"}
+{"text": "最近有哪些音乐题材的电影值得推荐?它们的音乐表现如何?", "route": "RETRIEVAL"}
+{"text": "能否帮我查找最近上映的历史题材电影中,哪一部还原度最高?", "route": "RETRIEVAL"}
+{"text": "最近有哪些环保主题的电影被广泛讨论?它们传达了什么观点?", "route": "RETRIEVAL"}
+{"text": "我想了解一下最近推出的独立电影中,哪一部最具创新性?", "route": "RETRIEVAL"}
+{"text": "最近有没有关于心理健康问题的电影推荐?它们的结局如何?", "route": "RETRIEVAL"}
+{"text": "能否提供一份最近上映的亲子题材电影列表,并说明适合的年龄段。", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra 支持的哈苏自然色彩模式具体包含哪几种预设滤镜?", "route": "RETRIEVAL"}
+{"text": "我想了解目前最新发布的智能手机中,哪些型号搭载了骁龙8 Elite处理器?它们的发布日期是什么时候?", "route": "RETRIEVAL"}
+{"text": "华为Mate 70系列在鸿蒙NEXT系统下,官方宣称的电池续航时间具体是多少小时?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Pro Mini 的主摄传感器型号是什么?支持OIS光学防抖吗?参数详情在哪?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic7 RSR的钛合金架构机身通过了多少次跌落测试才达到认证标准?数据有公开吗?", "route": "RETRIEVAL"}
+{"text": "一加13R版的屏幕刷新率有哪些档位可调?最高能达到多少Hz?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S25 Ultra的S Pen笔尖现在是否支持压感调节?最新的固件更新后有什么变化?", "route": "RETRIEVAL"}
+{"text": "小米15 Pro的天玑9400+版在低温环境下的性能损耗比例大概是多少?有实验室数据吗?", "route": "RETRIEVAL"}
+{"text": "魅族21 Pro的无界操作系统中,小窗模式同时支持打开几个应用窗口?上限是多少?", "route": "RETRIEVAL"}
+{"text": "iPhone 16e 发布后,官方有没有公布它具体的屏幕峰值亮度数值(nits)?", "route": "RETRIEVAL"}
+{"text": "最近有哪些手机品牌发布了支持卫星短信功能的机型?列表是怎样的?", "route": "RETRIEVAL"}
+{"text": "红米Note 14 Pro+的IP69级防水防尘认证是通过的具体测试项目有哪些?标准依据是什么?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9a 的内存容量和闪存速度规格是多少?是否有LPDDR5X的支持?", "route": "RETRIEVAL"}
+{"text": "真我GT7 Pro 的散热系统里,石墨烯层的覆盖面积占主板总面积的比例大概有多少?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 70 Ultra 的潜望长焦镜头焦距是多少毫米?等效全画幅是多少倍变焦?", "route": "RETRIEVAL"}
+{"text": "联想拯救者Y90的液冷均热板在极限游戏场景下,表面最高温度会达到多少摄氏度?", "route": "RETRIEVAL"}
+{"text": "Sony Xperia 5 VI 的相机应用中,电影模式是否支持外接麦克风实时输入?最大采样率是多少?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉razr 50 Ultra 的折叠屏铰链设计采用了什么新材料?抗疲劳次数官方说是多少万次?", "route": "RETRIEVAL"}
+{"text": "华硕ROG Phone 8s Ultimate 的背部肩键现在支持多少种自定义宏指令?", "route": "RETRIEVAL"}
+{"text": "LG Wing 3 传闻中的旋转结构是否有新的阻尼调节技术?目前的泄露参数显示机械寿命是多少?", "route": "RETRIEVAL"}
+{"text": "手机提示存储空间已满,系统自带的清理工具有哪些推荐的功能选项?", "route": "RETRIEVAL"}
+{"text": "想知道最近有哪些大热的悬疑电影,顺便看看它们的具体剧情简介。", "route": "RETRIEVAL"}
+{"text": "华为 Mate 70 Pro 在鸿蒙 NEXT 系统中,官方数据宣称的待机时长具体是多少小时?", "route": "RETRIEVAL"}
+{"text": "帮我查查 OPPO Find X8 系列的长焦微距功能支持的最大放大倍数是多少倍。", "route": "RETRIEVAL"}
+{"text": "本周全球票房榜单前三名的电影分别是什么?它们的总票房数据是多少?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Ultra 的主摄传感器型号是什么?是否支持全像素全向对焦技术?", "route": "RETRIEVAL"}
+{"text": "有没有适合全家观看的科幻动画电影推荐?请列出三部并简述故事背景。", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S25 的 S Pen 笔尖现在是否支持压力感应调节?最新固件更新带来了什么新变化?", "route": "RETRIEVAL"}
+{"text": "我想了解最近上映的历史题材电影中,哪一部对真实事件的还原度最高?依据是什么?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic7 RSR 的钛合金机身通过了多少次跌落测试才获得认证?相关测试数据公开过吗?", "route": "RETRIEVAL"}
+{"text": "近期有哪些改编自真实案件的热门纪录片?它们主要探讨了哪些社会问题?", "route": "RETRIEVAL"}
+{"text": "小米 15 Pro 的天玑 9400+ 版本在极寒环境下的性能损耗比例大概是多少?有实验室实测数据吗?", "route": "RETRIEVAL"}
+{"text": "魅族 21 Pro 的无界操作系统中,小窗模式最多允许同时打开几个应用窗口?上限是多少?", "route": "RETRIEVAL"}
+{"text": "iPhone 16e 发布后,苹果官方是否公布过其屏幕的峰值亮度数值(nits)?", "route": "RETRIEVAL"}
+{"text": "最近有哪些手机品牌推出了支持卫星短信功能的机型?完整的机型列表是怎样的?", "route": "RETRIEVAL"}
+{"text": "红米 Note 14 Pro+ 的 IP69 级防水防尘认证是通过的具体测试项目有哪些?遵循的标准是什么?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9a 的内存容量和闪存读写速度规格分别是多少?是否支持 LPDDR5X?", "route": "RETRIEVAL"}
+{"text": "真我 GT7 Pro 散热系统中的石墨烯层覆盖面积占主板总面积的比例大概是多少?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 70 Ultra 的潜望式长焦镜头焦距是多少毫米?等效全画幅视角下的变焦倍数是多少?", "route": "RETRIEVAL"}
+{"text": "我想查询一下最近一周内,哪些城市发布了关于手机辐射限值的最新国家标准?", "route": "RETRIEVAL"}
+{"text": "请问华为最新的 HarmonyOS NEXT 开发者预览版支持哪些具体的机型型号?", "route": "RETRIEVAL"}
+{"text": "帮我找一下骁龙 8 Gen 4 处理器的详细跑分数据,特别是单核和多核的 Geekbench 分数。", "route": "RETRIEVAL"}
+{"text": "目前市面上有哪些手机支持卫星通话功能?请列出品牌和具体型号。", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 系列在最新的 ColorOS 版本中,是否已经修复了相机对焦缓慢的问题?", "route": "RETRIEVAL"}
+{"text": "我想了解 vivo X200 Pro 官方宣称的电池快充功率是多少瓦,充满电需要多长时间?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S25 Ultra 的钛合金边框是在哪里生产的?具体的材质配比公开了吗?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic7 RSR 保时捷设计版的屏幕采用了哪种新型玻璃材料?抗摔性能提升了多少?", "route": "RETRIEVAL"}
+{"text": "有没有关于小米 15 Pro 散热系统改进的详细评测报告?主要改进了哪些部分?", "route": "RETRIEVAL"}
+{"text": "请查询一下一加 13R 发布的国行售价是多少,以及它和海外版在配置上有哪些区别?", "route": "RETRIEVAL"}
+{"text": "魅族 21 Pro 的无界操作系统最近一次 OTA 更新中,增加了哪些新的 AI 功能?", "route": "RETRIEVAL"}
+{"text": "iPhone 16e 的充电接口是不是还是 Lightning?还是说已经全面转向 USB-C 了?", "route": "RETRIEVAL"}
+{"text": "最近有哪些针对安卓系统的零日漏洞被披露?受影响的手机品牌有哪些?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9a 在国内是否有正式发售计划?如果没有,它支持国内的 5G 网络频段吗?", "route": "RETRIEVAL"}
+{"text": "真我 GT7 Pro 的潜望长焦镜头在夜景模式下的噪点控制表现如何?有专业评测数据吗?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 70 Ultra 的屏幕峰值亮度在户外强光下能否达到 3000 尼特以上?", "route": "RETRIEVAL"}
+{"text": "联想拯救者 Y90 的游戏模式下,风扇噪音的具体分贝数是多少?有实测数据吗?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 5 VI 的最新固件更新后,录音功能是否增加了对高解析度音频格式的支持?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 razr 50 Ultra 的外屏尺寸有多大?能否显示完整的通知内容?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG Phone 8s Ultimate 的侧边接口是否支持 DisplayPort 1.4 标准输出视频信号?", "route": "RETRIEVAL"}
+{"text": "请问下周一上海的天气预计如何?", "route": "RETRIEVAL"}
+{"text": "帮我查找一下苹果官方关于 iOS 18.2 正式版的具体发布日期。", "route": "RETRIEVAL"}
+{"text": "最近有什么新发布的国产旗舰手机搭载了最新一代的骁龙处理器?", "route": "RETRIEVAL"}
+{"text": "我想了解一下华为 Mate X6 的折叠屏铰链技术具体采用了什么材料,耐用性数据是多少次?", "route": "RETRIEVAL"}
+{"text": "查询一下三星 Galaxy S24 Ultra 在安兔兔跑分平台上的平均成绩大概是多少?", "route": "RETRIEVAL"}
+{"text": "最近有哪些关于手机电池续航优化的系统更新推送了?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Pro 的潜望镜头是否支持10倍光学变焦?具体的焦距范围是多少?", "route": "RETRIEVAL"}
+{"text": "请告诉我 vivo X200 Pro 的最小充电功率和最大充电功率分别是多少瓦?", "route": "RETRIEVAL"}
+{"text": "有没有关于小米14 Ultra徕卡光学镜头的详细参数介绍?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic7系列最新的屏幕护眼认证标准是什么?获得了哪些级别的认证?", "route": "RETRIEVAL"}
+{"text": "想查一下一加 13 海外版的存储配置是否有 LPDDR5X 内存?", "route": "RETRIEVAL"}
+{"text": "目前市面上支持 eSIM 功能的安卓手机都有哪些型号?列表是完整的吗?", "route": "RETRIEVAL"}
+{"text": "Redmi K80 Pro 的散热面积达到了多少平方厘米?", "route": "RETRIEVAL"}
+{"text": "帮我搜索一下 iPhone 16 系列国行版支持的最大卫星通信频段有哪些?", "route": "RETRIEVAL"}
+{"text": "谷歌 Pixel 9 系列在发布时官方宣称的 AI 功能具体包括哪几项?", "route": "RETRIEVAL"}
+{"text": "魅族 21 Note 的机身重量和厚度具体数值是多少?", "route": "RETRIEVAL"}
+{"text": "最近有哪些针对 Android 系统的重大安全补丁发布了?涉及了哪些漏洞编号?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的屏幕刷新率最高支持到多少赫兹?是否支持自适应刷新?", "route": "RETRIEVAL"}
+{"text": "联想拯救者 Y90 的液冷均热板尺寸有多大?散热效率提升了多少百分比?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 系列的背面材质是什么?是否有素皮版本?", "route": "RETRIEVAL"}
+{"text": "我想知道小米14 Ultra的影像系统具体支持哪些莱卡认证的拍摄模式?", "route": "RETRIEVAL"}
+{"text": "最新发布的荣耀Magic7 Pro有哪些独有的AI大模型功能?", "route": "RETRIEVAL"}
+{"text": "请帮我查找一加Ace 5系列在国内上市的具体日期和起售价。", "route": "RETRIEVAL"}
+{"text": "目前市面上哪款手机的快充技术能让电量在10分钟内从0充到80%?", "route": "RETRIEVAL"}
+{"text": "我想了解华为Mate70系列的卫星通话功能是否支持双向语音连接?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S24 FE的屏幕材质是E6还是E7发光材料?分辨率具体是多少?", "route": "RETRIEVAL"}
+{"text": "有没有关于苹果iPhone 17 Pro Max散热方案的官方泄露信息或评测?", "route": "RETRIEVAL"}
+{"text": "vivo X200标准版是否全系标配超声波指纹识别?", "route": "RETRIEVAL"}
+{"text": "请查询最近三个月内安卓系统修复了哪些高危级安全漏洞?", "route": "RETRIEVAL"}
+{"text": "魅族21 Note的机身重量是多少克?是否有陶瓷后盖版本?", "route": "RETRIEVAL"}
+{"text": "我想知道红米K80至尊版的处理器是否采用了台积电最新的3nm工艺制程?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的录音功能是否支持无损格式录制?最高采样率是多少?", "route": "RETRIEVAL"}
+{"text": "谷歌Pixel 9a在国内能否直接插卡使用?支持的运营商频段有哪些?", "route": "RETRIEVAL"}
+{"text": "联想拯救者Y700的机身厚度具体数值是多少?能否塞进标准牛仔裤口袋?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Ultra的双潜望长焦镜头焦距分别是多少毫米?", "route": "RETRIEVAL"}
+{"text": "请问荣耀Magic V3的折叠屏铰链通过了多少次弯折测试认证?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉edge 60 Fusion的屏幕峰值亮度在户外强光下能达到多少尼特?", "route": "RETRIEVAL"}
+{"text": "我想查一下真我GT7 Pro的电池容量具体是多少毫安时,充电功率又是多少瓦?", "route": "RETRIEVAL"}
+{"text": "目前有哪些手机品牌承诺提供5年的Android大版本系统更新服务?", "route": "RETRIEVAL"}
+{"text": "请帮我搜索一下中兴Axon 60 Ultra的后置摄像头模组像素排列方式是怎样的?", "route": "RETRIEVAL"}
+{"text": "iOS 18 beta 版在使用过程中容易遇到哪些常见的卡顿或崩溃情况?", "route": "RETRIEVAL"}
+{"text": "谁来说一下最近测试的 iOS 18 beta 版本在续航方面有没有明显的倒退问题?", "route": "RETRIEVAL"}
+{"text": "苹果官方文档里有没有提到过 iOS 18 beta 版已知的高风险 Bug 列表?", "route": "RETRIEVAL"}
+{"text": "目前社区反馈最多的 iOS 18 beta 系统稳定性缺陷主要集中在哪些功能模块?", "route": "RETRIEVAL"}
+{"text": "我想查一下 iOS 18 beta 版本是否修复了之前版本中普遍存在的相机闪退问题。", "route": "RETRIEVAL"}
+{"text": "iOS 18 beta 发布后,有哪些第三方 App 被报告不兼容导致无法运行的案例?", "route": "RETRIEVAL"}
+{"text": "关于 iOS 18 beta 的内存管理优化效果如何,有没有用户反馈过严重的发热掉帧现象?", "route": "RETRIEVAL"}
+{"text": "请提供一份最新的 iOS 18 beta 版本稳定性风险评估报告摘要。", "route": "RETRIEVAL"}
+{"text": "在更新到 iOS 18 beta 版后,大家遇到的最大痛点或数据丢失风险是什么?", "route": "RETRIEVAL"}
+{"text": "有没有专业人士分析过 iOS 18 beta 版在后台进程调度上存在的潜在不稳定因素?", "route": "RETRIEVAL"}
+{"text": "iOS 18 beta 版的 Siri 新特性是否存在识别错误率高或响应延迟的问题?", "route": "RETRIEVAL"}
+{"text": "请问近期发布的 iOS 18 beta 小版本号里,主要修复了哪些影响日常使用的系统 Bug?", "route": "RETRIEVAL"}
+{"text": "想了解一下 iOS 18 beta 版在低电量模式下的表现是否比正式版更差?", "route": "RETRIEVAL"}
+{"text": "苹果有没有针对 iOS 18 beta 版用户开放过专门的在线问答渠道来收集系统崩溃日志?", "route": "RETRIEVAL"}
+{"text": "目前的 iOS 18 beta 版本在自动更新机制上是否会导致用户数据意外重置的风险?", "route": "RETRIEVAL"}
+{"text": "能否查到 iOS 18 beta 版在部分旧款机型(如 iPhone 12)上的适配性测试结果?", "route": "RETRIEVAL"}
+{"text": "关于 iOS 18 beta 的钱包应用,近期有没有出现支付失败或卡片无法加载的技术故障报告?", "route": "RETRIEVAL"}
+{"text": "我在哪里可以找到 iOS 18 beta 版本的官方已知问题说明和临时规避方案?", "route": "RETRIEVAL"}
+{"text": "iOS 18 beta 版升级后,蓝牙连接耳机频繁断连的情况严重吗?有官方回应吗?", "route": "RETRIEVAL"}
+{"text": "有没有关于 iOS 18 beta 版导致手机存储空间异常膨胀的具体数据和原因分析?", "route": "RETRIEVAL"}
+{"text": "我想了解 iOS 18 beta 版在小组件交互体验上是否存在点击无响应或显示错乱的已知缺陷。", "route": "RETRIEVAL"}
+{"text": "我想查询一下荣耀Magic7 Pro的AI功能列表,特别是关于图像生成和实时翻译的具体细节。", "route": "RETRIEVAL"}
+{"text": "一加Ace 5系列在国内发布的确切日期是多少?首发时的起售价格有官方公告吗?", "route": "RETRIEVAL"}
+{"text": "现在市面上有没有哪款手机能在10分钟内把电量从0充到80%?请列出符合快充技术标准的机型。", "route": "RETRIEVAL"}
+{"text": "华为Mate70系列的卫星通话功能具体支持哪些场景?是否真的可以实现双向语音连接而不仅仅是单向发送?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S24 FE屏幕使用的发光材料是E6还是E7?它的分辨率具体数值是多少像素?", "route": "RETRIEVAL"}
+{"text": "有关苹果iPhone 17 Pro Max的散热系统架构,目前网络上有什么泄露信息或者专业评测报告吗?", "route": "RETRIEVAL"}
+{"text": "vivo X200标准版是不是每一款配置都配备了超声波指纹识别传感器?", "route": "RETRIEVAL"}
+{"text": "过去三个月内,安卓系统官方修复了哪些被归类为高危级别的安全漏洞?", "route": "RETRIEVAL"}
+{"text": "魅族21 Note的重量具体是多少克?市面上是否有推出陶瓷材质的后盖版本?", "route": "RETRIEVAL"}
+{"text": "红米K80至尊版搭载的处理器到底是不是台积电最新的3nm工艺制程?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的录音功能支持无损音频格式吗?其最高采样率参数是多少?", "route": "RETRIEVAL"}
+{"text": "谷歌Pixel 9a在中国大陆地区使用时,是否需要特殊设置才能插卡?它支持哪些具体的运营商频段?", "route": "RETRIEVAL"}
+{"text": "联想拯救者Y700的游戏手机的机身厚度精确数值是多少?理论上能否塞进普通牛仔裤的后口袋?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Ultra的双潜望长焦镜头,其具体焦距分别是多少毫米?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic V3折叠屏铰链通过了多少次弯折测试认证?相关数据在哪里可以查阅?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉edge 60 Fusion的屏幕在户外强光下的峰值亮度能达到多少尼特?", "route": "RETRIEVAL"}
+{"text": "真我GT7 Pro的电池容量具体是多少毫安时?其支持的充电功率又是多少瓦?", "route": "RETRIEVAL"}
+{"text": "目前有哪些主流手机品牌承诺会提供长达5年的Android大版本系统更新服务?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60 Ultra的后置摄像头模组采用的是怎样的像素排列方式?", "route": "RETRIEVAL"}
+{"text": "iOS 18 beta版在使用过程中,用户普遍反馈有哪些常见的卡顿或崩溃现象?", "route": "RETRIEVAL"}
+{"text": "近期测试的iOS 18 beta版本在续航表现上是否存在明显的倒退问题?数据来源是什么?", "route": "RETRIEVAL"}
+{"text": "请告诉我苹果iPhone 16系列在哪些国家的特定地区无法使用eSIM功能,以及具体的运营商限制情况。", "route": "RETRIEVAL"}
+{"text": "查一下荣耀Magic7 Pro支持哪些国家的卫星通信频段,是否所有国家都能开通双向通话服务?", "route": "RETRIEVAL"}
+{"text": "一加Ace 5系列发布后,国内首批上架的机型中有哪些配置是限定款?价格和库存状态如何?", "route": "RETRIEVAL"}
+{"text": "有没有手机能在10分钟内从0%充到80%?请列出符合这一快充标准的具体型号和充电头功率要求。", "route": "RETRIEVAL"}
+{"text": "华为Mate70的卫星通话功能具体支持哪些极端场景?是否有官方文档说明其双向语音连接的技术实现细节?", "route": "RETRIEVAL"}
+{"text": "关于苹果iPhone 17 Pro Max的散热系统架构,目前网络上有什么泄露信息或者专业评测报告吗?", "route": "RETRIEVAL"}
+{"text": "vivo X200标准版是不是每一款配置都配备了超声波指纹识别传感器?不同颜色版本是否有差异?", "route": "RETRIEVAL"}
+{"text": "过去三个月内,安卓系统官方修复了哪些被归类为高危级别的安全漏洞?请提供CVE编号列表。", "route": "RETRIEVAL"}
+{"text": "红米K80至尊版搭载的处理器到底是不是台积电最新的3nm工艺制程?是否有官方确认的生产工艺详情?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Ultra的双潜望长焦镜头,其具体焦距分别是多少毫米?是否支持光学变焦范围?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉edge 60 Fusion的屏幕在户外强光下的峰值亮度能达到多少尼特?显示效果如何?", "route": "RETRIEVAL"}
+{"text": "目前有哪些主流手机品牌承诺会提供长达5年的Android大版本系统更新服务?请列出品牌及型号。", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60 Ultra的后置摄像头模组采用的是怎样的像素排列方式?具体参数是什么?", "route": "RETRIEVAL"}
+{"text": "HarmonyOS NEXT 的公测时间具体定在什么时候?有没有确切的发布日期?", "route": "RETRIEVAL"}
+{"text": "我想了解一下最新一版 iOS 开发者预览版的已知 Bug 列表,特别是关于相机取景器闪烁的问题。", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S24 Ultra 的 AI 功能里,实时通话翻译支持哪些语言组合?需要联网吗?", "route": "RETRIEVAL"}
+{"text": "小米 15 Pro 发布会提到的‘龙晶玻璃’具体是什么材料?耐摔性数据是多少?", "route": "RETRIEVAL"}
+{"text": "最近安卓系统的内存管理优化升级后,后台应用存活率普遍提升了多少百分比?有官方测试报告吗?", "route": "RETRIEVAL"}
+{"text": "苹果 iPhone 16 系列的卫星紧急短信功能在中国大陆地区是否已经正式开通?覆盖范围包括哪些区域?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 的潜望长焦镜头在暗光环境下的成像噪点控制如何?有哪些样张可以参考?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic7 搭载的鹰眼抓拍技术,最高帧率和快门延迟分别是多少?技术参数在哪里可以查到?", "route": "RETRIEVAL"}
+{"text": "一加 Ace 5 标准版和 Pro 版在散热材料上有什么具体区别?Pro 版是否用了 VC 均热板?", "route": "RETRIEVAL"}
+{"text": "vivo X200 的蓝心大模型在离线状态下能处理哪些任务?支持的本地场景有哪些?", "route": "RETRIEVAL"}
+{"text": "谷歌 Pixel 9 系列最新的系统更新中,修复了哪些影响电池续航的严重漏洞?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的 4K OLED 屏幕在视频编辑模式下支持什么色域模式?色准参数是多少?", "route": "RETRIEVAL"}
+{"text": "魅族 21 Note 的无界屏设计在点亮状态下的屏占比具体数值是多少?是否有官方图纸公布?", "route": "RETRIEVAL"}
+{"text": "红米 K80 至尊版的游戏性能调校策略是怎样的?在《原神》高画质下能否保持恒定帧率?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 edge 60 Fusion 的 IP68 防尘防水等级是在实验室环境下测试的,实际使用中的可靠性数据有吗?", "route": "RETRIEVAL"}
+{"text": "真我 GT7 Pro 的电池采用了哪种化学体系?循环寿命达到多少次后健康度还能保持在 80% 以上?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 Ultra 的摄像头模组中,主摄传感器的动态范围是多少 dB?", "route": "RETRIEVAL"}
+{"text": "华为 Mate 70 系列的星闪连接技术在传输距离和抗干扰能力方面比蓝牙 5.3 强多少?", "route": "RETRIEVAL"}
+{"text": "目前市面上支持 Wi-Fi 7 协议的旗舰手机型号有哪些?它们的最大理论传输速率是多少?", "route": "RETRIEVAL"}
+{"text": "iPhone 18 传闻中的钛金属边框工艺会有什么改进?重量相比上一代预计减轻多少克?", "route": "RETRIEVAL"}
+{"text": "想知道华为Mate 70 Pro+的昆仑玻璃在抗跌落测试中的具体数据是多少?", "route": "RETRIEVAL"}
+{"text": "小米15 Ultra发布会提到的龙晶二代玻璃到底比普通陶瓷硬多少?有官方对比图吗?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 RS保时捷设计的电池采用了什么新技术?能量密度具体提升了几个百分比?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8系列的潜望长焦镜头支持的最大无损变焦倍数是多少?和传统光学变焦有什么区别?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Pro的蓝心大模型在本地部署时,对内存占用有什么具体要求?最低需要多少GB运行内存?", "route": "RETRIEVAL"}
+{"text": "一加Ace 5 Pro发布的潮汐架构散热系统,VC均热板的实际覆盖面积是多少平方厘米?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S24 FE的处理器是Exynos还是骁龙版本?这两个版本在安兔兔跑分上差距有多大?", "route": "RETRIEVAL"}
+{"text": "魅族21 Note的无界屏设计在全屏显示时,屏下摄像头的像素密度达到多少PPI?", "route": "RETRIEVAL"}
+{"text": "红米K80至尊版的屏幕调光频率在不同亮度下分别是多少?最高支持到多少Hz?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉edge 60 Fusion的外接显示器模式下,最高支持的分辨率和刷新率是多少?", "route": "RETRIEVAL"}
+{"text": "真我GT7 Pro的侧边指纹识别模块采用的是电容式还是超声波式技术?解锁响应时间标称是多少毫秒?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60 Ultra的卫星通信功能是否支持双向语音通话?在中国大陆地区哪些城市可以试用?", "route": "RETRIEVAL"}
+{"text": "iPhone 16 Pro的A18芯片在图形处理性能上相比上一代提升了多少百分比?具体参考了哪些测试数据?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的电影录制模式支持的最高帧率和编码格式是什么?是否支持RAW视频录制?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9 Pro的Tensor G4芯片在AI图像处理方面的具体表现如何?有哪些独家滤镜或功能?", "route": "RETRIEVAL"}
+{"text": "苹果iOS 18.1正式版中,Siri的新功能支持哪些语言的实时翻译?准确度有多少提升?", "route": "RETRIEVAL"}
+{"text": "华为HarmonyOS NEXT的纯血鸿蒙系统,首批支持的应用程序列表在哪里可以查看?", "route": "RETRIEVAL"}
+{"text": "小米Civi 4 Pro的人像模式算法中,虚化效果的边缘处理采用了什么新技术?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic V3的折叠屏铰链在极端低温环境下(如-20度)的性能表现数据是多少?", "route": "RETRIEVAL"}
+{"text": "vivo X Fold3的轻薄设计是如何在保证续航的同时实现机身重量的突破?电池密度具体达到了多少?", "route": "RETRIEVAL"}
+{"text": "华为手机的超级省电模式具体能延长多少使用时间?官方有实测数据吗?", "route": "RETRIEVAL"}
+{"text": "如何在Mate60系列手机上快速启用超级省电,开启后哪些后台功能会被强制关闭?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6的超级省电模式相比普通省电模式,在待机时长上具体提升了百分之多少?", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra进入超级省电模式后,系统默认禁用了哪些非核心应用的通知推送?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7的超级省电模式下,相机和相册功能是否还能正常使用?支持拍摄照片吗?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Pro开启超级省电模式时,屏幕刷新率会被锁定在多少赫兹?显示效果会受限吗?", "route": "RETRIEVAL"}
+{"text": "一加Ace 5在低电量下启动超级省电模式,是否有针对游戏性能的自动优化策略?参数是多少?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S24系列的超级省电模式是否允许用户自定义保留的图标列表?限制数量是多少?", "route": "RETRIEVAL"}
+{"text": "魅族21 Note的超级省电模式切换动画需要多久?是否会影响电池健康度的计算周期?", "route": "RETRIEVAL"}
+{"text": "红米K80至尊版在超级省电模式下,蓝牙连接会自动断开还是保持低功耗运行?断连阈值是多少?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉edge 60 Fusion的超级省电模式是否支持NFC刷卡功能?公交卡使用是否有延迟?", "route": "RETRIEVAL"}
+{"text": "真我GT7 Pro的超级省电模式开启后,充电速度是否会降低?支持的快充协议有哪些?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60 Ultra的超级省电模式在温度超过35度时是否会自动关闭以保护硬件?阈值设定依据是什么?", "route": "RETRIEVAL"}
+{"text": "iPhone 16开启低电量模式(类似超级省电)时,iOS系统对后台下载任务的具体处理方式是什么?", "route": "RETRIEVAL"}
+{"text": "谷歌Pixel 9的自适应电池算法中,超级省电模式与常规模式的能耗对比数据在哪里可以查阅?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的长续航模式下,处理器主频会被限制在多少GHz以下?发热控制数据如何?", "route": "RETRIEVAL"}
+{"text": "华为Mate 70的超级省电模式是否支持通过语音指令直接开启?识别准确率有多少?", "route": "RETRIEVAL"}
+{"text": "小米15的超级省电模式在连接5G网络时,信号搜索频率会降低到多少次每秒?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic V3折叠屏在超级省电模式下,外屏和内屏的触控灵敏度差异调整了多少百分比?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8的超级省电模式是否内置了智能场景感知功能?能识别并暂停视频播放吗?检测标准是什么?", "route": "RETRIEVAL"}
+{"text": "vivo X Fold3的超级省电模式在展开状态下,多任务处理的优先级排序规则是怎样的?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.0系统升级后,实际用户的电池续航时间大概能增加多少?有具体数据吗?", "route": "RETRIEVAL"}
+{"text": "我想知道最新版的荣耀MagicOS在优化后台应用管理后,待机时的耗电情况有什么变化?", "route": "RETRIEVAL"}
+{"text": "更新到MagicOS 9.0之后,游戏模式下的帧率稳定性和发热控制表现如何?官方有测试报告吗?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.0的新交互功能中,智能助手对语音唤醒的响应速度有没有提升?延迟降低了多少毫秒?", "route": "RETRIEVAL"}
+{"text": "请问MagicOS 9.0系统发布后,首批内测用户反馈的系统稳定性评分是多少?崩溃率有明显下降吗?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.0引入了哪些新的隐私保护机制?比如应用权限管理的具体规则是什么?", "route": "RETRIEVAL"}
+{"text": "在最新的MagicOS 9.0版本中,多设备协同连接手机的延迟表现如何?传输文件的速度上限是多少?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.0对于老款机型的适配情况怎么样?有哪些机型无法升级到新版本?", "route": "RETRIEVAL"}
+{"text": "MagicOS 9.0系统的桌面小组件功能支持自定义动态刷新频率吗?最高支持到每秒多少次?", "route": "RETRIEVAL"}
+{"text": "听说MagicOS 9.0更新了AI修图算法,处理一张4800万像素的照片需要多长时间?对本地算力的要求高吗?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.0在夜间模式下的屏幕护眼效果是否有官方认证?频闪频率降低到了多少Hz以下?", "route": "RETRIEVAL"}
+{"text": "MagicOS 9.0系统自带的健康监测功能,在记录睡眠数据时,误报率和漏报率大概是多少?", "route": "RETRIEVAL"}
+{"text": "更新到MagicOS 9.0后,系统启动速度相比旧版本提升了百分之多少?冷启动和热启动时间分别是多少?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.0是否支持在低网络环境下自动切换至离线AI模式?该模式下的功能限制有哪些?", "route": "RETRIEVAL"}
+{"text": "MagicOS 9.0新推出的负一屏卡片设计,目前支持添加多少个独立信息流源?自定义布局有多少种?", "route": "RETRIEVAL"}
+{"text": "关于荣耀MagicOS 9.0,官方是否发布了针对摄像头传感器调教的详细参数说明?夜景算法的提升幅度是多少?", "route": "RETRIEVAL"}
+{"text": "MagicOS 9.0系统对于NFC功能的兼容性列表在哪里可以查到?是否支持所有银行的交通卡模拟?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.0在开启‘智慧场景’后,传感器数据采集的频率默认设置为多少?能否手动调整采样间隔?", "route": "RETRIEVAL"}
+{"text": "MagicOS 9.0版本的云服务同步速度在弱网环境下平均耗时是多少秒?断点续传的成功率能达到多少?", "route": "RETRIEVAL"}
+{"text": "最新发布的荣耀MagicOS 9.0是否修复了之前版本存在的蓝牙配对掉线问题?修复的具体版本号是多少?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS 9.0系统内置的安全沙箱机制,对第三方应用的内存隔离程度达到了什么级别?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星通信具体能在哪些地理区域或场景下使用?", "route": "RETRIEVAL"}
+{"text": "能否查询一下荣耀Magic6 Pro支持卫星消息的具体协议标准是什么?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro在无人区进行卫星通话时,对海拔高度有没有限制要求?", "route": "RETRIEVAL"}
+{"text": "我需要了解荣耀Magic6 Pro的卫星功能是否需要额外开通运营商套餐才能使用。", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro开启卫星通信后,电池电量会消耗得比平时快多少?有具体数据吗?", "route": "RETRIEVAL"}
+{"text": "请问荣耀Magic6 Pro的卫星寻呼功能是否支持文字、语音还是仅支持短报文?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro在室内或者地下室能否尝试连接卫星网络?成功率大概是多少?", "route": "RETRIEVAL"}
+{"text": "有没有官方文档说明荣耀Magic6 Pro卫星功能在极端低温环境下的表现如何?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星通信服务目前覆盖了全球哪些国家或地区?", "route": "RETRIEVAL"}
+{"text": "我想查一下荣耀Magic6 Pro在进行卫星紧急求救时,位置定位的精度能达到什么级别。", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星功能是否需要在无信号状态下手动触发,还是有自动检测机制?", "route": "RETRIEVAL"}
+{"text": "请提供荣耀Magic6 Pro卫星通信模块的天线增益参数和接收灵敏度指标。", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro在使用卫星功能时,是否会影响普通蜂窝网络的正常使用?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星消息发送延迟通常在什么范围内?受天气影响大吗?", "route": "RETRIEVAL"}
+{"text": "关于荣耀Magic6 Pro的卫星应急通信,官方推荐的户外准备工作和注意事项有哪些?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星功能是否支持双向通话,还是仅限于单向发送信息?", "route": "RETRIEVAL"}
+{"text": "能否查询荣耀Magic6 Pro卫星通信服务的使用费用标准和计费方式?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro在云层较厚或雷雨天气下,卫星连接是否会受到显著干扰?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星功能是否需要通过特定的App入口来操作,还是系统级集成?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6 Pro的卫星通信技术支持的最大并发设备数量是多少?", "route": "RETRIEVAL"}
+{"text": "我想了解荣耀Magic6 Pro卫星功能在首次激活时需要经历哪些验证步骤?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy Z Fold5在折叠状态下屏幕的刷新率会自动降低吗?具体是多少赫兹?", "route": "RETRIEVAL"}
+{"text": "我想查一下荣耀Magic6 Pro支持的最高充电功率是多少瓦?实际充满电需要多久?", "route": "RETRIEVAL"}
+{"text": "华为Mate XT非凡大师的主屏和副屏刷新率是否都能达到120Hz?", "route": "RETRIEVAL"}
+{"text": "最新的小米14 Ultra相机模块的传感器尺寸是多少英寸?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra的潜望式长焦镜头支持几倍的光学变焦?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Pro的自研影像芯片V3+处理视频时的最高分辨率和帧率限制是什么?", "route": "RETRIEVAL"}
+{"text": "苹果iPhone 15 Pro Max的显示屏峰值亮度在户外阳光下能达到多少尼特?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的屏幕色域覆盖标准有哪些?是否支持DCI-P3和Rec.2020?", "route": "RETRIEVAL"}
+{"text": "一加12的屏幕护眼认证等级是什么?低蓝光模式对显示效果的影响有多大?", "route": "RETRIEVAL"}
+{"text": "realme GT 5 Pro的散热系统采用了什么材料?官方宣称的游戏降温幅度是多少度?", "route": "RETRIEVAL"}
+{"text": "魅族21 Pro的天线布局设计如何影响信号接收?具体支持哪些5G频段?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60 Ultra的防水防尘等级是IP68还是更高?支持水下拍摄吗?", "route": "RETRIEVAL"}
+{"text": "iQOO 12 Pro的超声波指纹识别解锁速度在湿手环境下表现如何?", "route": "RETRIEVAL"}
+{"text": "红米K70至尊版的处理器能效比数据是多少?相比上一代提升了百分之多少?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge 50 Pro的扬声器外放最大音量分贝数是多少?支持杜比全景声吗?", "route": "RETRIEVAL"}
+{"text": "努比亚Z60 Ultra的侧边摄像头开孔直径是多少毫米?对前置自拍视角影响多大?", "route": "RETRIEVAL"}
+{"text": "LG Wing的旋转转轴设计能承受的开关机次数是多少次?有没有官方寿命测试报告?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 8 Pro的AI降噪算法在处理嘈杂环境录音时,人声保留率大概是多少?", "route": "RETRIEVAL"}
+{"text": "Nothing Phone (2)的Glyph灯效自定义功能最多能同时点亮多少个图案组合?", "route": "RETRIEVAL"}
+{"text": "黑鲨5 Pro的游戏手柄连接延迟在蓝牙模式下是多少毫秒?有线模式呢?", "route": "RETRIEVAL"}
+{"text": "我想看看最近有没有关于手机屏幕烧屏的评测文章,特别是针对 OLED 材质的。", "route": "RETRIEVAL"}
+{"text": "谁能告诉我荣耀 Magic6 Pro 在户外强光下的具体亮度和防眩光参数是多少?", "route": "RETRIEVAL"}
+{"text": "帮我查一下华为 Mate XT 非凡大师的主副屏切换机制和具体延迟时间数据。", "route": "RETRIEVAL"}
+{"text": "小米 14 Ultra 的徕卡影像系统支持哪些具体的色彩科学模式?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra 的双潜望长焦镜头在实际拍摄中的最近对焦距离是多少厘米?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Pro 的自研芯片 V3+ 在处理 4K 视频时的功耗表现如何?有具体测试数据吗?", "route": "RETRIEVAL"}
+{"text": "苹果 iPhone 15 Pro Max 的 A17 Pro 芯片在运行大型游戏时的帧率稳定性数据是多少?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的屏幕刷新率在低电量模式下会自动降低到多少赫兹?", "route": "RETRIEVAL"}
+{"text": "一加 12 的 LTPO 自适应刷新技术在待机状态下的最低刷新频率是多少?", "route": "RETRIEVAL"}
+{"text": "realme GT 5 Pro 的 VC 均热板面积具体有多大平方毫米?散热效率官方有公布吗?", "route": "RETRIEVAL"}
+{"text": "魅族 21 Pro 的天线设计是否支持卫星通信?如果支持,具体频段有哪些?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 Ultra 的防水性能除了 IP68 外,是否有更深度的水下摄影测试报告?", "route": "RETRIEVAL"}
+{"text": "iQOO 12 Pro 的超声波指纹识别在佩戴手套的情况下解锁成功率大概是多少?", "route": "RETRIEVAL"}
+{"text": "红米 K70 至尊版的处理器在日常使用场景下的温度控制策略是怎样的?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge 50 Pro 的外放扬声器在最大音量下失真度测试数据是多少?", "route": "RETRIEVAL"}
+{"text": "努比亚 Z60 Ultra 的侧置摄像头模组对机身厚度的影响具体是多少毫米?", "route": "RETRIEVAL"}
+{"text": "LG Wing 的旋转转轴结构经过了多少次耐久性测试?官方给出的寿命周期是多少年?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 8 Pro 的 AI 实时翻译功能支持的离线语言包数量有多少?", "route": "RETRIEVAL"}
+{"text": "Nothing Phone (2) 的 Glyph 灯效在游戏提示功能中,最多能同时显示几种颜色组合?", "route": "RETRIEVAL"}
+{"text": "黑鲨 5 Pro 的游戏手柄连接在蓝牙 5.2 模式下的端到端延迟实测值是多少毫秒?", "route": "RETRIEVAL"}
+{"text": "华为Mate60 Pro的卫星通话功能具体支持哪些国家的网络?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6系列的主摄像传感器尺寸是多少,是否用了索尼IMX989?", "route": "RETRIEVAL"}
+{"text": "小米14 Ultra的黑镜镜片技术能减少多少反光比例?", "route": "RETRIEVAL"}
+{"text": "iPhone 15 Pro系列的钛金属边框比上一代轻了多少克?", "route": "RETRIEVAL"}
+{"text": "vivo X100S的潜望长焦镜头在最近拍摄时的对焦距离限制是多少厘米?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra的双主摄系统具体是哪两个品牌的传感器组合?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S24 Ultra的AI实时翻译功能目前支持哪几十种语言?", "route": "RETRIEVAL"}
+{"text": "一加12的超级百叶窗散热系统在长时间游戏下的表面温度提升有多少度?", "route": "RETRIEVAL"}
+{"text": "魅族21 PRO的天线信号切换机制在地铁环境下是如何工作的?", "route": "RETRIEVAL"}
+{"text": "红米K70至尊版的屏幕峰值亮度在HDR视频播放时能达到多少尼特?", "route": "RETRIEVAL"}
+{"text": "realme GT 6的龙晶玻璃硬度测试数据是莫氏几级?耐刮擦能力提升多少?", "route": "RETRIEVAL"}
+{"text": "iQOO 12 Pro的自研电竞芯片Q1在渲染游戏特效时功耗增加了多少瓦?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge 50系列的超薄机身设计对电池容量具体缩减了多少毫安时?", "route": "RETRIEVAL"}
+{"text": "努比亚Z60 Ultra的屏下摄像头技术在白天强光下的清晰度损失率大概是多少?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9 Pro的降噪麦克风阵列在风声环境下的信噪比改善了多少分贝?", "route": "RETRIEVAL"}
+{"text": "Nothing Phone (3)的Glyph灯效系统最新固件支持的自定义脚本有哪些类型?", "route": "RETRIEVAL"}
+{"text": "黑鲨6 RS的机械肩键响应延迟在专业竞技游戏中实测是多少毫秒?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60的卫星短信功能在极端低温环境下能否正常发送?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的3.5mm耳机孔内部阻抗匹配范围是多少欧姆?", "route": "RETRIEVAL"}
+{"text": "LG Wing的双屏翻转结构在打开第二块副屏时主屏会自动锁定吗?", "route": "RETRIEVAL"}
+{"text": "请问小米手机的护眼模式具体有哪些调节选项,怎么开启?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic6 Pro 的屏幕在夜间模式下会自动降低色温吗,原理是什么?", "route": "RETRIEVAL"}
+{"text": "华为 Mate XT 非凡大师的护眼文档里提到过防蓝光的具体数据支持吗?", "route": "RETRIEVAL"}
+{"text": "小米 14 Ultra 的莱卡色彩模式里有没有专门针对保护视力的调色方案?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7 Ultra 的系统设置中,‘阅读模式’和‘护眼模式’有什么区别?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Pro 的自研芯片 V3+ 是否参与了对屏幕护眼算法的优化?", "route": "RETRIEVAL"}
+{"text": "iPhone 15 Pro Max 的原彩显示功能在低亮度下是否会减弱?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的低蓝光认证是通过哪些机构测试的?有报告吗?", "route": "RETRIEVAL"}
+{"text": "一加 12 的 LTPO 技术在切换到低刷新率时,对眼睛疲劳的缓解效果如何?", "route": "RETRIEVAL"}
+{"text": "realme GT 5 Pro 的 VC 均热板设计是否影响机身内部散光结构从而间接护眼?", "route": "RETRIEVAL"}
+{"text": "魅族 21 Pro 的天线信号增强功能会不会导致辐射增加,需要开启什么防护设置?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 Ultra 的防水性能测试报告中是否包含了对屏幕耐湿性护眼的评估?", "route": "RETRIEVAL"}
+{"text": "iQOO 12 Pro 的超声波指纹识别在戴手套使用时,屏幕亮度会自动调整吗?", "route": "RETRIEVAL"}
+{"text": "红米 K70 至尊版的处理器温度策略是否会影响屏幕的自动亮度调节速度?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge 50 Pro 的外放扬声器最大音量测试数据是否与听力保护有关?", "route": "RETRIEVAL"}
+{"text": "努比亚 Z60 Ultra 的侧置摄像头模组对手机重心的影响是否会改变握持姿势从而护眼?", "route": "RETRIEVAL"}
+{"text": "LG Wing 的双屏旋转结构在翻转时是否会触发屏幕休眠以省电护眼?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 8 Pro 的 AI 实时翻译功能是否支持离线下载以保护用户隐私数据安全?", "route": "RETRIEVAL"}
+{"text": "Nothing Phone (2) 的 Glyph 灯效在游戏提示中能否自定义颜色来减少视觉刺激?", "route": "RETRIEVAL"}
+{"text": "黑鲨 5 Pro 的游戏手柄蓝牙连接延迟实测数据对于竞技玩家是否达标?", "route": "RETRIEVAL"}
+{"text": "怎么在华为手机上彻底关闭系统弹窗广告?", "route": "RETRIEVAL"}
+{"text": "小米澎湃OS里有没有一键屏蔽所有应用内广告的开关?", "route": "RETRIEVAL"}
+{"text": "OPPO ColorOS的负一屏推荐内容如何长期屏蔽?", "route": "RETRIEVAL"}
+{"text": "vivo OriginOS的系统桌面图标下方广告位怎么设置不显示?", "route": "RETRIEVAL"}
+{"text": "荣耀MagicOS的系统更新通知是否包含无法关闭的商业推广?", "route": "RETRIEVAL"}
+{"text": "苹果iOS系统的App Store推荐列表能否自定义隐藏?", "route": "RETRIEVAL"}
+{"text": "一加OxygenOS的全局搜索功能会展示第三方广告吗,如何关闭?", "route": "RETRIEVAL"}
+{"text": "realme UI的系统清理工具界面里的‘精选’模块在哪里关闭?", "route": "RETRIEVAL"}
+{"text": "魅族Flyme的系统管家中的资讯推送怎么完全停止?", "route": "RETRIEVAL"}
+{"text": "三星One UI的新闻快报功能在哪里可以找到关闭入口?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Motorola UX的预装软件自带广告怎么通过官方途径移除?", "route": "RETRIEVAL"}
+{"text": "中兴ZTE UI的锁屏杂志封面服务怎么彻底取消订阅?", "route": "RETRIEVAL"}
+{"text": "努比亚MyOS的系统主题商店推荐流如何屏蔽?", "route": "RETRIEVAL"}
+{"text": "Google Pixel原生安卓的个性化广告建议在哪里设置关闭?", "route": "RETRIEVAL"}
+{"text": "Nothing OS的Phosphor灯效是否会因为推送通知产生多余闪烁干扰?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia系统自带的Play记忆卡管理是否有内置推广广告?", "route": "RETRIEVAL"}
+{"text": "LG手机的QSlide多窗口功能在非视频应用中会被广告打断吗?", "route": "RETRIEVAL"}
+{"text": "华硕ROG Phone的Armoury Crate后台服务是否会推送游戏广告?", "route": "RETRIEVAL"}
+{"text": "黑鲨系统的小窗模式在切换应用时是否会出现强制跳转广告?", "route": "RETRIEVAL"}
+{"text": "红米HyperOS的隐私中心报告里能查到哪些应用被允许了广告追踪?", "route": "RETRIEVAL"}
+{"text": "查一下 vivo X100 Ultra 的影像系统里潜望长焦的具体倍数是多少?", "route": "RETRIEVAL"}
+{"text": "最新的华为 Mate 60 RS 保时捷设计版电池容量和快充功率参数是多少?", "route": "RETRIEVAL"}
+{"text": "小米 14 Pro 的徕卡Summilux镜头光圈值在暗光下最大能开到多少?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic V3 折叠屏手机展开后的内屏刷新率最高支持到多少赫兹?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 系列搭载的哈苏自然色彩引擎具体优化了哪些传感器数据?", "route": "RETRIEVAL"}
+{"text": "iPhone 16 Pro 的 A18 Pro 芯片在图形处理方面的能效比相比上一代提升了多少百分比?", "route": "RETRIEVAL"}
+{"text": "一加 13 手机的卫星通信功能是否支持双模北斗还是仅支持单北斗?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S24 Ultra 的离线地图下载功能是否包含全球所有国家的详细数据?", "route": "RETRIEVAL"}
+{"text": "realme GT7 Pro 的超瓷晶玻璃材质是通过什么标准测试的抗摔等级?", "route": "RETRIEVAL"}
+{"text": "vivo X200 的蓝晶自研芯片 X100 在视频剪辑场景下的帧率提升效果如何描述?", "route": "RETRIEVAL"}
+{"text": "魅族 22 的无界岛交互手势在熄屏状态下是否支持直接查看日程提醒?", "route": "RETRIEVAL"}
+{"text": "红米 K80 Pro 的龙晶玻璃2.0硬度数值与康宁大猩猩Victus2相比高多少?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 Ultra 的潜望式长焦镜头在微距拍摄时的最近对焦距离是多少厘米?", "route": "RETRIEVAL"}
+{"text": "努比亚 Z70 Ultra 的侧边指纹解锁在湿手情况下的识别成功率官方数据是多少?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9 Pro 的AI降噪通话功能在非通话状态下能否单独使用?", "route": "RETRIEVAL"}
+{"text": "Nothing Phone (3) 的 Glyph 灯效组件支持的自定义动画文件格式有哪些?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的音频输出接口支持无损 PCM 格式的最高采样率是多少?", "route": "RETRIEVAL"}
+{"text": "LG Wing 2 的旋转屏幕结构在新机型上是否保留了原生的游戏手柄映射功能?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge 60 的防泼溅认证等级是 IP54 还是 IP68,具体防水深度是多少?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG Phone 9 的液冷散热系统的核心温度控制策略在满载运行时的阈值是多少摄氏度?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra 的潜望式长焦镜头支持的光学变焦倍数具体是多少?", "route": "RETRIEVAL"}
+{"text": "我想了解一下华为 Mate 70 Pro 搭载的卫星通话功能是否支持双向语音通信,还是只能发短信。", "route": "RETRIEVAL"}
+{"text": "小米 15 Ultra 的徕卡主摄传感器型号是什么,它的物理尺寸有多大?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic 6 Pro 的鹰眼抓拍在视频模式下能达到的最高快门速度是多少?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 Pro 的潜望长焦镜头在微距拍摄时的最近对焦距离限制是多少厘米?", "route": "RETRIEVAL"}
+{"text": "iPhone 16 Plus 的灵动岛区域是否支持第三方应用实时显示倒计时或支付进度条?", "route": "RETRIEVAL"}
+{"text": "一加 13R 版的电池充电协议是否兼容私有超充,标准 PD 协议的充电功率上限是多少瓦?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy Z Fold 6 的外屏在未解锁状态下能否直接回复微信消息?", "route": "RETRIEVAL"}
+{"text": "realme GT7 的屏幕触控采样率在游戏模式下最高能刷新到多少 Hz?", "route": "RETRIEVAL"}
+{"text": "魅族 21 Note 的无界桌面交互手势中,是否支持从屏幕底部边缘快速呼出全局搜索?", "route": "RETRIEVAL"}
+{"text": "红米 Turbo 4 的机身重量和厚度数据是多少,是否配备了无线充电功能?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 系列的双模卫星通信具体支持哪些频段,国内通用吗?", "route": "RETRIEVAL"}
+{"text": "努比亚 Z70S 的侧边指纹识别模块在水下或者湿手环境下是否有官方测试通过的数据?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9a 的 AI 抹除路人功能是否支持对移动物体进行智能重绘,而不仅仅是静态背景?", "route": "RETRIEVAL"}
+{"text": "Nothing Phone (2a) 的后置 Glyph 灯效组件是否允许用户自定义不同 App 的通知颜色组合?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的取景器显示屏亮度在强光下的峰值流明数值是多少?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 edge 60 Fusion 的系统更新机制是否支持静默后台自动下载而不消耗流量?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG 游戏手机 9 的肩键在 FPS 游戏中是否支持宏命令录制和快捷键映射功能?", "route": "RETRIEVAL"}
+{"text": "黑鲨 6 系统的智能温控策略在长时间高负载游戏时,是否会主动降低屏幕亮度以保护硬件?", "route": "RETRIEVAL"}
+{"text": "LG G8s ThinQ 的超声波指纹识别技术在戴手套情况下是否依然保持高灵敏度?", "route": "RETRIEVAL"}
+{"text": "我想查一下小米手机系统更新设置里,关闭自动下载和安装的具体路径在哪里?", "route": "RETRIEVAL"}
+{"text": "vivo X200 Pro 的 OriginOS 4.0 系统中,如何彻底屏蔽厂商推送的通知栏广告?", "route": "RETRIEVAL"}
+{"text": "华为 Mate 70 系列的鸿蒙 NEXT 正式版内测资格申请入口和条件是什么?", "route": "RETRIEVAL"}
+{"text": "iPhone 16 的 iOS 18 系统中,新增加的‘待机显示’功能是否支持自定义小组件?", "route": "RETRIEVAL"}
+{"text": "荣耀 Magic V3 的内屏在开启护眼模式后,最大亮度会被限制在多少尼特以内?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X8 搭载的 ColorOS 15 系统对后台应用保活时长有没有新的限制说明?", "route": "RETRIEVAL"}
+{"text": "一加 Ace 5 的快充协议具体支持哪些第三方充电桩的标准功率?", "route": "RETRIEVAL"}
+{"text": "三星 Galaxy S25 Ultra 的 AI 图像编辑功能目前是否已支持中文语音指令操作?", "route": "RETRIEVAL"}
+{"text": "realme GT Neo7 的系统自带清理工具是否能识别并清理特定游戏的大文件缓存?", "route": "RETRIEVAL"}
+{"text": "魅族 22 的 Flyme Auto 车机互联功能是否支持无感连接非魅族品牌的汽车?", "route": "RETRIEVAL"}
+{"text": "红米 K80 至尊版的屏幕玻璃经过什么等级的跌落测试,官方数据是多少?", "route": "RETRIEVAL"}
+{"text": "中兴 Axon 60 的 5G 信号增强功能在高铁模式下能提升多少分贝的信号强度?", "route": "RETRIEVAL"}
+{"text": "努比亚 Z70 Ultra 的隐藏式摄像头模组在拍照时是否会弹出传感器或保持隐藏?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 10 的 Tensor G5 芯片支持的最大本地 AI 模型参数量是多少?", "route": "RETRIEVAL"}
+{"text": "Nothing Phone (3a) 的 Glyph 灯效软件接口是否开放给开发者制作第三方插件?", "route": "RETRIEVAL"}
+{"text": "索尼 Xperia 1 VI 的摄影配件套装中,外接手柄是否支持通过蓝牙直接连接手机?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉 Edge 50 的系统启动速度从冷启动到主界面完全加载平均需要几秒?", "route": "RETRIEVAL"}
+{"text": "华硕 ROG 9 的 Armory Crate 软件能否在 PC 端远程控制手机的散热风扇转速?", "route": "RETRIEVAL"}
+{"text": "黑鲨 6S 的游戏空间内,按键映射功能是否支持将实体肩键映射为屏幕虚拟摇杆?", "route": "RETRIEVAL"}
+{"text": "LG Wing 3 的侧滑屏幕结构是否允许用户在横屏状态下独立调整两个屏幕的大小比例?", "route": "RETRIEVAL"}
+{"text": "华为最新发布的鸿蒙系统NEXT版本中,方舟编译器具体带来了哪些性能提升数据?", "route": "RETRIEVAL"}
+{"text": "iPhone 16 Pro Max的钛金属边框在抗跌落测试中的具体等级是多少,官方有公布ASTM标准数值吗?", "route": "RETRIEVAL"}
+{"text": "我想查一下小米14 Ultra的徕卡光学Summilux镜头的光圈值是多少,是否支持物理调节光圈大小?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy S24 Ultra的AI语音助手现在支持多少种语言的实时翻译,中文识别准确率大概达到什么水平?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic6系列的鹰眼相机在暗光环境下拍摄视频时,具体的ISO感光度上限是多少?", "route": "RETRIEVAL"}
+{"text": "OPPO Find X7的超光影影像系统是否支持RAW格式直出,以及其文件压缩算法的具体参数是什么?", "route": "RETRIEVAL"}
+{"text": "vivo X100 Ultra的双焦段潜望长焦镜头切换时,有没有出现画面闪烁的技术限制或已知问题说明?", "route": "RETRIEVAL"}
+{"text": "一加12的东方屏在低亮度下护眼模式的频闪调节策略是怎样的,支持PWM调光吗?", "route": "RETRIEVAL"}
+{"text": "魅族21的Flyme Auto车机系统对非魅族品牌的新能源汽车蓝牙连接延迟控制在多少毫秒以内?", "route": "RETRIEVAL"}
+{"text": "红米K70至尊版的散热系统中,VC均热板的覆盖面积具体是多少平方厘米?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 9 Pro的Gemma大模型在本地运行时的显存占用量具体是多少GB?", "route": "RETRIEVAL"}
+{"text": "Nothing Phone (3)的后置Glyph灯效在充电状态下是否可以自定义呼吸频率和颜色循环模式?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 1 VI的4K HDR OLED屏幕是否支持杜比视界HDR格式的实时解码播放?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉edge 50 Pro的系统更新机制中,OTA包的大小通常平均有多少GB?", "route": "RETRIEVAL"}
+{"text": "华硕ROG手机8的游戏肩键在触发时需要按下多少毫米深度才会被系统识别为有效指令?", "route": "RETRIEVAL"}
+{"text": "黑鲨5S Pro的磁动力升降肩键结构在连续按压多少次后官方建议进行维护?", "route": "RETRIEVAL"}
+{"text": "LG Velvet的超声波指纹解锁在手指干燥程度较低时的识别成功率官方测试数据是多少?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 60 Ultra的卫星通信功能在室内靠近窗户的情况下是否依然能够成功发送短信?", "route": "RETRIEVAL"}
+{"text": "努比亚Z60 Ultra的隐藏式前摄模组在启动相机APP瞬间完成展开动作大约需要耗时多久?", "route": "RETRIEVAL"}
+{"text": "iQOO 12的自研电竞芯片V3在开启超级分辨率模式下,游戏帧率能稳定在多少FPS以上?", "route": "RETRIEVAL"}
+{"text": "能不能帮我查一下最新版的微信支持哪些新的 AI 写作辅助功能?", "route": "RETRIEVAL"}
+{"text": "小米手机系统更新里,关闭自动下载和安装的具体路径在哪里?", "route": "RETRIEVAL"}
+{"text": "请问小米14 Pro的徕卡光学镜头在微距拍摄模式下的最近对焦距离具体是多少厘米?", "route": "RETRIEVAL"}
+{"text": "我想了解一下华为Mate 60 Pro的卫星通话功能在没有地面信号时,理论上能维持通话的最短时长限制。", "route": "RETRIEVAL"}
+{"text": "iPhone 15系列在iOS 17.4版本更新后,关于USB-C接口的数据传输速度官方是否有更详细的规格说明?", "route": "RETRIEVAL"}
+{"text": "荣耀Magic V2折叠屏手机的内屏铰链设计宣称能支撑多少次开合测试,具体的官方数据是多少?", "route": "RETRIEVAL"}
+{"text": "三星Galaxy Z Fold5的S Pen手写笔在屏幕内建模式下,压感级别最高支持多少级压力感应?", "route": "RETRIEVAL"}
+{"text": "OPPO Find N3折叠屏手机的外屏尺寸和分辨率参数具体是多少,是否支持高刷新率显示?", "route": "RETRIEVAL"}
+{"text": "vivo X90 Pro+的蔡司T*镀膜技术在夜间灯光场景下抑制鬼影的具体效果如何描述?", "route": "RETRIEVAL"}
+{"text": "一加Ace 3V搭载的骁龙处理器在满血模式下,CPU大核的频率最高可以提升到多少GHz?", "route": "RETRIEVAL"}
+{"text": "魅族21 Pro的Flyme系统目前是否已经开放了小窗模式的自定义窗口尺寸功能,具体怎么操作?", "route": "RETRIEVAL"}
+{"text": "红米K70至尊版的电池充电功率在低温环境下会自动降低到多少瓦,是否有相关保护机制说明?", "route": "RETRIEVAL"}
+{"text": "Google Pixel 8 Pro的Motion Sense动态感知技术支持哪些具体的手势控制指令列表?", "route": "RETRIEVAL"}
+{"text": "Nothing Phone (2) 的 Glyph Interface灯效在来电时支持几种不同的闪烁频率模式可选?", "route": "RETRIEVAL"}
+{"text": "索尼Xperia 5 V的长焦端变焦倍数在视频录制模式下最大支持几倍无损变焦?", "route": "RETRIEVAL"}
+{"text": "摩托罗拉Edge S30的系统更新中,针对5G频段的支持情况有哪些新增或优化?", "route": "RETRIEVAL"}
+{"text": "华硕ROG Phone 7的AirTrigger肩键在FPS游戏中支持多少个自定义宏命令绑定位置?", "route": "RETRIEVAL"}
+{"text": "黑鲨5R的游戏散热背夹连接协议是否兼容市面上主流的第三方温控APP进行温度调节?", "route": "RETRIEVAL"}
+{"text": "LG Velvet的后置三摄模组中,超广角镜头的视角FOV具体是多少度?", "route": "RETRIEVAL"}
+{"text": "中兴Axon 50 Ultra的潜望式长焦镜头在100倍混合变焦下的成像清晰度官方评测结论是什么?", "route": "RETRIEVAL"}
+{"text": "努比亚Z50S Pro的仿生摄像头设计在白天光线充足时,隐藏式前摄对画面遮挡的影响范围数据是多少?", "route": "RETRIEVAL"}
+{"text": "iQOO Neo8 Pro的自研电竞芯片Q1在游戏插帧技术上支持的最高帧率提升上限是多少?", "route": "RETRIEVAL"}

@@ -1,0 +1,104 @@
+{
+  "method": "TF-IDF + Logistic Regression",
+  "accuracy": 0.987,
+  "macro_f1": 0.9870470608518107,
+  "weighted_f1": 0.9870021464312504,
+  "per_class": {
+    "CLARIFY": {
+      "precision": 0.98125,
+      "recall": 0.98125,
+      "f1": 0.98125,
+      "support": 160
+    },
+    "DIRECT": {
+      "precision": 0.9836065573770492,
+      "recall": 1.0,
+      "f1": 0.9917355371900827,
+      "support": 180
+    },
+    "RECOVERY": {
+      "precision": 0.9858156028368794,
+      "recall": 0.9928571428571429,
+      "f1": 0.9893238434163701,
+      "support": 140
+    },
+    "REJECT": {
+      "precision": 1.0,
+      "recall": 0.98125,
+      "f1": 0.9905362776025236,
+      "support": 160
+    },
+    "RETRIEVAL": {
+      "precision": 1.0,
+      "recall": 0.9944444444444445,
+      "f1": 0.9972144846796658,
+      "support": 180
+    },
+    "TOOL": {
+      "precision": 0.9722222222222222,
+      "recall": 0.9722222222222222,
+      "f1": 0.9722222222222222,
+      "support": 180
+    }
+  },
+  "confusion_matrix": [
+    [
+      157,
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      180,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      139,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      157,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      179,
+      0
+    ],
+    [
+      2,
+      1,
+      2,
+      0,
+      0,
+      175
+    ]
+  ],
+  "train_time": 6.347746133804321,
+  "inference_time_total": 0.5464930534362793,
+  "inference_time_per_sample": 0.0005464930534362793,
+  "model_params": {
+    "max_features": 10000,
+    "ngram_range": [
+      1,
+      2
+    ]
+  }
+}

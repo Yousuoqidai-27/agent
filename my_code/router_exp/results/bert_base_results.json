@@ -1,0 +1,105 @@
+{
+  "method": "BERT-Base-Chinese",
+  "accuracy": 0.996,
+  "macro_f1": 0.9961267287013378,
+  "weighted_f1": 0.9960049547717394,
+  "per_class": {
+    "CLARIFY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 160
+    },
+    "DIRECT": {
+      "precision": 0.9835164835164835,
+      "recall": 0.9944444444444445,
+      "f1": 0.988950276243094,
+      "support": 180
+    },
+    "RECOVERY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 140
+    },
+    "REJECT": {
+      "precision": 0.9937106918238994,
+      "recall": 0.9875,
+      "f1": 0.9905956112852664,
+      "support": 160
+    },
+    "RETRIEVAL": {
+      "precision": 1.0,
+      "recall": 0.9944444444444445,
+      "f1": 0.9972144846796658,
+      "support": 180
+    },
+    "TOOL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 180
+    }
+  },
+  "confusion_matrix": [
+    [
+      160,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      179,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      140,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      158,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      179,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      180
+    ]
+  ],
+  "train_time": 144.13677215576172,
+  "inference_time_total": 1.2278709411621094,
+  "inference_time_per_sample": 0.0012278709411621094,
+  "model_params": {
+    "model_path": "/root/autodl-tmp/my_code/models/bert-base-chinese",
+    "max_length": 128,
+    "batch_size": 16,
+    "learning_rate": 2e-05,
+    "epochs": 5,
+    "gradient_accumulation_steps": 2
+  }
+}

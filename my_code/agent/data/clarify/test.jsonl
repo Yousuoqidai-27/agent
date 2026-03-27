@@ -1,0 +1,10 @@
+{"id": "clarify_001", "query": "帮我发个消息", "expected_tool": "send_message", "expected_missing_slots": ["contact", "content"], "expected_first_question": "请问您想给谁发消息？"}
+{"id": "clarify_002", "query": "给张三发消息", "expected_tool": "send_message", "expected_missing_slots": ["content"], "expected_first_question": "请问您想发送什么内容？"}
+{"id": "clarify_003", "query": "帮我设个闹钟", "expected_tool": "set_alarm", "expected_missing_slots": ["time"], "expected_first_question": "请问您想设置在什么时间？"}
+{"id": "clarify_004", "query": "提醒我开会", "expected_tool": "create_reminder", "expected_missing_slots": ["time"], "expected_first_question": "请问您想设置在什么时间提醒？"}
+{"id": "clarify_005", "query": "打开应用", "expected_tool": "open_app", "expected_missing_slots": ["app_name"], "expected_first_question": "请问您想打开哪个应用？"}
+{"id": "clarify_006", "query": "查询天气", "expected_tool": "get_weather", "expected_missing_slots": ["city"], "expected_first_question": "请问您想查询哪个城市的天气？"}
+{"id": "clarify_007", "query": "我要打电话", "expected_tool": "make_call", "expected_missing_slots": ["contact"], "expected_first_question": "请问您想给谁打电话？"}
+{"id": "clarify_008", "query": "给王五发短信", "expected_tool": "send_message", "expected_missing_slots": ["content"], "expected_first_question": "请问您想发送什么内容？"}
+{"id": "clarify_009", "query": "明天早上叫我起床", "expected_tool": "set_alarm", "expected_missing_slots": ["time"], "expected_first_question": "请问您想设置在几点？"}
+{"id": "clarify_010", "query": "创建提醒", "expected_tool": "create_reminder", "expected_missing_slots": ["time", "content"], "expected_first_question": "请问您想设置在什么时间提醒？"}

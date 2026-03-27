@@ -1,0 +1,110 @@
+tools:
+  send_message:
+    name: send_message
+    description: "发送消息给联系人"
+    required_slots:
+      - contact
+      - content
+    optional_slots:
+      - channel
+    slot_schema:
+      contact:
+        type: string
+        description: "联系人姓名"
+      content:
+        type: string
+        description: "消息内容"
+      channel:
+        type: string
+        description: "消息渠道 (微信/短信等)"
+        default: "default"
+    error_types:
+      - contact_not_found
+      - contact_ambiguous
+      - empty_content
+
+  make_call:
+    name: make_call
+    description: "给联系人打电话"
+    required_slots:
+      - contact
+    optional_slots: []
+    slot_schema:
+      contact:
+        type: string
+        description: "联系人姓名"
+    error_types:
+      - contact_not_found
+      - contact_ambiguous
+
+  set_alarm:
+    name: set_alarm
+    description: "设置闹钟"
+    required_slots:
+      - time
+    optional_slots:
+      - label
+      - repeat
+    slot_schema:
+      time:
+        type: string
+        description: "闹钟时间 (如：明天早上 7 点)"
+      label:
+        type: string
+        description: "闹钟标签"
+        default: ""
+      repeat:
+        type: string
+        description: "重复模式"
+        default: "once"
+    error_types:
+      - invalid_time
+
+  create_reminder:
+    name: create_reminder
+    description: "创建提醒事项"
+    required_slots:
+      - time
+      - content
+    optional_slots: []
+    slot_schema:
+      time:
+        type: string
+        description: "提醒时间"
+      content:
+        type: string
+        description: "提醒内容"
+    error_types:
+      - invalid_time
+
+  open_app:
+    name: open_app
+    description: "打开应用程序"
+    required_slots:
+      - app_name
+    optional_slots: []
+    slot_schema:
+      app_name:
+        type: string
+        description: "应用名称"
+    error_types:
+      - app_not_found
+
+  get_weather:
+    name: get_weather
+    description: "查询天气"
+    required_slots:
+      - city
+    optional_slots:
+      - date
+    slot_schema:
+      city:
+        type: string
+        description: "城市名称"
+      date:
+        type: string
+        description: "日期"
+        default: "today"
+    error_types:
+      - city_not_found
+      - api_error

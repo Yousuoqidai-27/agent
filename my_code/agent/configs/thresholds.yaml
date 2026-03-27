@@ -1,0 +1,23 @@
+# 阈值配置文件
+# 第一阶段使用规则路由，这些阈值预留供后续阶段使用
+
+router:
+  # 路由置信度阈值
+  direct_threshold: 0.8
+  tool_threshold: 0.7
+  retrieval_threshold: 0.6
+  # 低于 retrieval_threshold 的归为 reject
+
+clarifier:
+  # 最大追问轮数
+  max_clarify_turns: 3
+  # 追问置信度阈值
+  clarify_threshold: 0.5
+
+executor:
+  # 参数抽取置信度阈值
+  slot_extraction_threshold: 0.6
+
+recovery:
+  # 恢复尝试最大次数
+  max_recovery_attempts: 2

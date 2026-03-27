@@ -1,0 +1,123 @@
+{
+  "strategy_comparison": [
+    {
+      "model": "bert-base",
+      "strategy": "直接执行",
+      "success_rate": 0.998,
+      "misexecute_rate": 0.001,
+      "clarify_trigger_rate": 0.0,
+      "avg_rounds": 1.0
+    },
+    {
+      "model": "bert-base",
+      "strategy": "低置信度追问(θ=0.7)",
+      "success_rate": 0.999,
+      "misexecute_rate": 0.0,
+      "clarify_trigger_rate": 0.001,
+      "avg_rounds": 1.001
+    },
+    {
+      "model": "bert-tiny",
+      "strategy": "直接执行",
+      "success_rate": 0.998,
+      "misexecute_rate": 0.001,
+      "clarify_trigger_rate": 0.0,
+      "avg_rounds": 1.0
+    },
+    {
+      "model": "bert-tiny",
+      "strategy": "低置信度追问(θ=0.7)",
+      "success_rate": 0.999,
+      "misexecute_rate": 0.0,
+      "clarify_trigger_rate": 0.122,
+      "avg_rounds": 1.122
+    },
+    {
+      "model": "tfidf-lr",
+      "strategy": "直接执行",
+      "success_rate": 0.992,
+      "misexecute_rate": 0.008,
+      "clarify_trigger_rate": 0.0,
+      "avg_rounds": 1.0
+    },
+    {
+      "model": "tfidf-lr",
+      "strategy": "低置信度追问(θ=0.7)",
+      "success_rate": 0.994,
+      "misexecute_rate": 0.006,
+      "clarify_trigger_rate": 0.359,
+      "avg_rounds": 1.359
+    },
+    {
+      "model": "keyword-rule",
+      "strategy": "直接执行",
+      "success_rate": 0.714,
+      "misexecute_rate": 0.238,
+      "clarify_trigger_rate": 0.0,
+      "avg_rounds": 1.0
+    },
+    {
+      "model": "keyword-rule",
+      "strategy": "低置信度追问(θ=0.7)",
+      "success_rate": 0.918,
+      "misexecute_rate": 0.069,
+      "clarify_trigger_rate": 0.734,
+      "avg_rounds": 1.734
+    }
+  ],
+  "sensitivity": [
+    {
+      "threshold": 0.5,
+      "success_rate": 0.998,
+      "misexecute_rate": 0.001,
+      "clarify_trigger_rate": 0.0,
+      "avg_rounds": 1.0
+    },
+    {
+      "threshold": 0.6,
+      "success_rate": 0.999,
+      "misexecute_rate": 0.0,
+      "clarify_trigger_rate": 0.001,
+      "avg_rounds": 1.001
+    },
+    {
+      "threshold": 0.7,
+      "success_rate": 0.999,
+      "misexecute_rate": 0.0,
+      "clarify_trigger_rate": 0.001,
+      "avg_rounds": 1.001
+    },
+    {
+      "threshold": 0.8,
+      "success_rate": 0.999,
+      "misexecute_rate": 0.0,
+      "clarify_trigger_rate": 0.003,
+      "avg_rounds": 1.003
+    },
+    {
+      "threshold": 0.9,
+      "success_rate": 1.0,
+      "misexecute_rate": 0.0,
+      "clarify_trigger_rate": 0.007,
+      "avg_rounds": 1.007
+    }
+  ],
+  "confidence_distribution": {
+    "bert-base": {
+      "mean": 0.9970885016918183,
+      "std": 0.01994749448048176
+    },
+    "bert-tiny": {
+      "mean": 0.833086738610247,
+      "std": 0.10923854058847329
+    },
+    "tfidf-lr": {
+      "mean": 0.7304926789690667,
+      "std": 0.12904025051804432
+    },
+    "keyword-rule": {
+      "mean": 0.6017189703527536,
+      "std": 0.11849562469305937
+    }
+  }
+}

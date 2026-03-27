@@ -1,0 +1,10 @@
+{"query": "给张三发消息说我晚点到", "expected_skill": "communication", "expected_success": true}
+{"query": "明天早上 8 点叫我起床", "expected_skill": "schedule", "expected_success": true}
+{"query": "打开微信", "expected_skill": "device", "expected_success": true}
+{"query": "北京天气怎么样", "expected_skill": "info", "expected_success": true}
+{"query": "提醒我下午 3 点开会", "expected_skill": "schedule", "expected_success": true}
+{"query": "打电话给李四", "expected_skill": "communication", "expected_success": true}
+{"query": "打开相机应用", "expected_skill": "device", "expected_success": true}
+{"query": "上海今天会下雨吗", "expected_skill": "info", "expected_success": true}
+{"query": "帮我设置一个闹钟", "expected_skill": "schedule", "expected_success": false}
+{"query": "发消息", "expected_skill": "communication", "expected_success": false}

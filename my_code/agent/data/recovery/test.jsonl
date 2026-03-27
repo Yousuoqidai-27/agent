@@ -1,0 +1,10 @@
+{"id": "recovery_001", "query": "给王六发消息说你好", "tool": "send_message", "error_type": "contact_not_found", "expected_action": "clarify", "expected_response_contains": "没有找到这个联系人"}
+{"id": "recovery_002", "query": "打开飞书", "tool": "open_app", "error_type": "app_not_found", "expected_action": "suggest", "expected_response_contains": "未安装"}
+{"id": "recovery_003", "query": "设个闹钟在后天", "tool": "set_alarm", "error_type": "invalid_time", "expected_action": "clarify", "expected_response_contains": "时间格式无效"}
+{"id": "recovery_004", "query": "查询拉萨的天气", "tool": "get_weather", "error_type": "city_not_found", "expected_action": "suggest", "expected_response_contains": "暂不支持"}
+{"id": "recovery_005", "query": "给张三发消息", "tool": "send_message", "error_type": "empty_content", "expected_action": "clarify", "expected_response_contains": "消息内容不能为空"}
+{"id": "recovery_006", "query": "给小明打电话", "tool": "make_call", "error_type": "contact_ambiguous", "expected_action": "clarify", "expected_response_contains": "有多个匹配的联系人"}
+{"id": "recovery_007", "query": "打开不存在的 App", "tool": "open_app", "error_type": "app_not_found", "expected_action": "suggest", "expected_response_contains": "未安装"}
+{"id": "recovery_008", "query": "提醒我下午 3 点吃饭", "tool": "create_reminder", "error_type": "invalid_time", "expected_action": "clarify", "expected_response_contains": "时间格式无效"}
+{"id": "recovery_009", "query": "给李四发微信", "tool": "send_message", "error_type": "permission_denied", "expected_action": "inform", "expected_response_contains": "没有权限"}
+{"id": "recovery_010", "query": "查询天气", "tool": "get_weather", "error_type": "api_error", "expected_action": "retry", "expected_response_contains": "暂时不可用"}

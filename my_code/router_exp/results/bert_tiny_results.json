@@ -1,0 +1,104 @@
+{
+  "method": "BERT-Tiny",
+  "accuracy": 0.986,
+  "macro_f1": 0.9864592111348264,
+  "weighted_f1": 0.9860201033647618,
+  "per_class": {
+    "CLARIFY": {
+      "precision": 1.0,
+      "recall": 0.9875,
+      "f1": 0.9937106918238994,
+      "support": 160
+    },
+    "DIRECT": {
+      "precision": 0.9726775956284153,
+      "recall": 0.9888888888888889,
+      "f1": 0.9807162534435262,
+      "support": 180
+    },
+    "RECOVERY": {
+      "precision": 1.0,
+      "recall": 0.9928571428571429,
+      "f1": 0.996415770609319,
+      "support": 140
+    },
+    "REJECT": {
+      "precision": 0.98125,
+      "recall": 0.98125,
+      "f1": 0.98125,
+      "support": 160
+    },
+    "RETRIEVAL": {
+      "precision": 0.9943181818181818,
+      "recall": 0.9722222222222222,
+      "f1": 0.9831460674157303,
+      "support": 180
+    },
+    "TOOL": {
+      "precision": 0.9728260869565217,
+      "recall": 0.9944444444444445,
+      "f1": 0.9835164835164835,
+      "support": 180
+    }
+  },
+  "confusion_matrix": [
+    [
+      158,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      178,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      139,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      157,
+      0,
+      2
+    ],
+    [
+      0,
+      3,
+      0,
+      1,
+      175,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      179
+    ]
+  ],
+  "train_time": 44.3089919090271,
+  "inference_time_total": 0.4585292339324951,
+  "inference_time_per_sample": 0.0004585292339324951,
+  "model_params": {
+    "model_path": "/root/autodl-tmp/my_code/models/bert-tiny-chinese",
+    "max_length": 128,
+    "batch_size": 32,
+    "learning_rate": 2e-05,
+    "epochs": 5
+  }
+}
